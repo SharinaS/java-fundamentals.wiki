@@ -9,4 +9,6 @@ There will be much that is not understood... yet... but knowing how to use it is
 * public class FileNameExactly
 * Running a file means running the main method. The main method always looks exactly like this:
 `public static void main(String[] args) { }`
+* Compiling can be done on the command line, with a javac + file_name.
+`$ javac Basics.java`
 
