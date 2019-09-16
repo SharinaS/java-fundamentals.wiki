@@ -2,6 +2,11 @@
 * There will be much that is not understood... yet... but knowing how to use it is more important initially.
 * Java is not a scripting language. It isn't built with the goal of running a small bit of code. 
 
+## Imports
+* In IntelliJ imports happen automatically 
+* When not using IntelliJ, ie, the terminal and VS Code, you have to be attentive to imports
+* Must import even things built into Java other than the absolute basics.
+
 ## Creating a Java File:
 * file name matches exactly with class name.
 
@@ -19,4 +24,10 @@
 * Then, need the name of the method, like isItSalmonSeason()
 * Check if it should take in parameters, but anytime there are any variable whatsoever, you have to specify what type of data type, so a parameter looks like methodName(String month)
 * If you write another method besides the main method, you have to call the second method within the primary method, since running a file means running the main method. 
+
+# Equality
+* Double equals (==) is checking if something is exactly the same string instance, including the location within memory. Double equals is fine for primitive data types, but not so otherwise. Testing same instances of a string class. Note that primitives are lowercase.
+`if(month == "September") { 
+    return true;`
+* Instead, `.equals` works well for objects (everything besides primitives). Testing if two things are of the same piece of data.
 
