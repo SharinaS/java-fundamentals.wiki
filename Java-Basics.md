@@ -39,5 +39,11 @@
     names[0] = "Sharina";  // to fill up the array
 * You must specify the type of data that goes in that array. Int array, String array. There is mostly no mixed arrays. 
 * Another more common way to create an array: String array names equals new string array using curly braces. Within the curly braces we put the data we want to live within the array. Using this way lets Java determine how long the array is on its own. 
+
 `String[] names = new String[]{"Michelle", "Nicholas", "Jeff"};`
+
+# For Loops
+* Note that instead of var or const in JavaScript, you write int, because you need to specify the type of data that is being used.
+* Regarding scope, everything in Java is more block oriented.
+
 
