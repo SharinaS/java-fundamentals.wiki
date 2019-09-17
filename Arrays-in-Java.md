@@ -10,4 +10,4 @@
 
 # Resources
 * Oracle docs - https://docs.oracle.com/javase/tutorial/java/nutsandbolts/arrays.html
-* Class notes - https://github.com/codefellows/seattle-java-401d6/blob/master/class-01/demo/java-fundamentals-401d6/basics/Basics.java
+* Class notes and code example - https://github.com/codefellows/seattle-java-401d6/blob/master/class-01/demo/java-fundamentals-401d6/basics/Basics.java
