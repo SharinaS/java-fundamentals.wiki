@@ -3,11 +3,10 @@
 * Regarding scope, everything in Java is more block oriented.
 
 # Simple For Loop
-`for (int i = 0; i < 5; i++) {
+    for (int i = 0; i < 5; i++) {
+      System.out.println("Simple for loop: i = " + i);
+    }
 
-    System.out.println("Simple for loop: i = " + i);
-}
-`
 
 # Resources
 A Guide to Java Loops - https://www.baeldung.com/java-loops
