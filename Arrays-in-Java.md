@@ -7,3 +7,6 @@
 * Another more common way to create an array: String array names equals new string array using curly braces. Within the curly braces we put the data we want to live within the array. Using this way lets Java determine how long the array is on its own. 
 
     `String[] names = new String[]{"Michelle", "Nicholas", "Jeff"};`
+
+# Resources
+* Oracle docs - https://docs.oracle.com/javase/tutorial/java/nutsandbolts/arrays.html
