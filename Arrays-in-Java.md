@@ -6,4 +6,4 @@
 * You must specify the type of data that goes in that array. Int array, String array. There is mostly no mixed arrays. 
 * Another more common way to create an array: String array names equals new string array using curly braces. Within the curly braces we put the data we want to live within the array. Using this way lets Java determine how long the array is on its own. 
 
-    `String[] names = new String[]{"Michelle", "Nicholas", "Jeff"};`
+    `String[] names = new String[]{"Michelle", "Nicholas", "Jeff"};
