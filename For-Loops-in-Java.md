@@ -4,8 +4,8 @@
 
 # Simple For Loop
 `
-for (int i = 0; i < 5; i++) {
-    System.out.println("Simple for loop: i = " + i);
+    for (int i = 0; i < 5; i++) {
+      System.out.println("Simple for loop: i = " + i);
 }
 `
 
