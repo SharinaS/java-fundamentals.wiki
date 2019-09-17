@@ -28,7 +28,7 @@ Several examples are those found in A Guide to Java Loops
 
 ## Enhanced for loop
 ### Array
-    int[] intArr = { 0,1,2,3,4 }; 
+    int[] intArr = { 0,1,22,33,40 }; 
     for (int num : intArr) {
       System.out.println("Enhanced for-each loop: i = " + num);
     }
@@ -48,11 +48,11 @@ Several examples are those found in A Guide to Java Loops
 
 ## For Each
     List<String> names = new ArrayList<>();
-    names.add("Larry");
-    names.add("Steve");
-    names.add("James");
-    names.add("Conan");
-    names.add("Ellen");
+    names.add("Mabel");
+    names.add("Razzle");
+    names.add("Luna");
+    names.add("Finn");
+    names.add("Pip");
  
     names.forEach(name -> System.out.println(name));
 
