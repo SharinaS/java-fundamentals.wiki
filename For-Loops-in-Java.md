@@ -26,5 +26,25 @@ Several examples are those found in A Guide to Java Loops
       }
     }
 
+## Enhanced for loop
+### Array
+    int[] intArr = { 0,1,2,3,4 }; 
+    for (int num : intArr) {
+      System.out.println("Enhanced for-each loop: i = " + num);
+    }
+
+### String
+    for (String item : list) {
+      System.out.println(item);
+    }
+
+### Map
+    for (Entry<String, Integer> entry : map.entrySet()) {
+      System.out.println(
+        "Key: " + entry.getKey() + 
+        " - " + 
+        "Value: " + entry.getValue());
+    }
+
 # Resources
 A Guide to Java Loops - https://www.baeldung.com/java-loops
