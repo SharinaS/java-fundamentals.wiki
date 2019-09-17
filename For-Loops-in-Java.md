@@ -46,5 +46,15 @@ Several examples are those found in A Guide to Java Loops
         "Value: " + entry.getValue());
     }
 
+## For Each
+    List<String> names = new ArrayList<>();
+    names.add("Larry");
+    names.add("Steve");
+    names.add("James");
+    names.add("Conan");
+    names.add("Ellen");
+ 
+    names.forEach(name -> System.out.println(name));
+
 # Resources
 A Guide to Java Loops - https://www.baeldung.com/java-loops
