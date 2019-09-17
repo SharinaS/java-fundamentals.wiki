@@ -1,3 +1,6 @@
+## Resources
+Class Sample Code: https://github.com/codefellows/seattle-java-401d6/blob/master/class-01/demo/java-fundamentals-401d6/basics/Basics.java
+
 ## Under the hood:
 * There will be much that is not understood... yet... but knowing how to use it is more important initially.
 * Java is not a scripting language. It isn't built with the goal of running a small bit of code. 
