@@ -57,4 +57,5 @@ Several examples are those found in A Guide to Java Loops
     names.forEach(name -> System.out.println(name));
 
 # Resources
-A Guide to Java Loops - https://www.baeldung.com/java-loops
+* A Guide to Java Loops - https://www.baeldung.com/java-loops
+* Oracle docs - https://docs.oracle.com/javase/tutorial/java/nutsandbolts/for.html
