@@ -27,9 +27,50 @@ Will automatically find dependencies and link them up in the right ways, so the 
 Run `gradle init` in main directory to start a new project
 
 ## Initializing comes next:
-When initializing, it asks what kind of project: The correct answer is never basic nor gradle plugin. It will always be an app or a library.
+When initializing, it asks what kind of project: The correct answer is never basic nor gradle plugin. It will always be an app or a library. 
 
 ### Differences between applications and libraries:
 Application exists to be run, and it then does something. Can tell if an application does something if it has a main method. 
 
 A library is a bunch of code that can be used by other things, such as other libraries or applications. A library has no main method, because it's job is to be used by other code. 
+
+## Choose Implementation language
+Groovy is a good answer
+
+## Look at the code in JS
+
+### Gradle automatically creates some files:
+* .gitignore
+* build.gradle (like package.json file in JavaScript) - automatically creates a plugin section, repositories (looks for dependencies in here), dependencies (lists out the things the code depends on, and by default there are three: api gives math abilities, guava for data structures, testImplementation for testing). 
+* When we **add dependencies**, we write them in manually to the build.gradle file and it will be automatically added in this way. 
+
+### Directories that are created
+* Library.java file is about 4 levels deep src>main>java>gradlePractice. 
+* test directory is also created, and within it is a LibraryTest.java, which is where our tests will live. Gradle automatically generates a single method, with a test called testSomeLibraryMethod(). 
+
+### Tests 
+* Tests assert things about how our code should work
+* first argument is a helpful human readable message about what we are asserting, such as a string that says, "someLibraryMethod should return 'true'"
+* ... the second argument is what we are trying to test, such as classUnderTest.someLibraryMethod());
+* IntelliJ, an IDE, is used for testing. 
+
+# Note:
+Never write Gradle init more than once. After that, gradlew is used for any future downloads into project, to keep the correct version up to date. For example, gradle init has been run already for the code challenges directory at https://github.com/SharinaS/data-structures-and-algorithms
+
+Never write package names in camelcase. When creating Java repos and projects with Gradle, do not use capitals.
+
+# Commands to use with gradlew on the terminal
+* check what it can do: `./gradlew tasks`
+* `./gradlew test` - tests the code you have. 
+* Note there is no run command. This is because this is just a library. 
+
+# IntelliJ
+Open manually to get the GUI. Opening from the command line may or may not work properly. 
+
+### Import Project
+### Select directory with existing sources
+go into the level with a gradle build script - the directory where we ran gradle init. Must be at the root of the project. 
+### Import Project
+Import project from external model, Gradle, then click finish
+### Check code
+Note that test directory > ... > LibraryTest.java has little play buttons now. Can run the method called LibraryTest.
