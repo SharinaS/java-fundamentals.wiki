@@ -8,6 +8,10 @@
 
     `String[] names = new String[]{"Michelle", "Nicholas", "Jeff"};`
 
+## Characteristics
+* Arrays hold things in order
+* Hold only a fixed number things
+
 # Resources
 * Oracle docs - https://docs.oracle.com/javase/tutorial/java/nutsandbolts/arrays.html
 * Class notes and code example - https://github.com/codefellows/seattle-java-401d6/blob/master/class-01/demo/java-fundamentals-401d6/basics/Basics.java
