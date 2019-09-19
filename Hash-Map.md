@@ -31,3 +31,5 @@ public class Library {
 # Sample Code
 ### Code Fellows lecture demo code: 
 https://github.com/codefellows/seattle-java-401d6/blob/master/class-03/demo/src/main/java/demo/Library.java
+### Code Fellows lecture demo on searching for items within a text file (Alice in Wonderland)
+https://github.com/codefellows/seattle-java-401d6/blob/master/class-03/alice/src/main/java/alice/App.java
