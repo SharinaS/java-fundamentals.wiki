@@ -28,3 +28,6 @@ public class Library {
     }
 }
 ```
+# Sample Code
+### Code Fellows lecture demo code: 
+https://github.com/codefellows/seattle-java-401d6/blob/master/class-03/demo/src/main/java/demo/Library.java
