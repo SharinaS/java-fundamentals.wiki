@@ -9,7 +9,7 @@ This prevents a trailing new line causing errors
 # Strings are immutable 
 * Once you create a string, it can never be changed. 
 
-### Plus Equals
+### Plus Equals, Concatenation and Building 
 * The command "+=" on a string makes Java copy character by character over to make a new string in memory. So, within a loop, there is a ton of memory potentially taken up. Big O says it takes n work, which gives a big O of n^2. 
 * Instead of concatenating, use a String Builder or String Buffer instead. "Would you like to convert to a String Builder?," IntelliJ says. 
 * It collects all the strings that you want to ultimately concat together, and then at the end, builds the final string. 
