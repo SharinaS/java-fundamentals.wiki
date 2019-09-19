@@ -24,7 +24,7 @@ Will automatically find dependencies and link them up in the right ways, so the 
 
 # New Gradle project Steps
 
-## Make an Application
+## Make an Application - quick instructions (note, this is not to make a library)
 1. Make a directory you want to put the app into
 2. gradle init --type java-application
 3. Choose default values 
