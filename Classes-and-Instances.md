@@ -11,9 +11,18 @@
 * A place to set up details about all related objects, including what is true all the objects, and what is unique about the objects. A class might say, dough goes into the danish, no matter what flavor of danish. It also provides the details that it's a blueberry danish versus cheese danish
 * Sets up behavior for instances. 
 
+## Class variables and methods
+can be accessed before a single instance of the class has been made
+
+## Protected versus Public
+* If package deployed, someone can't use the protected methods. 
+* If a method is public, you can use that method. Great use for protected involves working with username stuff
+
 # Instance
 * Objects in Java are always instances of classes, by definition
 * Object are the danish to the bakery.
+* Instance variables and methods can only be accessed from an instantiated instance
+
 
 # Example
 If you have 3 different danishes, identify their differences
