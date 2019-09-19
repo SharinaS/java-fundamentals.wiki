@@ -35,17 +35,27 @@ public class Danish {
     // basic template: public static Type NameOfMethod(params)
     public Danish Danish () { <--- this is the long way of writing it, and it's never written this way.
     } 
-    // The real way to write it, so everyone knows it's a constructor: it has public  and nameOfClass/nameOfInstance_
+
+    // The real way to write it, so everyone knows it's a constructor: it has public  and nameOfClass/nameOfInstance:
+
     public Danish (String flavor, String shape, Short cookTime) {
     this.flavor = flavor;
     this.shape = shape;
     this.cookTime = cookTime;
     }
+
+    public String toString(){  <----- declare this method because cheesy is in public static in our main method.
+        // this is a round, cheesy Danish that has been cooked for 600 time units.
+        
+       return String.format("This is a %s, %s Danish that has been cooked for %d", this.shape, this.flavor, this.cookTime);
+    }
    
 }
 ```
 
-## In another file, called Bakery.java, which is main. We need main to call everything regarding Danish, since public class Danish can't call itself.
+## In another file, called Bakery.java, which is main. 
+We need main to call everything regarding Danish, since public class Danish can't call itself.
+
 ```
 public class Bakery {
     public static void main( String[] args) {
@@ -60,6 +70,7 @@ public class Bakery {
 ```
 
 
-
+## static
+Static belongs to the object itself, rather than the instance of the object. Static makes it available to Danish, and not to cheesy. 
 
 
