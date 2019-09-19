@@ -11,8 +11,8 @@
 * A place to set up details about all related objects, including what is true all the objects, and what is unique about the objects. A class might say, dough goes into the danish, no matter what flavor of danish. It also provides the details that it's a blueberry danish versus cheese danish
 * Sets up behavior for instances. 
 
-## Class variables and methods
-can be accessed before a single instance of the class has been made
+## Class variables and methods:
+Can be accessed before a single instance of the class has been made
 
 ## Protected versus Public
 * If package deployed, someone can't use the protected methods. 
