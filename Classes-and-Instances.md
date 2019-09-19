@@ -27,14 +27,15 @@ public class Danish {
     // pick out the unique characteristics about the danish
     String flavor;
     String shape;
-    _// choose an datatype that is big enough, but not too big to conserve memory. Check the range of a primitive type. A byte is too small, but a short is plenty. _ 
+
+    // choose an datatype that is big enough, but not too big to conserve memory. Check the range of a primitive type. A byte is too small, but a short is plenty. 
     Short cookTime;
 
-   _// must write a method to construct danishes. Name of the function will be the same name as the class_
-   _// basic template: public static Type NameOfMethod(params)_
+    // must write a method to construct danishes. Name of the function will be the same name as the class_
+    // basic template: public static Type NameOfMethod(params)
     public Danish Danish () { <--- this is the long way of writing it, and it's never written this way.
     } 
-   _ // The real way to write it, so everyone knows it's a constructor: it has public  and nameOfClass/nameOfInstance_
+    // The real way to write it, so everyone knows it's a constructor: it has public  and nameOfClass/nameOfInstance_
     public Danish (String flavor, String shape, Short cookTime) {
     this.flavor = flavor;
     this.shape = shape;
@@ -44,12 +45,13 @@ public class Danish {
 }
 ```
 
-## In another file, called Bakery.java:
+## In another file, called Bakery.java, which is main. We need main to call everything regarding Danish, since public class Danish can't call itself.
 ```
 public class Bakery {
     public static void main( String[] args) {
 
-        new Danish("cheese", "circular", 20);
+        new Danish("cheese", "circular", (short) 20); 
+                                               ^--------- note that you have to input this as a Short. When just written in as 20, Java thinks it will be an int, but it was declared above as a Short... so cast it
     }
 }
 ```
