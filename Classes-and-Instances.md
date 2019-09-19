@@ -50,8 +50,11 @@ public class Danish {
 public class Bakery {
     public static void main( String[] args) {
 
-        new Danish("cheese", "circular", (short) 20); 
-                                               ^--------- note that you have to input this as a Short. When just written in as 20, Java thinks it will be an int, but it was declared above as a Short... so cast it
+        Danish cheesy = new Danish("cheese", "circular", (short) 20); 
+                                                             ^--------- note that you have to input this as a Short. When just written in as 20, Java thinks it will be an int, but it was declared above as a Short... so cast it.
+
+       System.out.println(cheesy); // <------ will give us Danish@2a138343ad, which is where this danish lives in memory. Must write a method to get us this danish. 
+    
     }
 }
 ```
