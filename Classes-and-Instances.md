@@ -44,7 +44,7 @@ public class Danish {
     this.cookTime = cookTime;
     }
 
-    public String toString(){  <----- declare this method because cheesy is in public static in our main method.
+    public String toString(){  <----- declare this method because cheesy is in public static in our main method. If you use String toString(), it will print out to the terminal too. 
         // this is a round, cheesy Danish that has been cooked for 600 time units.
         
        return String.format("This is a %s, %s Danish that has been cooked for %d", this.shape, this.flavor, this.cookTime);
