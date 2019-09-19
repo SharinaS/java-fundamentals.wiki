@@ -19,3 +19,6 @@ can type "cat" + file path <---- not sure what this does
 ### terminal command: which
 "which" tells us where a file lives
 * "which" + npm
+
+Remember, absolute paths are indicated with a slash infront of the first location in the path.
+* /home/ncarignan/.nvm/ver......
