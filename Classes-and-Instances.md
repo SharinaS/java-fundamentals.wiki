@@ -31,6 +31,13 @@ public class Danish {
     // choose an datatype that is big enough, but not too big to conserve memory. Check the range of a primitive type. A byte is too small, but a short is plenty. 
     Short cookTime;
 
+    // Static means a property belongs to the class "Class"
+    static String yumminess = "delicious";
+    static String[] bakers = new String[]{"James", "Paula", "Michelle"};
+    static String getDanishBaker(){
+        return "James";
+    }
+
     // must write a method to construct danishes. Name of the function will be the same name as the class_
     // basic template: public static Type NameOfMethod(params)
     public Danish Danish () { <--- this is the long way of writing it, and it's never written this way.
@@ -64,6 +71,10 @@ public class Bakery {
                                                              ^--------- note that you have to input this as a Short. When just written in as 20, Java thinks it will be an int, but it was declared above as a Short... so cast it.
 
        System.out.println(cheesy); // <------ will give us Danish@2a138343ad, which is where this danish lives in memory. Must write a method to get us this danish. 
+       
+       System.out.println(cheesy.toString() + cheesy.toString() + cheesy.toString())
+       System.out.println(Danish.yumminess);
+       System.out.println(Danish.getDanishBaker());
     
     }
 }
@@ -72,5 +83,7 @@ public class Bakery {
 
 ## static
 Static belongs to the object itself, rather than the instance of the object. Static makes it available to Danish, and not to cheesy. 
+Static means a property belongs to the class "Class"
+
 
 
