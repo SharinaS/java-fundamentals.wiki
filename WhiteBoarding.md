@@ -9,6 +9,7 @@ https://github.com/codefellows/seattle-java-401d6/blob/master/Pseudocode.md
 Leave half of a new line between opening line of code and method, so there's a spot to squeeze in more code. Declaring all variables may occur during the coding process. 
 
 ## Time goes fast
+practice
 
 ## When getting stuck on the logic:
 Either fall back or fall forward in the process of whiteboarding. 
