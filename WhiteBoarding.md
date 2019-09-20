@@ -18,7 +18,7 @@ Either fall back or fall forward in the process of whiteboarding.
 
 So, I'm struggling to think about this part of my logic (give description of the logic). What kind of ideas could I find on the internet, or what hints could you provide? 
 
-## Whiteboarding rubric for Code Fellows
+# Whiteboarding rubric for Code Fellows
 If you earn all the points in the rubric up through pseudocode, you only miss 3 points by not getting through the actual code. 
 
 ### Explain an approach to testing
