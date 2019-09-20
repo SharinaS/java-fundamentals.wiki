@@ -21,7 +21,7 @@ So, I'm struggling to think about this part of my logic (give description of the
 # Whiteboarding rubric for Code Fellows
 If you earn all the points in the rubric up through pseudocode, you only miss 3 points by not getting through the actual code. 
 
-### Explain an approach to testing
+## Explain an approach to testing
 Talk about what testing cases I would use. Often nice to step back after coding to think about what would be good to test. 
 
 Can you write tests that catch your bugs. 
