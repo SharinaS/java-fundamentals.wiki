@@ -8,7 +8,8 @@ https://medium.com/basecs/whats-a-linked-list-anyway-part-1-d8b7e6508b9d
 * Great article with algorithms and diagrams and pictures
 https://medium.com/basecs/whats-a-linked-list-anyway-part-2-131d96f71996
 
-# Example, Thanks to Jon Veach
+# Examples
+## An Example built by Jon Veach
 ```
 LinkedList<String> names = new LinkedList<>();
 names.add("Jon");
