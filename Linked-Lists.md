@@ -48,6 +48,7 @@ current = current.next;
 ```
 
 ## Method in Pseudocode to Count up the Number of Nodes
+The linked list is the container, which holds the nodes. The length is the number of nodes.
 ```
 int getLength(LinkedList list)
   LinkedListNode current = list.head
