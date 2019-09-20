@@ -7,3 +7,16 @@ https://medium.com/basecs/whats-a-linked-list-anyway-part-1-d8b7e6508b9d
 ### Big O and Linked Lists, and how to Grow a Linked List
 * Great article with algorithms and diagrams and pictures
 https://medium.com/basecs/whats-a-linked-list-anyway-part-2-131d96f71996
+
+# Example, Thanks to Jon Veach
+```
+LinkedList<String> names = new LinkedList<>();
+names.add("Jon");
+names.add("Bob");
+names.addLast("Last"); //Adds to the end of the linkedlist
+names.add("Tom");
+names.add("Billy");
+names.addFirst("First"); //Adds to the beginning of the linkedlist
+names.remove(1); //Removed based on index position
+System.out.println("Linked List " +names);
+```
