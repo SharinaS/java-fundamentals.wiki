@@ -1,3 +1,15 @@
+# Details about the Linked List
+### The head
+Does not have a value
+
+### The end of the list
+... is null. Null does not have a value. 
+
+### The linked list's node's value:
+The node roughly points to where in memory the information exists
+
+
+
 # Resources
 ## What is a Linked List
 ### From Code Fellows: What is a Linked List
