@@ -8,6 +8,14 @@ Does not have a value
 ### The linked list's node's value:
 The node roughly points to where in memory the information exists
 
+### Nodes have two instance variables
+1. One is the piece of data
+2. and the other is the next linked node.
+
+### Note about Java Objects:
+Each object in Java has its instance variables. 
+when you have a primitive it doesn't point to somewhere else. It stores the information there. That's why primitives don't have the value of null. B/C primitives aren't pointers, they can't be null, just zero or false. Null is literally a memory location which doesn't exist (it's something like zero). Note that null works differently in different languages. 
+
 
 
 # Resources
@@ -21,6 +29,15 @@ https://medium.com/basecs/whats-a-linked-list-anyway-part-1-d8b7e6508b9d
 https://medium.com/basecs/whats-a-linked-list-anyway-part-2-131d96f71996
 
 # Examples
+
+## Pseudocode from class
+``` LinkedListNode current == head;
+while(current !=null) {
+S.o.pl(current.value);
+current = current.next;
+}
+```
+
 ## An Example built by Jon Veach
 ```
 LinkedList<String> names = new LinkedList<>();
