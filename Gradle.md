@@ -9,6 +9,7 @@ Use for an app, not a library
 ./gradlew run
 ```
 ### Test a Gradle library from the terminal
+Use for a library
 ```
 ./gradlew test
 ```
