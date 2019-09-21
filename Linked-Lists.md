@@ -23,9 +23,19 @@ Every time we create a list instance, it has a head variable, that points somewh
 Create a new node, which has the value of the new data. It's next is the old head. 
 Set that new node to be the head.
 
-# Lab on Monday
-For method:
-* Make a linked list of ints. Value is just an int
+# Arrays Versus Linked Lists
+* Note: Arrays are stored all together in one location in memory
+* Note: Linked lists are great for adding or remove values. 
+
+## Arrays
+* Get to a value at an index: O(1) <--- constant time
+* Add a value: O(n) <---- terrible idea
+* Iterating through: O(n)
+
+## Linked lists
+* Get to a value at an index: O(n) 
+* Add a value: O(1) <--- specifically adding something to the beginning of the list. If at end, very slow.
+* Iterating through: O(n)
 
 # Resources
 ## What is a Linked List
@@ -72,3 +82,6 @@ names.addFirst("First"); //Adds to the beginning of the linkedlist
 names.remove(1); //Removed based on index position
 System.out.println("Linked List " +names);
 ```
+
+
+
