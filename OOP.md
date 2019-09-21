@@ -1,7 +1,10 @@
 ### These notes were created while working with the following project:
 https://github.com/SharinaS/bitmap-transformer
 
-### These are steps for converting functional code into OOP with modularity. Note, it is perfectly fine to start with functionally built code. As in, you have starting code that runs as you expect it to. 
+Code review from java-401d6 on Sept 20, 2019: https://frontrowviews.com/Home/Event/Play/5d76a964bdb9b10d0cb5cd59
+
+### These are steps for converting functional code into OOP with modularity
+Note, it is perfectly fine to start with functionally built code. As in, you have starting code that runs as you expect it to. 
 
 # Steps
 ## 1. Create a class where the instances come from (makes a new file)
@@ -58,4 +61,6 @@ Go to the app file, where the code is already written, from when the code was wr
 If we have a `File f = new File(path-for-file)` that we copy-pasted over into the constructor, we need to take into account that we don't want to have that path-for-file for every BitMap. Change that path-for-file to match the variable used in the BitMap's parameter. 
 
 #7. Return to the instance methods
-Fill in with the code that was written in app.java, that was written functionally. Put each code block in the appropriate instance method, to make 
+Fill in with the code that was written in app.java, that was written functionally. Put each code block in the appropriate instance method.
+
+Do appropriate problem solving to get code to work now that it's been moved. Remember to let IntelliJ fill in with smart suggestions as you make changes.
