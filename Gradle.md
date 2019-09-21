@@ -1,10 +1,25 @@
-## What is Gradle
+# Commands to use with gradlew on the terminal
+### Check what gradlew can do
+```
+./gradlew tasks
+```
+### Run a Gradle **application** from the terminal
+Use for an app, not a library
+```
+./gradlew run
+```
+### Test a Gradle library from the terminal
+```
+./gradlew test
+```
+
+# What is Gradle
 * A tool
 * Runs behind the scenes
 * Used to run code
 Gradle is a build system. 
 
-### Gradle's jobs
+## Gradle's jobs
 * Deals with dependencies in code
 * It does some of the work of compiling our code
 * Runs our code
@@ -16,7 +31,7 @@ Gradle is a build system.
 ### Difference between javac and gradle
 Will automatically find dependencies and link them up in the right ways, so the code runs. Without gradle, you have to do all this manually.
 
-### Another build system: Maven
+# Another build system: Maven
 * Gradle is preferred b/c it is better with cross-platform development
 * Gradle is the default build tool for android development
 * Maven has been around for longer
@@ -64,11 +79,6 @@ Groovy is a good answer
 Never write Gradle init more than once. After that, gradlew is used for any future downloads into project, to keep the correct version up to date. For example, gradle init has been run already for the code challenges directory at https://github.com/SharinaS/data-structures-and-algorithms
 
 Never write package names in camelcase. When creating Java repos and projects with Gradle, do not use capitals.
-
-# Commands to use with gradlew on the terminal
-* check what it can do: `./gradlew tasks`
-* `./gradlew test` - tests the code you have. 
-* Note there is no run command. This is because this is just a library. 
 
 # IntelliJ
 Open manually to get the GUI. Opening from the command line may or may not work properly. 
