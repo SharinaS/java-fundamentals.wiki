@@ -89,4 +89,4 @@ go into the level with a gradle build script - the directory where we ran gradle
 ### Import Project
 Import project from external model, Gradle, then click finish
 ### Check code
-Note that test directory > ... > LibraryTest.java has little play buttons now. Can run the method called LibraryTest.
+Note that test directory LibraryTest.java has little play buttons now. Can run the method called LibraryTest.
