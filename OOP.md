@@ -1,5 +1,9 @@
-Steps for converting functional code into OOP with modularity. Note, it is perfectly fine to start with functionally built code. As in, you have starting code that runs as you expect it to. 
+### These notes were created while working with the following project:
+https://github.com/SharinaS/bitmap-transformer
 
+### These are steps for converting functional code into OOP with modularity. Note, it is perfectly fine to start with functionally built code. As in, you have starting code that runs as you expect it to. 
+
+# Steps
 ## 1. Create a class where the instances come from (makes a new file)
 ### Look at main (public static void main(String[] args) throws IOException {})
 Consider where files should come from. Either grab that from args or have it as a string. 
