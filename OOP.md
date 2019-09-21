@@ -27,7 +27,31 @@ In other words, to call a method on a class instance over in main, we have to de
 
 Name appropriately, after thinking about if the method needs to return anything or just do something, like transform a bitmap (in which case it will be a public void).
 
+If an instance method takes in a string, as planned out in the main method, make sure to add into the name that it takes in a string
+``` public void write(String fileNameToWriteTo) {}
+```
+
 ### static
 Anything that does not have the word `static` is an instance method. 
 
 Things that have the word `static` are class methods
+
+## 5. Flesh out the instance variables in main
+At this point the code is probably compiling just fine. It's just not doing anything. 
+
+### Examine the app file. 
+If the goal is to access pieces of a file or an image, the instance variable we most want, in the case of a bitmap, is the buffered image. In the class file, that's where one bitmap instance stores its image data. 
+
+With having each bitmap instance storing its image data, if we create one bitmap that read in from one picture, and another bitmap that reads in from another image, each instance would have their own pixel data. 
+
+# 6. Return to the constructor
+Note that a constructor's goal is to fill in instance variables.
+
+In the constructor, fill in the pixel data (in the case of the BitMap example) with an actual image.
+
+Go to the app file, where the code is already written, from when the code was written functionally way back when. Copy in code that involves accessing the pixel data. This is where we connect the instance variable we've defined to the code that does something. 
+
+If we have a `File f = new File(path-for-file)` that we copy-pasted over into the constructor, we need to take into account that we don't want to have that path-for-file for every BitMap. Change that path-for-file to match the variable used in the BitMap's parameter. 
+
+#7. Return to the instance methods
+Fill in with the code that was written in app.java, that was written functionally. Put each code block in the appropriate instance method, to make 
