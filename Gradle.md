@@ -13,7 +13,14 @@ Use for a library
 ```
 ./gradlew test
 ```
-
+### If Java application is written so that it can be run from the command line with arguments:
+```
+./gradlew run --args 'argument-one argument-two argument-three' 
+```
+If you wish to not include a particular argument, simply write `no` in place of that argument.
+```
+./gradlew run --args 'argument-one argument-two no'
+```
 # What is Gradle
 * A tool
 * Runs behind the scenes
