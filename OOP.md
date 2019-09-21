@@ -19,10 +19,10 @@ Can create a bitmap instance and then use option-enter (on mac) to have IntelliJ
 
 ## 2. Map out the organization within the class
 ### Organization within the class:
-// instance variables
-// constructor
-// instance methods
-// class variables and methods can go either at the very top or very bottom
+* // instance variables
+* // constructor
+* // instance methods
+* // class variables and methods can go either at the very top or very bottom
 
 ## 3. Make a constructor within the class 
 (it will be empty for a moment)
