@@ -17,7 +17,7 @@ Use for a library
 ```
 ./gradlew run --args 'argument-one argument-two argument-three' 
 ```
-If you wish to not include a particular argument, simply write `no` in place of that argument.
+If you wish to not include a particular argument, as long as you wrote an if statement regarding that argument, simply write `no` in place of that argument.
 ```
 ./gradlew run --args 'argument-one argument-two no'
 ```
