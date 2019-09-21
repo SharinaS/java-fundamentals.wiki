@@ -35,7 +35,8 @@ In other words, to call a method on a class instance over in main, we have to de
 Name appropriately, after thinking about if the method needs to return anything or just do something, like transform a bitmap (in which case it will be a public void).
 
 If an instance method takes in a string, as planned out in the main method, make sure to add into the name that it takes in a string
-``` public void write(String fileNameToWriteTo) {}
+``` 
+public void write(String fileNameToWriteTo) {}
 ```
 
 ### static
