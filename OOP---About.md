@@ -35,61 +35,15 @@ class MountainBike extends Bicycle {
 * 'When a class implements an interface, it promises to provide the behavior published by that interface'
 * 'Methods form the object's interface with the outside world'
 * 'an interface is a group of related methods with empty bodies.'
-
-An interface that specifies a bicycle's behavior:
-```
-interface Bicycle {
-
-    //  wheel revolutions per minute
-    void changeCadence(int newValue);
-
-    void changeGear(int newValue);
-
-    void speedUp(int increment);
-
-    void applyBrakes(int decrement);
-}
-```
-
-To use the interface, use the word `implements`
-```
-class ACMEBicycle implements Bicycle {
-
-    int cadence = 0;
-    int speed = 0;
-    int gear = 1;
-
-   // The compiler will now require that methods
-   // changeCadence, changeGear, speedUp, and applyBrakes
-   // all be implemented. Compilation will fail if those
-   // methods are missing from this class.
-
-    void changeCadence(int newValue) {
-         cadence = newValue;
-    }
-
-    void changeGear(int newValue) {
-         gear = newValue;
-    }
-
-    void speedUp(int increment) {
-         speed = speed + increment;   
-    }
-
-    void applyBrakes(int decrement) {
-         speed = speed - decrement;
-    }
-
-    void printStates() {
-         System.out.println("cadence:" +
-             cadence + " speed:" + 
-             speed + " gear:" + gear);
-    }
-}
-```
+* To make an interface, use the keyword `interface` + its name: `interface Bicycle { }`
+* To use the interface, use the keyword `implements` within the class declaration 
+* 'If your class claims to implement an interface, all methods defined by that interface must appear in its source code before the class will successfully compile.'
 
 ### Package
 * 'a namespace for organizing classes and interfaces in a logical manner'
+* 'a namespace that organizes a set of related classes and interfaces'
+* 'The Java platform provides... the "Application Programming Interface"' -- https://docs.oracle.com/javase/8/docs/api/index.html
+
 
 ### Data Encapsulation
 * 'Hiding internal state and requiring all interaction to be performed through an object's methods'
