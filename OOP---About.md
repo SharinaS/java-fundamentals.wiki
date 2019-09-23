@@ -3,7 +3,10 @@
 * https://docs.oracle.com/javase/tutorial/java/concepts/
 * Objects - https://docs.oracle.com/javase/tutorial/java/concepts/object.html
 * Classes - https://docs.oracle.com/javase/tutorial/java/concepts/class.html
-* Inheritance - https://docs.oracle.com/javase/tutorial/java/concepts/inheritance.html
+
+### Inheritance 
+https://docs.oracle.com/javase/tutorial/java/concepts/inheritance.html
+https://docs.oracle.com/javase/tutorial/java/IandI/subclasses.html
 
 ### Interface
 https://docs.oracle.com/javase/tutorial/java/concepts/interface.html
