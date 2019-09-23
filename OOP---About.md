@@ -1,10 +1,14 @@
 # Resources
-### Java Docs
+## Java Docs
 * https://docs.oracle.com/javase/tutorial/java/concepts/
 * Objects - https://docs.oracle.com/javase/tutorial/java/concepts/object.html
 * Classes - https://docs.oracle.com/javase/tutorial/java/concepts/class.html
 * Inheritance - https://docs.oracle.com/javase/tutorial/java/concepts/inheritance.html
-* Interface - https://docs.oracle.com/javase/tutorial/java/concepts/interface.html
+
+### Interface
+https://docs.oracle.com/javase/tutorial/java/concepts/interface.html
+https://docs.oracle.com/javase/tutorial/java/IandI/createinterface.html
+
 
 # Definitions
 ### Object
