@@ -13,7 +13,7 @@ The only time we use inheritance is when one class is a special type of another 
 * LinkedList class has a Node as an instance variable.
 
 # Demo on Inheritance and Kittens
-See 
+See https://github.com/codefellows/seattle-java-401d6/tree/master/class-06
 1. gradle init --type java-library
 2. create new java class, called Cat (new --> java class)
 3. Now we have a Library.java and a Cat.java
