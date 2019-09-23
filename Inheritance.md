@@ -28,8 +28,13 @@ code > generate > constructor
 make method from test code
 alt + enter while highlighting red method word
 
+# Object class
+This is the parent class of every single Java class
 
+toString() comes from our parent class. 
 
+# @Override
+The annotation lets you know if you THINK you're overriding something, but you're not. This helps you because if you're trying to override something and you accidentally type the wrong thing in a method name, it will show an error. It will break your code if you're not actually overriding. 
 
-Resources:
+# Resources:
 See also my Wiki on OOP: https://github.com/SharinaS/java-fundamentals/wiki/OOP---About
