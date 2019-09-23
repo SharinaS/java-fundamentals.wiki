@@ -39,7 +39,8 @@ The annotation lets you know if you THINK you're overriding something, but you'r
 # Instances of a subclass
 `Cat kathy = new Bobcat();`  <---- Cat is the super. Bobcat is a child class.
 
-You can always assign an instance of a subclass to a vaariable whoe type is the superclass. It can act like the parent class, but because the variable is more generic, Java forgets that it can be more special and act like a bobcat. 
+You can always assign an instance of a subclass to a variable whose type is the superclass. It can act like the parent class, but because the variable is more generic, Java forgets that it can be more special and act like a bobcat. 
+
 
 # Resources:
 See also my Wiki on OOP: https://github.com/SharinaS/java-fundamentals/wiki/OOP---About
