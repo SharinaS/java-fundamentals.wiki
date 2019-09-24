@@ -8,6 +8,7 @@ To see all env variables, type into terminal: `$ env`
 
 ### In the code:
 See demo code within Thing.java file: https://github.com/codefellows/seattle-java-401d6/tree/master/class-07
+
 To run the env variable set within Thing.java, run in the terminal: `javac Thing.java`
 
 ## The path
