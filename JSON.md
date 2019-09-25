@@ -16,3 +16,4 @@ Turns christmasparty.java into json, then puts json into a new file
 * JSON turned into classes
 
 ### See code at: https://github.com/codefellows/seattle-java-401d6/tree/master/class-08
+### See frontrow at https://frontrowviews.com/Home/Event/Play/5d76a965bdb9b10d0cb5cd6b
