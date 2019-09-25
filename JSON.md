@@ -6,6 +6,8 @@ Turns christmasparty.java into json, then puts json into a new file
 * FileWriter
 * Scanner
 * Classes
+* Java
+* Private objects
 
 ### Topics
 * Class turned into JSON
