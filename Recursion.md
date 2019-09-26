@@ -8,3 +8,6 @@ When the problem we're trying to solve is so small, we already know the answer a
 Where we do the recursive work. 
 1. Take care of the current value
 2. Recursively call the method to solve a slightly smaller version of the same problem... may involve a "recursive leap of faith"
+
+## Linked Lists and Recursion
+When doing linked lists and recursion, you write your recursive methods to take in and return the nodes, not the list itself.
