@@ -11,7 +11,6 @@ When the problem we're trying to solve is so small, we already know the answer a
 ## Linked Lists and Recursion
 When doing linked lists and recursion, you write your recursive methods to take in and return the nodes, not the list itself.
 
-
 When dealing with lots of pointers in the code, especially when there are temps in the code, consider recursion!
 
 ## Performance
