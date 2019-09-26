@@ -2,7 +2,7 @@
 Turns christmasparty.java into json, then puts json into a new file
 
 ### Example uses:
-* Gson
+* Gson - https://github.com/google/gson/blob/master/UserGuide.md
 * FileWriter
 * Scanner
 * Classes
