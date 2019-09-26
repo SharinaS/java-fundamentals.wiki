@@ -4,7 +4,8 @@
 * https://www.baeldung.com/java-http-request
 
 ### Class notes
-https://github.com/codefellows/seattle-java-401d6/tree/master/class-09
+internetDemo:
+* https://github.com/codefellows/seattle-java-401d6/tree/master/class-09
 
 # Real life Occurrences of HTTP Requests
 1. As a user on a computer
