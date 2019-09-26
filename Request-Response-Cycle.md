@@ -1,6 +1,8 @@
 # Resources
 ### Reading
 * https://dev.to/dangolant/things-i-brushed-up-on-this-week-the-http-request-lifecycle-
+
+This resource supplies code on how to read code on a website and print it out to the console:
 * https://www.baeldung.com/java-http-request
 
 ### Class notes
