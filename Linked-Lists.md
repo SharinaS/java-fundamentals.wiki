@@ -38,11 +38,16 @@ Set that new node to be the head.
 * Iterating through: O(n)
 
 # Resources
+## Code from Code401 Linked List code examples, from Michelle Ferreirae
+https://github.com/codefellows/seattle-java-401d6/blob/master/class-09/demo/LinkedList.java
+
 ## What is a Linked List
 ### From Code Fellows: What is a Linked List
 https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-05/resources/singly_linked_list.html
+
 ### From Medium: What's a Linked List Anyway?
 https://medium.com/basecs/whats-a-linked-list-anyway-part-1-d8b7e6508b9d
+
 ### Big O and Linked Lists, and how to Grow a Linked List
 * Great article with algorithms and diagrams and pictures
 https://medium.com/basecs/whats-a-linked-list-anyway-part-2-131d96f71996
