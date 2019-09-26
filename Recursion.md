@@ -13,3 +13,6 @@ When doing linked lists and recursion, you write your recursive methods to take 
 
 
 When dealing with lots of pointers in the code, especially when there are temps in the code, consider recursion!
+
+## Performance
+The stack takes up space in the computer. Recursion increases the stack space, in terms of stack frames, so this can be a downside. If you have a horribly long linked list, you can get a stack overflow in recursion. 
