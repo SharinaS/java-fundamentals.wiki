@@ -2,10 +2,9 @@
 https://github.com/codefellows/seattle-java-401d6/tree/master/class-09
 
 ## Anatomy of Recursion
-### Base case
+### Base case:
 When the problem we're trying to solve is so small, we already know the answer and there's nothing left to do. We do not call the method recursively in the base case. 
-### Recursive 
-Where we do the recursive work. 
+### Recursive area of work:
 1. Take care of the current value
 2. Recursively call the method to solve a slightly smaller version of the same problem... may involve a "recursive leap of faith"
 
