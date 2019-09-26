@@ -1,5 +1,11 @@
 ## Code Example
+### Class Example
 Turns christmasparty.java into json, then puts json into a new file
+* https://github.com/codefellows/seattle-java-401d6/tree/master/class-08/demo
+
+### My App
+Random Quotes
+* https://github.com/SharinaS/quotes
 
 ### Example uses:
 * Gson - https://github.com/google/gson/blob/master/UserGuide.md
