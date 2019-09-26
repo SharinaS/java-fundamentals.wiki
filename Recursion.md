@@ -12,4 +12,5 @@ Where we do the recursive work.
 ## Linked Lists and Recursion
 When doing linked lists and recursion, you write your recursive methods to take in and return the nodes, not the list itself.
 
+
 When dealing with lots of pointers in the code, especially when there are temps in the code, consider recursion!
