@@ -1,7 +1,7 @@
 # Resources
 ### Reading
-https://dev.to/dangolant/things-i-brushed-up-on-this-week-the-http-request-lifecycle-
-https://www.baeldung.com/java-http-request
+* https://dev.to/dangolant/things-i-brushed-up-on-this-week-the-http-request-lifecycle-
+* https://www.baeldung.com/java-http-request
 
 ### Class notes
 https://github.com/codefellows/seattle-java-401d6/tree/master/class-09
