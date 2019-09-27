@@ -35,3 +35,17 @@ public class HomeController {
 * Type some stuff into the HTML file
 * Update the build and refresh the website and you'll see a website without errors!
 
+Thyme leaf attributes start with th:text
+```
+<h3 th:text="${}"></h3>
+```
+
+
+Link to CSS in the home.html
+```
+<title>
+<link href="/styles.css" rel="stylesheet" />
+```
+And put a file called styles.css in static folder. 
+
+
