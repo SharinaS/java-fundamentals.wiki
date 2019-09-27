@@ -2,7 +2,8 @@ Don't use the command line tool - it's annoying
 
 Spring works like Gradle to set up a project. 
 
-start.spring.io
+
+## Go tostart.spring.io
 * gives all the options to create a spring app.
 * Choose Gradle
 * Choose Java
@@ -47,5 +48,7 @@ Link to CSS in the home.html
 <link href="/styles.css" rel="stylesheet" />
 ```
 And put a file called styles.css in static folder. 
+
+Open up VS Code for help with CSS (Spring wants you to pay them). 
 
 
