@@ -18,7 +18,7 @@ LIFO
 
 ```
 Stack s = new Stack();
-s.push(4;    <----------- stack now looks like: 73
+s.push(4);    <----------- stack now looks like: 73
 s.push(73);                                      4
 sopl(s.peek())                                   
 sopl(s.pop());
