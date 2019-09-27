@@ -22,6 +22,10 @@ https://docs.oracle.com/javase/tutorial/java/IandI/createinterface.html
 ### Class
 * 'a blueprint or prototype from which objects are created'
 * This 'class does not contain a main method... creating and using new Bicycle objects belongs to some other class in your application.'
+* An abstract class specifies implementation of some methods, but not others (it is not an interface... kinda between the interface and the class). You use the word extends to extend from an abstract class. 
+
+### Object
+Quote q = new Quote (); <---- q is an object... it's an instance of an object.
 
 ### Inheritance
 * 'mechanism for organizing and structuring your software'
@@ -39,6 +43,7 @@ class MountainBike extends Bicycle {
 ```
 
 ### Interface
+* It specifies methods without implementation (while a class implements methods, variables, etc). 
 * 'When a class implements an interface, it promises to provide the behavior published by that interface'
 * 'Methods form the object's interface with the outside world'
 * 'an interface is a group of related methods with empty bodies.'
