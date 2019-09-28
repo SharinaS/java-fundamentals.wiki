@@ -41,7 +41,6 @@ Thyme leaf attributes start with th:text
 <h3 th:text="${}"></h3>
 ```
 
-
 Link to CSS in the home.html
 ```
 <title>
@@ -50,5 +49,11 @@ Link to CSS in the home.html
 And put a file called styles.css in static folder. 
 
 Open up VS Code for help with CSS (Spring wants you to pay them). 
+
+To create an error page, simply create a new page in templates and type in the error you want. Title it error.html, I think, and write what you want. Can write error-404.html to get it even more easy. 
+
+Terminate versus Disconnect 
+* Disconnect leaves your server running in the background forever. Choose terminate!!!! It will stop the server.
+* If disconnect chosen, go to terminal and type in lsof -i:8080 to find the individual process to kill.
 
 
