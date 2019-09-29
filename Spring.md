@@ -2,7 +2,7 @@ Don't use the command line tool - it's annoying
 
 Spring works like Gradle to set up a project. 
 
-
+# Setup Instructions (created during a classroom demo at Code Fellows)
 ## Go tostart.spring.io
 * gives all the options to create a spring app.
 * Choose Gradle
@@ -56,4 +56,9 @@ Terminate versus Disconnect
 * Disconnect leaves your server running in the background forever. Choose terminate!!!! It will stop the server.
 * If disconnect chosen, go to terminal and type in lsof -i:8080 to find the individual process to kill.
 
+# Resources:
+### Spring User Guide with Demo Tutorial:
+https://spring.io/guides/gs/serving-web-content/
 
+### Thymeleaf - Accessing Data From Templates
+https://www.thymeleaf.org/doc/articles/springmvcaccessdata.html
