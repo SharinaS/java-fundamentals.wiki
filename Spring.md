@@ -62,3 +62,4 @@ https://spring.io/guides/gs/serving-web-content/
 
 ### Thymeleaf - Accessing Data From Templates
 https://www.thymeleaf.org/doc/articles/springmvcaccessdata.html
+https://www.thymeleaf.org/index.html
