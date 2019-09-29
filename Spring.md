@@ -3,7 +3,7 @@ Don't use the command line tool - it's annoying
 Spring works like Gradle to set up a project. 
 
 # Setup Instructions (created during a classroom demo at Code Fellows)
-## Go tostart.spring.io
+## Go to website: start.spring.io
 * gives all the options to create a spring app.
 * Choose Gradle
 * Choose Java
