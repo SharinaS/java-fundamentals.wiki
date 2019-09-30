@@ -8,7 +8,9 @@ https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/C
 https://github.com/codefellows/seattle-java-401d6/tree/master/class-10
 
 ### Oracle docs will show established methods:
-https://docs.oracle.com/javase/7/docs/api/java/util/Stack.html
+Stack --> https://docs.oracle.com/javase/7/docs/api/java/util/Stack.html
+
+Queue --> https://docs.oracle.com/javase/7/docs/api/java/util/Queue.html
 
 
 # Stacks 
