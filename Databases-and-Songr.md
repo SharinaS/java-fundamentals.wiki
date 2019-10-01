@@ -29,10 +29,12 @@ public class Album {
 ```
 
 ## application properties within resources
+Add the following to the application.properties file, found within Resources package
 ```
 spring.datasource.url=jdbc:postgresql://localhost:5432/emotions <----- note that the last line is the database name
 spring.datasource.username=ncarignan
 spring.datasource.password=password
+spring.jpa.hibernate.ddl-auto=create <------ adds a table to the database just once 
 ```
 
 ## Go to psql shell
@@ -42,4 +44,39 @@ psql
 CREATE DATABASE emotions;
 \c emotions 
 \dt
+```
+
+## Make a new class
+Call it EmotionRepository.java
+
+```
+//JpaRespository <Type, IDentifier Type
+public interface EmotionRepository extends JpaRepository<Emotion, Long> {
+```
+This code knows we are connected to postgress, and will set us up to update, delete, get things, filter things, etc within the database. 
+
+Emotion is the class, and Long is the type that ID is set to. In our case, it was Long Id. 
+
+## Go to HomeController
+First thing, in public class HomeController, load the emotionaRepository
+```
+public class HomeController {
+  @Autowired
+  EmotionRepository emotionRepository;
+}
+```
+Replace the Model information in the appropriate method, with:
+```
+@GetMapping
+public String getTheEmotions(Model m) {
+  List<Emotion> feelings = emotionRepository.findAll(); <---- setting it as a list
+  m.addAttribute("feelings", feelings);
+  return "emotions"
+}
+```
+
+## Check database from terminal
+```
+\dt
+\dt emotion <---- to see contents of table
 ```
