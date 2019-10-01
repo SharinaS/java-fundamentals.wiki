@@ -1,0 +1,43 @@
+Function Name
+1. getBlogPost()
+2. addBlogPost()
+3. updateBlogPost()
+4. deleteBlogPost()
+
+English
+1. get one blog post
+2. add blog post
+3. update blog post
+4. delete blog post
+
+HTTP
+1. GET
+2. POST
+3. PUT
+4. DELETE
+
+PATH
+1. /get-one
+2. /blog-post
+3. /blog-post
+4. /blog-post
+
+CRUD
+1. read
+2. create
+3. update
+4. delete
+
+## CRUD
+Create, Read, Update, Delete
+
+### Three ways to pass data with HTTP
+* Query parameter
+* request body - form will put data into the request body, or you can use jquery, or superagent on the frontend
+* add it to the path - path variable
+
+Lives in the URL:
+* path variable
+* Query parameter
+
+
