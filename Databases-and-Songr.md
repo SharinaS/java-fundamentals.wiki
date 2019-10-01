@@ -88,3 +88,14 @@ check database
 ```
 SELECT * FROM emotion;
 ```
+
+## Go to Emotion.java
+Make sure there's a default constructor in Emotion.java
+``` 
+public emotion () {}
+```
+
+## Go back to applications.
+Comment out: `spring.jpa.hibernate.ddl-auto=create` so that we don't override ourselve every time after the first database load. 
+
+... or change to: `spring.jpa.hibernate.ddl-auto=update` 
