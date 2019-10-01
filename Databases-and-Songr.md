@@ -80,3 +80,11 @@ public String getTheEmotions(Model m) {
 \dt
 \dt emotion <---- to see contents of table
 ```
+## Insert Data Into DB
+```
+INSERT INTO emotion (emotion_name, reason, strength) VALUES ('sleepy', 'lack of sleep', 9)
+```
+check database
+```
+SELECT * FROM emotion;
+```
