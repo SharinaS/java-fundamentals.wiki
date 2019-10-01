@@ -1,9 +1,7 @@
-Don't use the command line tool - it's annoying
-
-Spring works like Gradle to set up a project. 
-
 # Setup Instructions (created during a classroom demo at Code Fellows)
-## Go to website: start.spring.io
+(Spring works like Gradle to set up a project) 
+
+### Go to website: start.spring.io
 * gives all the options to create a spring app.
 * Choose Gradle
 * Choose Java
@@ -17,7 +15,7 @@ Spring works like Gradle to set up a project.
 
 When the file is run, go to the port it specifies to see the whitelabel error. 
 
-Create a controller 
+### Create a controller 
 * New file - Java Class "HomeController.java"
 * Use annotations to set this controller up
 * Add annotation called @Controller <---- tells spring to look here for routes ---> and write a method
@@ -36,11 +34,13 @@ public class HomeController {
 * Type some stuff into the HTML file
 * Update the build and refresh the website and you'll see a website without errors!
 
+### Thymeleaf
 Thyme leaf attributes start with th:text
 ```
 <h3 th:text="${}"></h3>
 ```
 
+### CSS
 Link to CSS in the home.html
 ```
 <title>
@@ -52,9 +52,21 @@ Open up VS Code for help with CSS (Spring wants you to pay them).
 
 To create an error page, simply create a new page in templates and type in the error you want. Title it error.html, I think, and write what you want. Can write error-404.html to get it even more easy. 
 
-Terminate versus Disconnect 
+### Terminate versus Disconnect 
 * Disconnect leaves your server running in the background forever. Choose terminate!!!! It will stop the server.
 * If disconnect chosen, go to terminal and type in lsof -i:8080 to find the individual process to kill.
+
+# Annotation 
+### @RequestMapping 
+* used to map web requests onto particular handler classes and/or handler methods
+* Produces and Consumes attributes are available - they are new, so beware of old documentation and blog posts. * * Used to map web requests to Spring Controller Methods, ie, mapping an HTTP request to a method.
+* @PathVariable - bind parts of the mapping URI to variables. Can use with Regex. 
+* Can extract the value of the id parameter using @RequestParam("id")annotation
+* Can define the parameters to narrow the request mapping
+* Usually use just one @RequestMapping for a single controller method
+
+# Databases - Uses Spring Data JPA
+* Creates automatic repository implementations at runtime
 
 # Resources:
 ### Spring User Guide with Demo Tutorial:
@@ -66,3 +78,9 @@ https://www.thymeleaf.org/index.html
 
 ### Class Demo on Making a basic website and using params and queries
 
+### Annotation @RequestMapping
+https://www.baeldung.com/spring-requestmapping
+
+### Spring Guide on Databases and Repositories
+https://spring.io/guides/gs/accessing-data-jpa/
+https://www.baeldung.com/spring-data-repositories
