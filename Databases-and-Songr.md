@@ -99,3 +99,37 @@ public emotion () {}
 Comment out: `spring.jpa.hibernate.ddl-auto=create` so that we don't override ourselve every time after the first database load. 
 
 ... or change to: `spring.jpa.hibernate.ddl-auto=update` 
+
+# Post data
+## Adding a form
+### Go to HTML page
+Make a form
+```
+<form action="/emotion" method="POST">
+  <input type="text" name= "emotionName="> name
+  <input type="text" name= "emotionStrength="> strength
+  <input type="text" name= "emotionReason="> reason
+  etc
+```
+
+### Go to Controller page (like HomeController)
+Create a redirect so when form is filled out, the user is then directed over to another page.
+```
+@PostMapping("/emotions")
+public RedirectView addTheEmotions() {   <---- want to return a redirect
+  return new RedirectView("/emotions"); <------- creating an instance of a class here
+}
+```
+Alternatively, can get more complicated - parameters can map to the body - and add data to the database!
+```
+@PostMapping("/emotions")
+public RedirectView addTheEmotions(String emotionName, String reason, int strength) { 
+
+  // add the stuff put into the form into the database
+  Emotion em = new Emotion(emotionName, strength, reason);
+  emotionRepository.save(em);  
+
+  return new RedirectView("/emotions");
+}
+```
+
