@@ -145,20 +145,3 @@ public RedirectView addTheEmotions(String emotionName, String reason, int streng
 ```
 Should now see the stuff the person put into the form in the database, and the same stuff on the emotions page. 
 
-# Relationships
-## One to One
-Annotation: @OneToOne
-
-Create instances, persist both instances, establish the relationship
-
-## One to Many
-Annotation: @OneToMany and @ManyToOne
-What is a repository?
-What does curl do?
-
-## Many to Many
-Annotation: @ManyToMany
-
-# Resources:
-## Making relationships and testing relationships: 
-https://www.baeldung.com/spring-data-rest-relationships
