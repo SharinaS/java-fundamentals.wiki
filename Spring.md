@@ -68,6 +68,16 @@ To create an error page, simply create a new page in templates and type in the e
 # Databases - Uses Spring Data JPA
 * Creates automatic repository implementations at runtime
 
+# When two many things are running on a port:
+Find the port that is listening (look for LISTEN)
+```
+$ lsof -i:8080
+```
+Kill the port PID, for example:
+```
+$ kill 20220
+```
+
 # Resources:
 ### Spring User Guide with Demo Tutorial:
 https://spring.io/guides/gs/serving-web-content/
