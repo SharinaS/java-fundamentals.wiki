@@ -48,6 +48,9 @@ CREATE DATABASE emotions;
 ```
 
 ## Make a new class
+
+Put it in the Models package.
+
 Call it EmotionRepository.java
 
 ```
