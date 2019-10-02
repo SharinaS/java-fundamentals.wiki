@@ -17,6 +17,13 @@ https://github.com/codefellows/seattle-java-401d6/tree/master/class-13
 Annotation: @ManyToMany
 * Most common in the world
 
+# What is a repository?
+* The things that let us interact with the data in the database
+* PostGres acts as a server to our app, by the way. 
+* a repository acts as a client to postgres.
+
+# What does curl do?
+
 # Resources:
 ## Making relationships and testing relationships: 
 https://www.baeldung.com/spring-data-rest-relationships
@@ -25,9 +32,3 @@ https://www.baeldung.com/spring-data-rest-relationships
 songr application demo with class Reason:
 * https://github.com/codefellows/seattle-java-401d6/tree/master/class-13
 
-# What is a repository?
-* The things that let us interact with the data in the database
-* PostGres acts as a server to our app, by the way. 
-* a repository acts as a client to postgres.
-
-# What does curl do?
