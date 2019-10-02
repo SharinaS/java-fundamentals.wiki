@@ -13,9 +13,6 @@ https://github.com/codefellows/seattle-java-401d6/tree/master/class-13
 * These two choices indicate that one of this versus many to one. 
 * When you get it wrong, you'll get an error, that something that JPA can't turn the one to a list, or something.
 
-
-
-
 ## Many to Many
 Annotation: @ManyToMany
 * Most common in the world
