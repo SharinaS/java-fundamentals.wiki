@@ -17,7 +17,6 @@ In the file we took the fragment from, we tell thymeleaf we want that fragment i
 ```
 <div th:replace=" fragments/common :: nav"> </div>
 ```
-### For some code example from class, see:
 
 
 
