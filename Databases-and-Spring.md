@@ -67,6 +67,10 @@ First thing, in public class HomeController, load the emotionaRepository
 public class HomeController {
   @Autowired
   EmotionRepository emotionRepository;
+  
+  your other code from prior work...
+  blah...
+  blah...
 }
 ```
 Replace the Model information in the appropriate method, with:
