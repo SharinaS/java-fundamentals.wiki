@@ -5,10 +5,16 @@ Annotation: @OneToOne
 Create instances, persist both instances, establish the relationship
 
 ## One to Many
-Annotation: @OneToMany and @ManyToOne
-What is a repository?
-What does curl do?
+### Class demo within songr app
+https://github.com/codefellows/seattle-java-401d6/tree/master/class-13
+
+### Annotation: @OneToMany and @ManyToOne
 * Example: Like our restaurants to our review class.
+* These two choices indicate that one of this versus many to one. 
+* When you get it wrong, you'll get an error, that something that JPA can't turn the one to a list, or something.
+
+
+
 
 ## Many to Many
 Annotation: @ManyToMany
@@ -21,3 +27,10 @@ https://www.baeldung.com/spring-data-rest-relationships
 ## Class Demo on Database Relationships:
 songr application demo with class Reason:
 * https://github.com/codefellows/seattle-java-401d6/tree/master/class-13
+
+# What is a repository?
+* The things that let us interact with the data in the database
+* PostGres acts as a server to our app, by the way. 
+* a repository acts as a client to postgres.
+
+# What does curl do?
