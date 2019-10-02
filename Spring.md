@@ -78,6 +78,10 @@ https://www.thymeleaf.org/index.html
 
 ### Class Demo on Making a basic website and using params and queries
 
+### Class demo on adding a database to Spring
+* Class demo: https://github.com/codefellows/seattle-java-401d6/tree/master/class-12
+* My class notes: https://github.com/SharinaS/java-fundamentals/wiki/Databases-and-Spring
+
 ### Annotation @RequestMapping
 https://www.baeldung.com/spring-requestmapping
 
