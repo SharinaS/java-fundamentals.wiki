@@ -119,6 +119,9 @@ Make a form
   <input type="text" name= "emotionReason="> reason
   etc
 ```
+Note that you cannot DELETE anything within a form. Forms only GET and POST.
+
+POST requests change the state of the world; GET requests do not. Google finds all GET links it can find when it crawls through the website.
 
 ### Go to Controller page (like HomeController)
 Create a redirect so when form is filled out, the user is then directed over to another page.
