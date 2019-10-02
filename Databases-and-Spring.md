@@ -55,7 +55,7 @@ Call it EmotionRepository.java
 
 ```
 //JpaRespository <Type, IDentifier Type
-public interface EmotionRepository extends JpaRepository<Emotion, Long> {
+public interface EmotionRepository extends JpaRepository<Emotion, Long> { }
 ```
 This code knows we are connected to postgress, and will set us up to update, delete, get things, filter things, etc within the database. 
 
