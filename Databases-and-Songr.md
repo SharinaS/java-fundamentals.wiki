@@ -132,4 +132,5 @@ public RedirectView addTheEmotions(String emotionName, String reason, int streng
   return new RedirectView("/emotions");
 }
 ```
+Should now see the stuff the person put into the form in the database, and the same stuff on the emotions page. 
 
