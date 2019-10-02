@@ -22,9 +22,6 @@ Annotation: @ManyToMany
 * PostGres acts as a server to our app, by the way. 
 * a repository acts as a client to postgres.
 
-# What does curl do?
-
-
 # Resources:
 ## Making relationships and testing relationships: 
 https://www.baeldung.com/spring-data-rest-relationships
