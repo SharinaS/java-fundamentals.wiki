@@ -16,8 +16,10 @@ These tests run slower than End to End, but faster than Unit testing.
 ### Spring sets up the integration testing
 * Allows you to test a mock MVC (you pretend to make requests, but there's no internet involved). 
 
-### Spring demo:
+### Spring Integration Testing demo:
 See demo code from songr application for testing info - see "SongrApplicationTests.java" --> https://github.com/codefellows/seattle-java-401d6/tree/master/class-13/songr
+
+Demo uses this resource: https://www.baeldung.com/integration-testing-in-spring
 
 ## Unit Testing
 A test that is very small
