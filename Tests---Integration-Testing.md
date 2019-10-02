@@ -6,8 +6,7 @@ You test the entire thing, because you have dependencies on external factors
 These tests run slowly because they are relying on so much code.
 
 ## Integration Testing
-More on the end to end side, but it doesn't entirely test the system.
-* It tests a large part of the app, or at least speficially how two things in the app link together
+Like the end to end side, it's thorough, but it doesn't entirely test the system like End to End does. It tests a large part of the app, or at least specifically how two things in the app link together
 
 It has some dependencies (ie, the database)
 
