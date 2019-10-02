@@ -24,6 +24,7 @@ Annotation: @ManyToMany
 
 # What does curl do?
 
+
 # Resources:
 ## Making relationships and testing relationships: 
 https://www.baeldung.com/spring-data-rest-relationships
@@ -31,4 +32,8 @@ https://www.baeldung.com/spring-data-rest-relationships
 ## Class Demo on Database Relationships:
 songr application demo with class Reason:
 * https://github.com/codefellows/seattle-java-401d6/tree/master/class-13
+
+## My own albums project 
+* Main page has title and image, both linkable
+* When linked to title, a new page opens that has that particular albums info. User can add in more songs for each album (one to many relationship)
 
