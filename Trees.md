@@ -1,6 +1,9 @@
 # Resources:
-### Notes from CodeFellows - nice diagrams
+### Writeup from CodeFellows - nice diagrams
 https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-15/resources/Trees.html
+
+### Drawings from Code Fellows 401 Java class:
+https://github.com/codefellows/seattle-java-401d6/tree/master/class-14
 
 # Trees
 A treenode has a value, a left and a right. 
