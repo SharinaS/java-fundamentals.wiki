@@ -112,5 +112,5 @@ All values smaller than the root are placed to the left, and all values greater 
 ### Balanced Tree
 All leaves are within one 1 h of each other, where h is the height of the tree. if the person uses d, that is referring to depth of the tree.
 
-Big O is O(log n) 
+Big O - Sorting is O(log n) time
 log2(1000000000) is only 29.9
