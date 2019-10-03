@@ -3,10 +3,13 @@
 https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-15/resources/Trees.html
 
 # Trees
-## TreeNodes
 A treenode has a value, a left and a right. 
 
-## Traversals available when dealing with a tree:
+Two Search Types:
+* Depth First
+* Breadth First
+
+## Depth First
 1. Depth First has three ways to travels the HEIGHT of a tree. Each way has a pattern it travels:
 ### (1) Preorder - root, left, right
 ```
@@ -75,7 +78,8 @@ PostOrder Print(Node root) {
 }
 ```
 
-2. Breadth First - Iterates through a tree by traveling through each level of the tree, node by node. 
+## Breadth First 
+Iterates through a tree by traveling through each level of the tree, node by node. 
 * Uses a queue 
 ```
 ALGORITHM BreadthFirst(root)
@@ -96,8 +100,8 @@ ALGORITHM BreadthFirst(root)
 			breadth.Enqueue(front.RightChild)
 ```
 
-## Binary Trees
+# Binary Trees
 Only contain at most 2 children. No particular sorting order exists for binary trees. Add nodes where ever there's space.
 
-## Binary Search Trees
+# Binary Search Trees
 All values smaller than the root are placed to the left, and all values greater than the root are placed to the right. Note that this is different than a binary tree.
