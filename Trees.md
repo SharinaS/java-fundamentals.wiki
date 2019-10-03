@@ -13,7 +13,7 @@ Two Search Types:
 * Breadth First
 
 ## Depth First
-1. Depth First has three ways to travels the HEIGHT of a tree. Each way has a pattern it travels:
+Depth First has three ways to travels the HEIGHT of a tree.
 ### (1) Preorder - root, left, right
 ```
 ALGORITHM PreOrder(node)
