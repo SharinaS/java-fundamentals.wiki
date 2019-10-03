@@ -64,3 +64,9 @@ ALGORITHM BreadthFirst(root)
 		if front.RightChild is not NULL
 			breadth.Enqueue(front.RightChild)
 ```
+
+## Binary Trees
+Only contain at most 2 children. No particular sorting order exists for binary trees. Add nodes where ever there's space.
+
+## Binary Search Trees
+All values smaller than the root are placed to the left, and all values greater than the root are placed to the right. Note that this is different than a binary tree.
