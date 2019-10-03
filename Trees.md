@@ -112,6 +112,8 @@ All values smaller than the root are placed to the left, and all values greater 
 ### Balanced Tree
 All leaves are within one 1 h of each other, where h is the height of the tree. if the person uses d, that is referring to depth of the tree.
 
+If no two values of depth are no more than 1 away from each other, it's a balanced tree. If the depth of one branch is greater or lesser than the depth of another branch by > 1, it's not a balanced tree.
+
 ### Big O
 For a Balanced Tree: Big O - Sorting is O(log n) time
 * log2(1000000000) is only 29.9
