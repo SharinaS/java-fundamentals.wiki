@@ -119,3 +119,5 @@ For a Balanced Tree: Big O - Sorting is O(log n) time
 * log2(1000000000) is only 29.9
 
 For a mostly balanced tree, Big O is O(n) where n is the height of the tree. Usually written like O(h). 
+
+Regarding Space, O(1). 
