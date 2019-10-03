@@ -20,7 +20,10 @@ ALGORITHM PreOrder(node)
         PreOrder(node.LeftChild)
 
     if node.RightChild is not NULL
-        PreOrder(node.RightChild)```(2) Inorder - left, root, right```ALGORITHM InOrder(node)
+        PreOrder(node.RightChild)
+```
+(2) Inorder - left, root, right```ALGORITHM InOrder(node)
+```
 // INPUT <-- root node
 // OUTPUT <-- inorder output of tree nodes
 
