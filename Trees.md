@@ -65,7 +65,14 @@ ALGORITHM PostOrder(node)
 
     OUTPUT <-- node.Value
 ```
-
+Recursion Option:
+```
+PostOrder Print(Node root) {
+  print(root.value);
+  if(left not null) PostOrderPrint(root.left)
+  if(right not null) PostOrderPrint(root.right)
+}
+```
 
 2. Breadth First - Iterates through a tree by traveling through each level of the tree, node by node. 
 * Uses a queue 
