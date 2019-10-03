@@ -30,8 +30,9 @@ preOrder Print(Node root) {
   if(right not null) preOrderPrint(root.right)
 }
 ```
-### (2) Inorder - left, root, right```ALGORITHM InOrder(node)
+### (2) Inorder - left, root, right 
 ```
+ALGORITHM InOrder(node)
 // INPUT <-- root node
 // OUTPUT <-- inorder output of tree nodes
 
