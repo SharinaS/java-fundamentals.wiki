@@ -1,9 +1,11 @@
 # Resources:
-###
-Notes from CodeFellows - nice diagrams
+### Notes from CodeFellows - nice diagrams
 https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-15/resources/Trees.html
 
-Tree
+# Trees
+## TreeNodes
+A treenode has a value, a left and a right. 
+
 ## Traversals available when dealing with a tree:
 1. Depth First has three ways to travels the HEIGHT of a tree. Each way has a pattern it travels:
 (1) Preorder - root, left, right
