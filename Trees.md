@@ -46,8 +46,8 @@ preOrder Print(Node root) {
 Recursion Option:
 ```
 InOrder Print(Node root) {
-  print(root.value);
   if(left not null) InOrderPrint(root.left)
+  print(root.value);
   if(right not null) InOrderPrint(root.right)
 }
 ```
@@ -68,9 +68,9 @@ ALGORITHM PostOrder(node)
 Recursion Option:
 ```
 PostOrder Print(Node root) {
-  print(root.value);
   if(left not null) PostOrderPrint(root.left)
   if(right not null) PostOrderPrint(root.right)
+  print(root.value);
 }
 ```
 
