@@ -31,7 +31,7 @@ ALGORITHM PreOrder(node)
 
     if node.RightChild is not null
         InOrder(node.RightChild)```
-
+```
 (3) Postorder - left, right, root
 ```
 ALGORITHM PostOrder(node)
