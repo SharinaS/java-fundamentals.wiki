@@ -8,7 +8,7 @@ A treenode has a value, a left and a right.
 
 ## Traversals available when dealing with a tree:
 1. Depth First has three ways to travels the HEIGHT of a tree. Each way has a pattern it travels:
-(1) Preorder - root, left, right
+### (1) Preorder - root, left, right
 ```
 ALGORITHM PreOrder(node)
 // INPUT <-- root Node
@@ -22,7 +22,15 @@ ALGORITHM PreOrder(node)
     if node.RightChild is not NULL
         PreOrder(node.RightChild)
 ```
-(2) Inorder - left, root, right```ALGORITHM InOrder(node)
+Recursion Option:
+```
+preOrder Print(Node root) {
+  print(root.value);
+  if(left not null) preOrderPrint(root.left)
+  if(right not null) preOrderPrint(root.right)
+}
+```
+### (2) Inorder - left, root, right```ALGORITHM InOrder(node)
 ```
 // INPUT <-- root node
 // OUTPUT <-- inorder output of tree nodes
@@ -35,7 +43,15 @@ ALGORITHM PreOrder(node)
     if node.RightChild is not null
         InOrder(node.RightChild)```
 ```
-(3) Postorder - left, right, root
+Recursion Option:
+```
+InOrder Print(Node root) {
+  print(root.value);
+  if(left not null) InOrderPrint(root.left)
+  if(right not null) InOrderPrint(root.right)
+}
+```
+### (3) Postorder - left, right, root
 ```
 ALGORITHM PostOrder(node)
 // INPUT <-- root node
@@ -47,7 +63,9 @@ ALGORITHM PostOrder(node)
     if node.RightChild is not null
         InOrder(node.RightChild)
 
-    OUTPUT <-- node.Value```
+    OUTPUT <-- node.Value
+```
+
 
 2. Breadth First - Iterates through a tree by traveling through each level of the tree, node by node. 
 * Uses a queue 
