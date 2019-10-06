@@ -1,5 +1,3 @@
-## Code Example from Code401 Java Michelle Fereirrae
-https://github.com/codefellows/seattle-java-401d6/tree/master/class-09
 
 ## Anatomy of Recursion
 ### Base case:
@@ -15,3 +13,9 @@ When dealing with lots of pointers in the code, especially when there are temps 
 
 ## Performance
 The stack takes up space in the computer. Recursion increases the stack space, in terms of stack frames, so this can be a downside. If you have a horribly long linked list, you can get a stack overflow in recursion. 
+
+# Resources
+### Code Example from Code401 Java Michelle Fereirrae
+https://github.com/codefellows/seattle-java-401d6/tree/master/class-09
+### My trees wiki
+https://github.com/SharinaS/java-fundamentals/wiki/Trees
