@@ -48,7 +48,7 @@ ALGORITHM InOrder(node)
     OUTPUT <-- node.Value
 
     if node.RightChild is not null
-        InOrder(node.RightChild)```
+        InOrder(node.RightChild)
 ```
 Recursion Option:
 ```
