@@ -34,3 +34,6 @@ songr application demo with class Reason:
 * Main page has title and image, both linkable
 * When linked to title, a new page opens that has that particular albums info. User can add in more songs for each album (one to many relationship)
 
+## System Primer
+https://github.com/donnemartin/system-design-primer
+
