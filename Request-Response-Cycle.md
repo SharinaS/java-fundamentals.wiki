@@ -9,6 +9,10 @@ This resource supplies code on how to read code on a website and print it out to
 internetDemo:
 * https://github.com/codefellows/seattle-java-401d6/tree/master/class-09
 
+### What-Happens-When 
+An attempt to answer the age-old interview question: "What happens when you type google.com into your browser and press enter?
+* https://github.com/alex/what-happens-when
+
 # Real life Occurrences of HTTP Requests
 1. As a user on a computer
 2. Using Ajax
