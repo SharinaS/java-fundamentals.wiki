@@ -45,3 +45,30 @@ A runtime exception
 Build this after creating authentication. 
 
 Use `AccessDecisionManager`.
+
+# Demo
+## WebSecurityConfig 
+Pulled directly from: https://spring.io/guides/gs/securing-web/
+
+Allows people to access the site through the home page = ("/"), past the login page. it also specifies you can log out of the app
+```
+@Configuration
+@EnableWebSecurity
+public class WebSecurityConfig extends WebSecurityConfigurerAdapter {
+    @Override
+    protected void configure(HttpSecurity http) throws Exception {
+        http
+            .authorizeRequests()
+                .antMatchers("/").permitAll()
+                .anyRequest().authenticated()
+                .and()
+            .formLogin()
+                .loginPage("/login")
+                .permitAll()
+                .and()
+            .logout()
+                .permitAll();
+    }
+
+```
+
