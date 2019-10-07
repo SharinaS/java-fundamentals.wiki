@@ -1,0 +1,44 @@
+# Resources
+### Spring Documents
+https://spring.io/guides/topicals/spring-security-architecture/
+
+### Spring Auth Cheat Sheet
+https://github.com/codefellows/seattle-java-401d2/blob/master/SpringAuthCheatSheet.md
+
+# Spring Web Security
+In the web tier, "Servlet" `Filters` deal with Spring Security. There are multiple handlers for a single HTTP request, with a thick layering of filters between the Client and the "Servlet, plus filters that exist inside other filters as layers of "indirection."
+
+All filters inside Spring Security are unknown to the container. 
+
+@Bean is involved.
+
+Spring Security works with threads, because there are many downstream consumers.
+
+# Authentication and Authorization
+These are two independent problems that are huge in application security. In Spring, these two things are separated, secondary the the architecture of Spring. 
+
+## Authentication (who are you?)
+### AuthenticationManager
+```
+public interface AuthenticationManager {
+
+  Authentication authenticate(Authentication authentication)
+    throws AuthenticationException;
+
+}
+```
+1. Returns an `Authentication` if the input is valid
+2. Throws an `AuthenticationException` if the input is invalid
+3. Returns null if it's uncertain
+
+To get common authentication manager features set up in the application, you can use the: `AuthenticationManagerBuilder`
+* Uses @Autowired
+
+### AuthenticationException
+A runtime exception
+
+
+## Authorization (what are you allowed to do?)
+Build this after creating authentication. 
+
+Use `AccessDecisionManager`.
