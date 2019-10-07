@@ -47,7 +47,7 @@ Build this after creating authentication.
 Use `AccessDecisionManager`.
 
 # Demo
-## WebSecurityConfig 
+## WebSecurityConfig.java (within config file)
 Pulled directly from: https://spring.io/guides/gs/securing-web/
 
 Allows people to access the site through the home page = ("/"), past the login page. it also specifies you can log out of the app
