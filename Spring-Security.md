@@ -47,9 +47,22 @@ Build this after creating authentication.
 Use `AccessDecisionManager`.
 
 # Demo
+From lecture Oct 7, 2019 - https://github.com/codefellows/seattle-java-401d6/tree/master/class-16
+
 ## WebSecurityConfig.java (within config file)
 Pulled directly from: https://spring.io/guides/gs/securing-web/
 
+csrf() = cross site reinforced forgery
+* must disable it
+
+Add @Bean code from demo to decrypt the password.
+```
+    @Bean
+    public PasswordEncoder passwordEncoder() {
+        BCryptPasswordEncoder bCryptPasswordEncoder = new BCryptPasswordEncoder();
+        return bCryptPasswordEncoder;
+    }
+```
 Allows people to access the site through the home page = ("/"), past the login page. it also specifies you can log out of the app
 ```
 @Configuration
@@ -59,7 +72,7 @@ public class WebSecurityConfig extends WebSecurityConfigurerAdapter {
     protected void configure(HttpSecurity http) throws Exception {
         http
             .authorizeRequests()
-                .antMatchers("/").permitAll()
+                .antMatchers("/").permitAll()  <--------- check demo code
                 .anyRequest().authenticated()
                 .and()
             .formLogin()
@@ -69,6 +82,53 @@ public class WebSecurityConfig extends WebSecurityConfigurerAdapter {
             .logout()
                 .permitAll();
     }
-
 ```
+## Make a class called ApplicationUser
+Put it within models package (next to config package)
+
+This is step1 of the cheatsheet
+
+## Make a repository called ApplicationUserRepository
+Put it within models package
+
+This is step1 of the cheatsheet
+
+## Make a package for controllers
+Put home controller in this package
+
+### Make ApplicationUserController.java
+Create users - use a Post request with ("/signup")
+```
+@PostMapping("/signup")
+```
+Takes in a username and a password.
+* create a user + salt * hash the password
+* save it to a database
+* send user back to homepage
+
+Use Postman to see if it works - http://localhost:8080/signup
+* key is username, value Sharina
+* key is password, value password
+
+## We now get to make the login page at "/login"
+### Go to ApplicationUsersController.java again
+```
+@Mapping
+```
+### Create a template called login.html
+* It has a form with "POST" as the method - this creates a new session for the user. 
+* You must have a POST, because you want the login information far from the URL (which would be GET)
+
+## Step 4 - ApplicationUser implements UserDetails
+Make a class in config called UserDetailsServiceImpl
+
+Make a model called ApplicationUser.java
+
+## Step 5 - WebSecurityConfig extends WebSecurityConfigurerAdapter
+### Go back to WebSecurityConfig.java
+Work in protected void configure(AuthenticationManagerBuilder auth) {}
+
+Copy paste public AuthenticationManager authenticationManagerBean() method with decorators.
+
+
 
