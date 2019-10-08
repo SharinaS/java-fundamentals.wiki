@@ -8,6 +8,9 @@ Securing a Web App:
 ### Spring Auth Cheat Sheet
 https://github.com/codefellows/seattle-java-401d2/blob/master/SpringAuthCheatSheet.md
 
+### My own webapp using Spring Security
+https://github.com/SharinaS/codefellowship
+
 # Spring Web Security
 In the web tier, "Servlet" `Filters` deal with Spring Security. There are multiple handlers for a single HTTP request, with a thick layering of filters between the Client and the "Servlet, plus filters that exist inside other filters as layers of "indirection."
 
