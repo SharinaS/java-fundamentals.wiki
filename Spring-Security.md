@@ -130,5 +130,8 @@ Work in protected void configure(AuthenticationManagerBuilder auth) {}
 
 Copy paste public AuthenticationManager authenticationManagerBean() method with decorators.
 
+## Go to HomeController
+Add in Principal p, Model m in argument for public String getHome
+* Displays who's actually logged in. 
 
-
+Go to home.html view and add in a <h2> Hello, [[${username}]]... 
