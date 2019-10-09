@@ -24,7 +24,7 @@ r is user
 w is group
 x is others
 
-Checkout the Wiki article: Chmod
+Checkout the Wiki article: Chmod -- https://en.wikipedia.org/wiki/Chmod
 
 Can Chmod a file to give specific permissions like this:
 ```
