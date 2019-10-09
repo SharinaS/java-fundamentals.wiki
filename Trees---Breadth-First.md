@@ -1,6 +1,6 @@
 While Depth first works great with recursion, Breadth First needs a queue. 
 
-Start by putting a node in a queue. while (queue is not empty), pop a node off, print it, then put its children in the queue.
+Start by putting a node in a queue. while (queue is not empty), dequeue a node off, print it, then put its children in the queue.
 ```
 while (!queue.isempty())
 n = queue.dequeue()
