@@ -16,9 +16,9 @@ https://github.com/codefellows/seattle-java-401d6/tree/master/class-13
 ## Many to Many
 Most common in the world
 ### Annotations needed: 
-@ManyToMany
-@JoinTable
-@JoinColumn
+* @ManyToMany
+* @JoinTable
+* @JoinColumn
 ### Example:
 An employee can have many projects, while a project may have multiple employees working on it. The employee table would have `employee_id` as a primary key, the project table would have `project_id`, and a required join table would be made, called 'employee_project.'
 
