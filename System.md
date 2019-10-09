@@ -14,7 +14,7 @@ Or
 # Command line flags
 single dash means it treats each character individually
 
-# Terminal Permissions
+# Terminal Permissions - Chmod
 Access information about permissions for files with:
 ```
 ls -l
