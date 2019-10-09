@@ -14,8 +14,26 @@ https://github.com/codefellows/seattle-java-401d6/tree/master/class-13
 * When you get it wrong, you'll get an error, that something that JPA can't turn the one to a list, or something.
 
 ## Many to Many
-Annotation: @ManyToMany
-* Most common in the world
+Most common in the world
+### Annotations needed: 
+@ManyToMany
+@JoinTable
+@JoinColumn
+### Example:
+An employee can have many projects, while a project may have multiple employees working on it. The employee table would have `employee_id` as a primary key, the project table would have `project_id`, and a required join table would be made, called 'employee_project.'
+
+### The Join Table
+Code snippit from https://www.baeldung.com/hibernate-many-to-many:
+```
+@ManyToMany(cascade = { CascadeType.ALL })
+    @JoinTable(
+        name = "Employee_Project", 
+        joinColumns = { @JoinColumn(name = "employee_id") }, 
+        inverseJoinColumns = { @JoinColumn(name = "project_id") }
+    )
+```
+
+
 
 # What is a repository?
 * The things that let us interact with the data in the database
@@ -27,13 +45,16 @@ Annotation: @ManyToMany
 https://www.baeldung.com/spring-data-rest-relationships
 
 ## Class Demo on Database Relationships:
-songr application demo with class Reason:
+### songr application demo with class Reason:
 * https://github.com/codefellows/seattle-java-401d6/tree/master/class-13
 
-## My own albums project 
+### My own albums project 
 * Main page has title and image, both linkable
 * When linked to title, a new page opens that has that particular albums info. User can add in more songs for each album (one to many relationship)
 
-## System Primer
+### System Primer
 https://github.com/donnemartin/system-design-primer
+
+### Hibernate Many to Many: Annotation Tutorial
+https://www.baeldung.com/hibernate-many-to-many
 
