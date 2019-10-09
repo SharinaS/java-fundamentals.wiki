@@ -8,6 +8,9 @@ Create instances, persist both instances, establish the relationship
 ### Class demo within songr app
 https://github.com/codefellows/seattle-java-401d6/tree/master/class-13
 
+### Class demo from Code Fellows 401Javad6 - dragons app with one to many
+https://github.com/codefellows/seattle-java-401d6/tree/master/class-17/dragons
+
 ### Annotation: @OneToMany and @ManyToOne
 * Example: Like our restaurants to our review class.
 * These two choices indicate that one of this versus many to one. 
@@ -15,6 +18,10 @@ https://github.com/codefellows/seattle-java-401d6/tree/master/class-13
 
 ## Many to Many
 Most common in the world
+
+### Lecture example from Code Fellows 401d6 for many to many relationship with many dragons to many quests: 
+https://github.com/codefellows/seattle-java-401d6/tree/master/class-18
+
 ### Annotations needed: 
 * @ManyToMany
 * @JoinTable
