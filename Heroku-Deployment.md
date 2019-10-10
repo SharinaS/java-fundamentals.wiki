@@ -1,0 +1,23 @@
+Pre-Deployment:
+Make sure your application.properties is reading the database from the system, not the file.
+
+spring.datasource.url=jdbc:${DATABASE_URL}
+
+Check gitignore for application properites - it should not be in there. 
+
+## Deployment
+If you have the Heroku CLI installed: 
+
+`heroku create`
+
+`heroku addons:create heroku-postgresql`
+
+(makes the free version of heroku postgres
+
+`heroku config` - shows the postgress env 
+
+`git push heroku master`
+
+(because it's a Spring boot, it looks at everything and does a ton for you)
+
+
