@@ -20,4 +20,5 @@ If you have the Heroku CLI installed:
 
 (because it's a Spring boot, it looks at everything and does a ton for you)
 
-
+Go to the heroku dashboard to set up auto update:
+* Click Deploy --> Connect to GiHub button, pick your repo and check box to automatically deploy from master. 
