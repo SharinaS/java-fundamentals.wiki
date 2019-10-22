@@ -113,5 +113,14 @@ SharedPreferences.Editor editor = prefs.edit();
 
 See Resource: [Activity-LifeCycle](https://developer.android.com/guide/components/activities/activity-lifecycle) to determine what type of method may be needed to support lifecycle of the app, for android to call at the appropriate time. Figure 1 is gold. 
 
+## Intent Extras
+Key value pairs that can be added into an intent. They are temporary. Approximately like query parameters.
 
+### Example - We have a thing we type in that we want to buy, we go to the buying page, and we want that thing appear on the buying page. We have to pass the data regarding the item.
+* Over in MainActivity, add some extra info about exactly what thing is being purchased, with .putExtra(). 
+* Over in BuyItem.java, we need to add code that allows us to receive those extras - we want to grab data out of the intent. Can add in a:
+```
+String itemName = getIntent().getStringExtra("item");
+```
+* Note that there are parcelableExtra or SerializableExtra, so it can be serialized into the intent, and then deserialized, almost like JSON, where something is serialized and parced. 
 
