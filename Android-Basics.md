@@ -27,12 +27,54 @@ Class MainActivity
 ** Fetch you need in order to render the app
 ** Etc
 
-For Testing
+### For Testing
 * Set up testing versions for the version you want, and one for a slightly older version
 
-Toggle keys:
+### Toggle keys:
 * "B" on the programmer's keyboard will toggle between blueprint mode and actual view
 
-Scroll Views
+### Scroll Views
 * Go to Palette, click container, and scroll views and other fancy options are available.
+
+### Layout
+* Go to Palette, click layout, and there are ways to layout div-like sections within another element.
+* Linear layout provides a flex-box-like organization to the app. Very commonly used.
+
+### To make an area not show up until a person hits a button:
+* Change visibility to invisible. Just below layouts on the right hand side.
+* Set up an event listener for a button that makes the section visible upon a button click
+
+### Event Listener Example - To make a button show a section that was put invisible 
+* Check that button has an id value (in this example, id = button), and that the section we want to make visible has an id (id=results in this example).
+* Go to MainActivity.java
+* Grab that button using its id and the generated R (resource). This makes sure there actually is an id. Then, set an onClickListener, which uses lambdas in place of callback functions. Click on the red bulb next to the red squiggles and click on "replace lambda with anonymous class." We need to define a class in line, where we need that class. 
+
+[SEE EXAMPLE FOR THE CODE](https://github.com/codefellows/seattle-java-401d6/blob/master/class-26/BuyCheapStuff/app/src/main/java/com/ferreirae/buycheapstuff/MainActivity.java)
+
+# Activities and Intents
+### Activity
+Approximately the same as a page / view
+
+One activity is approximately a page
+
+The main activity is the one that is started when the app is launched. This one is very important. 
+
+Other activities can occur as well.
+
+To make a new activity, got to folder that holds MainActivity class, and make a new empty activity (same was as making a Java class, but scroll all the way down to the android options).
+
+### [Intent](https://developer.android.com/reference/android/content/Intent)
+How you, as the developer, state what you intend to happen next.
+
+There are:
+1. Explicit intents - this exact activity in my app. "I intend to start up this other activity now"
+2. Implicit intents - android, do this sort of thing. Such as, when you hit the share button, and lots of apps appear to help you share. Or, when you take/pick photo, or get directions, or call this number. So, any app, can say, hey, do you want to make a phone call with one of these many apps? Implicit intent allows the app to reroute to an entirely different app to allow the user to complete a task. Allows for a very high level of flexibility, but it does make the code a little more complicated. 
+
+Share is also called ACTION_SEND, by the way. Very popular to register for the app.
+ACTION_CALL (helps user to call)
+
+For demo code on making an implicit intent that lets a user buy something, see [lecture on October 21 from Code401d6](https://github.com/codefellows/seattle-java-401d6/blob/master/class-26/BuyCheapStuff/app/src/main/java/com/ferreirae/buycheapstuff/MainActivity.java)
+
+
+
 
