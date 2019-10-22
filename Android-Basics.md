@@ -90,12 +90,16 @@ Resource: https://developer.android.com/training/data-storage/shared-preferences
 
 ### Options
 1. Default shared preference for current activity
+  * Limited to just one activity
 2. Default shared preference for current app
+  * Things cannot be open by other applications, so it's secure in that way. 
+  * This one is usually the one to choose!
 3. Specific shared preference by filename
   * Could type the wrong filename
   * But, this means you can have a shared preference file that you can share across locations.
 
-
+### Code Example
+See Oct 22 Code401Javad6 class: SettingsActivity
 
 
 
