@@ -9,7 +9,14 @@ https://developer.android.com/training/basics/firstapp/running-app
 https://developer.android.com/training/basics/firstapp/building-ui
 
 ### Android Developer Fundamentals
-https://developer.android.com/guide/components/fundamentals
+* Fundamentals - https://developer.android.com/guide/components/fundamentals
+* Overview - https://developer.android.com/studio/intro
+
+### Buttons
+https://developer.android.com/guide/topics/ui/controls/button.html
+
+### Event Listeners
+https://developer.android.com/guide/topics/ui/ui-events.html
 
 # Building a basic App
 Choose a basic API that runs on at least 85% of the phones. Currently, that is Lollipop.
