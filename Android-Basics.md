@@ -86,6 +86,8 @@ For demo code on making an implicit intent that lets a user buy something, see [
 # Sharing Data Between Android App Pages
 Called Shared Preferences, aka Key-Value Data
 
+Shared preferences is like local storage.
+
 Resource: https://developer.android.com/training/data-storage/shared-preferences
 
 ### Options
