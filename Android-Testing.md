@@ -5,6 +5,13 @@ Allows you to write concise and reliable tests.
 Check out the [setup instructions](https://developer.android.com/training/testing/espresso/setup), but much of the Android Studio setup dependencies may already be setup.
 
 ### Steps
+* See Oct 22 class from Code401Javad6, specifically file: MainActivityEspressoTest.java
 * Add rules dependency from [setup](https://developer.android.com/training/testing/espresso/setup)
 * Create a new MainActivityEspressoTest
 * Copy a few tests from the [setup page](https://developer.android.com/training/testing/espresso/setup)
+
+## Record Your Espresso Test
+Go to Run up on top, and cick Record Your Espresso Test
+* You then (slowly) do a few actions (ie, add in a username, hit save). 
+* You can't fully trust it, so check over the code, especially regarding how it grabs a view.
+* It will output a bunch of code that is for testing!
