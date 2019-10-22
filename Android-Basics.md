@@ -50,6 +50,7 @@ Class MainActivity
 ### To make an area not show up until a person hits a button:
 * Change visibility to invisible. Just below layouts on the right hand side.
 * Set up an event listener for a button that makes the section visible upon a button click
+* See sample code from Code 401-Javad6: https://github.com/codefellows/seattle-java-401d6/blob/master/class-26/BuyCheapStuff/app/src/main/java/com/ferreirae/buycheapstuff/MainActivity.java
 
 ### Event Listener Example - To make a button show a section that was put invisible 
 * Check that button has an id value (in this example, id = button), and that the section we want to make visible has an id (id=results in this example).
