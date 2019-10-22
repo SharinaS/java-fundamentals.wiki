@@ -125,4 +125,5 @@ String itemName = getIntent().getStringExtra("item");
 * Note that there are parcelableExtra or SerializableExtra, so it can be serialized into the intent, and then deserialized, almost like JSON, where something is serialized and parced. 
 * Now, we grab the label from the page and set its text to be the item name BuyItem.java page, given this example.
 * Head back to MainActivity, and check that it is grabbing text that was typed in. We can create a String variable to hold that text, so we can output it on the Buy page.
-* Note that there are two lines of code added into class demo that allows the keyboard for the user to disappear once you hit submit.
+* Note that there are two lines of code added into class demo that allows the keyboard for the user to disappear once you hit submit.'
+* This all may be how we set up Task Titles for lab. 
