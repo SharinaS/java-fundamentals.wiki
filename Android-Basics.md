@@ -82,6 +82,19 @@ ACTION_CALL (helps user to call)
 
 For demo code on making an implicit intent that lets a user buy something, see [lecture on October 21 from Code401d6](https://github.com/codefellows/seattle-java-401d6/blob/master/class-26/BuyCheapStuff/app/src/main/java/com/ferreirae/buycheapstuff/MainActivity.java)
 
+# Sharing Data Between Android App Pages
+Called Shared Preferences, aka Key-Value Data
+
+Resource: https://developer.android.com/training/data-storage/shared-preferences
+
+### Options
+1. Default shared preference for current activity
+2. Default shared preference for current app
+3. Specific shared preference by filename
+  * Could type the wrong filename
+  * But, this means you can have a shared preference file that you can share across locations.
+
+
 
 
 
