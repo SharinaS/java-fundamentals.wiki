@@ -99,7 +99,19 @@ Resource: https://developer.android.com/training/data-storage/shared-preferences
   * But, this means you can have a shared preference file that you can share across locations.
 
 ### Code Example
-See Oct 22 Code401Javad6 class: SettingsActivity
+See Oct 22 Code401Javad6 class: SettingsActivity, build.gradle, and MainActivity
+* Add something to the page, in the example, it's a little plus sign.
+* Add method that allows an onclick method, in example, it's called onSaveButtonPressed(View view). 
+* Androidx is a class that has older options - have to add a couple things in the build.gradle file as a dependency.
+* Must create the editor for the shared preference by calling .edit on the instance of SharedPreferences. 
+```
+SharedPreferences.Editor editor = prefs.edit();
+```
+* Now, save the key, value pair
+* We know we saved the key value pair, in this case, a username, by adding in a textview on the top of the page. Add in a static "Hi", and fetch the data from shared prefs. 
+* Note that the onCreate method runs upon startup of the app. If you put something to be updated with key-value pairs in this method, it will only update upon start of the app. Meanwhile, onResume() is called upon continuing activity, so adding a username to top of page better in this method. 
+
+See Resource: [Activity-LifeCycle](https://developer.android.com/guide/components/activities/activity-lifecycle) to determine what type of method may be needed to support lifecycle of the app, for android to call at the appropriate time. Figure 1 is gold. 
 
 
 
