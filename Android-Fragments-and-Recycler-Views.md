@@ -26,7 +26,9 @@ Fragments want to communicate with the activity they are part of. We need to set
 
 ### Go to layout for that fragment - fragment_buyable_item.xml
 It's initially very plain. Can put a textView on it with an id of title, in this case. Add a second text view, with its own id of price.
-See Text for file - can change to <LinearLayout...> which you can now see in the Component Tree to the left of the view. 
+See Text for file - can change to <Constraint Layout...> which you can now see in the Component Tree to the left of the view. 
+
+ ... and set height, like 50db for layout_height and match_content for layout_width (wrap_content only lets the future row take up minimal room, versus the entire space), and background color, like blue. See fragment_buyable_item.xml code. 
 
 ### In Main Activity, let's put the fragment where you want it. 
 Drag and drop the fragment from Palette onto page. Add in constraints.
@@ -40,9 +42,9 @@ The fragments are what actually appear in the recycler, so each row the user see
 So, the key players are: recycler view, adapter, view holder, fragment. 
 
 ## Actionable Steps
-### Go to page you wan the recycler view
+### Go to page you want the recycler view
 1. Drag in from the palette: RecyclerVIew. 
-2. Give it attributes - id, and set wrap_content for layout_height and match_content for layout_width (wrap_content only lets the future row take up minimal room, versus the entire space).
+2. Give it attributes - id
 3. For class example, remember to set visitbility to invisible, if upon button push you want to see something on the page. 
 4. Can reset background in Common Attributes to a hex code so we can see that something is actually showing up with a colored background. 
 ### Go to Dependencies for app
@@ -58,40 +60,11 @@ recyclerView.setLayout...
 ```
 * Set Adapter - this creates a BuyableItemAdapter. This opens up a new java file called BuyableItemAdapter.java
  
-### Go to BuyableItemAdapter.java
+### Go to [BuyableItemAdapter.java](https://github.com/codefellows/seattle-java-401d6/tree/master/class-28)
 Use option-enter (mac) to import stuff. 
 
 We need to create a brand new row, from scratch, for holding data. We also need to update a row that has the correct data for a particular location.
 
-***To create a brand new row***
-```
-public static class BuyableItemViewHolder extends RecyclerView.ViewHolder {
-```
-Do alt-enter for this above code as needed. 
-
-The above code holds onto the view data that you need. So... add in info about item title and item price:
-```
-TextView itemTitleView;
-TextView itemPriceView;
-```
-
-Then, drop down a few lines to add in View information and LayoutInflater
-```
-View v = LayoutInflater.from(parent.getContext())
-```
-
-You'll need to add in, a few lines up, more information about title and price:
-```
-this.itemTitleView = itemView.findViewById(R.id.title);
-etc
-```
-
-Make sure to 
-
-Down below, you'll need to add information about the row that needs to be updated for a particular location/index:
-```
-public void onBindViewHolder(@NonNull BuyableItemViewHolder holder, int position) {
-```
 
 
 
