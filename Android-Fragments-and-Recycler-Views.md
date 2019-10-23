@@ -1,5 +1,7 @@
 Demo Code can be found [here](https://github.com/codefellows/seattle-java-401d6/tree/master/class-28), which notes are based on.
 
+[Documentation](https://developer.android.com/guide/topics/ui/layout/recyclerview) is gold for creating the recyclerView, so reference it!
+
 ### Create a class. 
 In this case, it's called BuyableItem. Someday soon, this item would be something that ends up in a database.
 
@@ -7,7 +9,7 @@ In Main Activity, instead of setting the text to be whatever is typed in, or sta
 
 Note that inside of onCreate method on Main Activity, there is now a list of buyable items. 
 
-A reusible piece of UI is needed when we want to add in a piece of data -- Android also uses [fragments](https://developer.android.com/guide/components/fragments)!
+A re-usable piece of UI is needed when we want to add in a piece of data -- Android also uses [fragments](https://developer.android.com/guide/components/fragments)!
 * In our case, we can create a fragment to represent a single buyable item
 
 ### Make a fragment
@@ -65,6 +67,29 @@ Use option-enter (mac) to import stuff.
 
 We need to create a brand new row, from scratch, for holding data. We also need to update a row that has the correct data for a particular location.
 
+## We want to click on a row of the Recycler as a user, and 
+See the code on BuyableItemAdapter.java that lets the adapter can communicate with any Activity it's a part of that implements the following interface
+```
+public void onBuyableItemSelected(BuyableItem item);
+```
+In MainActivity, we implement the above interface:
+```
+public void onBuyableItemSelected(BuyableItem item) {
+  Intent goToBuyActivityIntent = ...
+  etc
+```
 
+Back in BuyableItemAdapter.java, we go back to the portion of code where we create a brand new row for holding data, and we add in:
+```
+v.setOnClickListener(new View.OnClickListener() {
+  etc
+```
 
+We also need to add to the instance variables up on top. 
+
+### Note - check MainActivity
+... for code that determines where the user goes once the item is clicked on. 
+
+# Error messages in Android
+Down at the bottom of the screen, Run, usually has good information when the app crashes.
 
