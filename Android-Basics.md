@@ -118,6 +118,17 @@ See Resource: [Activity-LifeCycle](https://developer.android.com/guide/component
 ## Intent Extras
 Key value pairs that can be added into an intent. They are temporary. Approximately like query parameters.
 
+They are useful for within your app, or for other apps. Allows you to add extras into an intent and make them accessible.
+
+They are useful now, then gone. As soon as the user closes the app, those intent extras are gone. 
+
+### Versus shared preferences...
+Meanwhile, Shared Preferences are forever. This is perfect for a username that we want forever. It's overkill to use shared preferences for more transient data, such as showing up the title on a details page.
+
+Shared preferences is expensive. For small key value pairs of data, it's more lightweight than a database, but it's still doing longterm reading/writing of data on the phone. 
+
+Shared preferences allow a username to be stored, so when the user returns to the app, the username is still available. 
+
 ### Example - We have a thing we type in that we want to buy, we go to the buying page, and we want that thing appear on the buying page. We have to pass the data regarding the item.
 * Over in MainActivity, add some extra info about exactly what thing is being purchased, with .putExtra(). 
 * Over in BuyItem.java, we need to add code that allows us to receive those extras - we want to grab data out of the intent. Can add in a:
