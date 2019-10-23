@@ -101,7 +101,7 @@ Resource: https://developer.android.com/training/data-storage/shared-preferences
   * But, this means you can have a shared preference file that you can share across locations.
 
 ### Code Example
-See Oct 22 Code401Javad6 class: SettingsActivity, build.gradle, and MainActivity
+See [Oct 22 Code401Javad6 class](https://github.com/codefellows/seattle-java-401d6/tree/master/class-27/BuyCheapStuff): SettingsActivity, build.gradle, and MainActivity
 * Add something to the page, in the example, it's a little plus sign.
 * Add method that allows an onclick method, in example, it's called onSaveButtonPressed(View view). 
 * Androidx is a class that has older options - have to add a couple things in the build.gradle file as a dependency.
