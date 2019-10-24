@@ -5,12 +5,14 @@ Goal:
 
 To store items, we use a [Room Persistence Library](https://developer.android.com/topic/libraries/architecture/room), which uses SQLite. This is a database that lives on each user's phone. 
 
+Directions on the database are found in the [Android docs](https://developer.android.com/training/data-storage/room/defining-data)
+
 A Room has the Room Database, the Data Access Objects (DAO) and Entities
 
-### Dependencies needed
+## Dependencies needed
 Go to Gradle script and add dependencies for room
 
-### Go to BuyableItem.java
+## Go to BuyableItem.java
 Add @Entity annotation. Entities need an id, which goes within the public class BuyableItem. 
 ```
 @PrimaryKey(autoGenerate = true)
@@ -18,7 +20,7 @@ private long id;
 ```
 Can add @ColumnInfo() for future apps to change column name if needed, by the way (not applicable to this example)
 
-### Make a BuyableItemDao.java
+## Make a BuyableItemDao.java
 It's an interface that needs to be made.
 
 Create a Query:
@@ -35,7 +37,7 @@ List<BuyableItem> getItemsByName(String title);
 ```
 Remember, setters allow you to set stuff. Create an @Insert (It will expect a buyable item and will take care of all insertions), @Update and @Delete. 
 
-### Create the database
+## Create the database
 Declare which classes interacts with the database, and it manages the rest.
 
 Create another class called AppDatabase, and it's an abstract class. 
@@ -46,3 +48,49 @@ You provide what entities belong to it in an array. Important - specify the vers
 public abstract class AppDatabase {
 }
 ```
+
+## Go to BuyableItem.java and generate getters and setters.
+
+## Go to MainActivity to implement the database
+Create the Database db
+```
+public AppDatabase db;
+```
+
+Go to onCreate, and specify that everytime app is created, there is 1 database to be created
+```
+db = Room.databaseBuilder(getApplicationContext(), AppDatabase.class, "buy_cheap_stuff").build();
+```
+Note that the above is based on a BUILDER PATTERN. 
+
+After building all this, a schema should be set up. Everytime you update the version of the database, you end up making a new schema file, so this is great for database migrations. 
+
+### Add stuff to a database
+In MainActivity, take the typed in itmes and set to a variable:
+```
+BuyableItem b1 = new BuyableItem("gold paperclip", 1000000);
+```
+
+Then, add that item to the database. 
+```
+db.buyableItemDao().addItem(b1);
+```
+
+When we select things out of a database using a Dao, those things come back as an array.
+
+Now, delete those hardcoded items from the code, because otherwise, b1 will be added to the database everytime you run the app, nd you'll get ots of gold paperclips.
+
+## Add Something to the db through the app.
+In MainActivity:
+```
+BuyableItem newItem = new BuyableItem(enteredItemName, 100000); <---- makes the item
+db.buyableItemDao().addItem(newItem) <---- saves the item
+```
+
+## Set up a way to update the app every time something is added to the app
+Consider checking with Michelle... 
+All occurs in the MainActivity
+
+Tell the recycler view to show the thing that just got updated.
+
+Go to the BuyableItemDao.java and note the order by desc. 
