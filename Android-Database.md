@@ -1,4 +1,4 @@
-The Code Example referenced here is from Code Fellows lecture on October 24
+The Code Example referenced here is from Code Fellows lecture on October 24 that builds upon the [Buy Cheap Things app](https://github.com/codefellows/seattle-java-401d6/tree/master/class-29)
 
 Goal: 
 1. Add an item within the app and see it update 
@@ -65,7 +65,7 @@ Note that the above is based on a BUILDER PATTERN.
 
 After building all this, a schema should be set up. Everytime you update the version of the database, you end up making a new schema file, so this is great for database migrations. 
 
-### Add stuff to a database
+## Add stuff to a database
 In MainActivity, take the typed in itmes and set to a variable:
 ```
 BuyableItem b1 = new BuyableItem("gold paperclip", 1000000);
@@ -78,7 +78,7 @@ db.buyableItemDao().addItem(b1);
 
 When we select things out of a database using a Dao, those things come back as an array.
 
-Now, delete those hardcoded items from the code, because otherwise, b1 will be added to the database everytime you run the app, nd you'll get ots of gold paperclips.
+Now, delete those hardcoded items from the code, because otherwise, b1 will be added to the database every time you run the app, and you'll get lots of gold paperclips.
 
 ## Add Something to the db through the app.
 In MainActivity:
@@ -88,9 +88,10 @@ db.buyableItemDao().addItem(newItem) <---- saves the item
 ```
 
 ## Set up a way to update the app every time something is added to the app
-Consider checking with Michelle... 
 All occurs in the MainActivity
 
 Tell the recycler view to show the thing that just got updated.
 
 Go to the BuyableItemDao.java and note the order by desc. 
+
+All this added code in MainActivity sets it up so items are added to the linkedlist and pulled from the linked list, to reduce the number of queries that are needed for the database every time someone adds something. 
