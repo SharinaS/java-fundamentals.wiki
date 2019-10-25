@@ -1,7 +1,9 @@
 ## Hash Table versus Hash Map
 yeeeah... these are pretty much the same thing. 
 
-It's very common in interviews for interviewer to ask - when you start to use a hashmap to solve a problem - if it is always constant time. This is when you spit back, well, no, expected yes, but in the very worst case everything will hash to the very same thing, and in that case the time complexity reduces to O(n). 
+Meanwhile hashsets are similar, but different. 
+
+## It's very common in interviews for interviewer to ask - when you start to use a hashmap to solve a problem - if it is always constant time. This is when you spit back, well, no, expected yes, but in the very worst case everything will hash to the very same thing, and in that case the time complexity reduces to O(n). 
 
 ## Time Complexity
 Hash tables are super fast!
@@ -69,3 +71,5 @@ Load factor is in percentage, or decimal.
 Basics of Hash Tables: https://www.hackerearth.com/practice/data-structures/hash-tables/basics-of-hash-tables/tutorial/
 
 Hash Table from Wikipedia: https://en.wikipedia.org/wiki/Hash_table
+
+[Hash table doc](https://docs.oracle.com/javase/8/docs/api/java/util/Hashtable.html)
