@@ -1,42 +1,58 @@
+## Hash Table versus Hash Map
+yeeeah... these are pretty much the same thing. 
+
+It's very common in interviews for interviewer to ask - when you start to use a hashmap to solve a problem - if it is always constant time. This is when you spit back, well, no, expected yes, but in the very worst case everything will hash to the very same thing, and in that case the time complexity reduces to O(n). 
+
 ## Time Complexity
 Hash tables are super fast!
 * Adding data is O(1)
 * Looking up data is O(1)
 
+If everything ends up in the same bucket, though it'll take O(n) time, which is bad.
+
 It's worth building a complicated data structure so everything can be very very fast!
 
-## Hash 
-string converted to a value to determine the index of the array
-## Bucket 
+## Hashtable
+Data is stored in an array. Inside the array are linked lists. Each head of the linked list starts at null. See [lecture drawing](https://github.com/codefellows/seattle-java-401d6/tree/master/class-30) for a visual.
+
+A Hashtable uses key value pairs. Every node, or bucket, has key value pairs. Allows a key to be stored and have the value quickly accessible through a “hash.” Time complexity for lookup is O(1). 
+
+### Hash 
+String converted to a number to determine the index of the array. Requires a hashing function (see below)
+
+### Bucket 
 Each index of the hashtable array contains a “bucket”
-## Collision 
+
+### Collision 
 When more than one key gets hashed to the same hashtable location. Solve collisions by initialize a ## LinkedList in each bucket, so if more than one key is resolved to the same index in the array, their key/value pair is stored as a node.
 
-## Hashtable
-uses key value pairs. Every node, or bucket, has key value pairs. Allows a key to be stored and have the value quickly accessible through a “hash.” Time complexity for lookup is O(1). 
+## load factor
+... tells us how full the hash table is. A hash table can start with a few buckets, calculate it’s own load factor and therefore know when to add more buckets to itself to accommodate more data. 
 
-## load factor - tells us how full the hash table is. A hash table can start with a few buckets, calculate it’s own load factor and therefore know when to add more buckets to itself to accommodate more data.
+The space hash tables take up is more than O(n). The backing array is usually bigger than the number of data items, because you want to make sure that there is plenty of space to reduce collisions. You never want the load factor to be more than 2/3 full. 
+
+Load factor is in percentage, or decimal. 
 
 ## A hash function 
-... takes a key and returns an integer. The integer determines where the key/value pair should be placed in the array. This makes the time complexity for writing to an array at one index O(1). 
+... takes a key and returns an integer. The integer determines where the key/value pair should be placed in the array. As in, we need an index, or a bucket, to add the value to. 
 
 ### Create a hash, where the key is turned into a numeric value:
-Add or multiply all the ASCII values together
-Multiply the sum or product by a prime number, ie 599
-Get the product % array size 
-Insert into the array at that index
+* Add or multiply all the ASCII values together
+* Multiply the sum or product by a prime number, ie 599
+* Get the product modulo by array size, or the number of buckets. 
+* Insert into the array at that index
 
 ### Store value in Hash Map:
-accept a key
-calculate the hash of the key
-use modulus to convert the hash into an array index
-store the key with the value by appending both to the end of a linked list.
+* accept a key
+* calculate the hash of the key
+* use modulus to convert the hash into an array index
+* store the key with the value by appending both to the end of a linked list.
 
-### Read value in Hash Map:
-accept a key
-calculate the hash of the key
-use modulus to convert the hash into an array index
-use the array index to access the short LinkedList representing the bucket.
+### Read value in Hash Map: .get("knowledge")
+* accept a key
+* calculate the hash of the key
+* use modulus to convert the hash into an array index
+* use the array index to access the short LinkedList representing the bucket.
 
 ## Methods:
 Add()
