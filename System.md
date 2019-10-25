@@ -41,5 +41,35 @@ To add information but not read it:
 ```
 chmod 303 silly.txt
 ```
+# Working with Files:
+## Grep
+Finds all the instances of Alice:
+```
+grep Alice alice.txt
+```
+## Get number of lines, words, characters:
+```
+wc alice.txt
+```
+We get 3708 29372 172950
+
+### Find all the line counts for Alice:
+```
+grep Alice alice.txt | wc -l
+```
+We get 394 line counts
+
+### sed and piping
+Piping allows you to replace one thing with another.
+
+sed is  powerful tool that transforms a bit of text into another bit of text. It's really only used for replacing one thing for another thing.
+
+sed -e 's/ /\n/g' alice.txt | grep Alice | wc -l
+
+### Find all the md files:
+find . | grep \\.md 
+
+### xargs
+With piping, it's like it creates a virtual temporary file to the next thing. If we just want the file names to operate on, xargs allows us to do that. 
 
 
