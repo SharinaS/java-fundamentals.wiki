@@ -1,9 +1,7 @@
 ## Hash Table versus Hash Map
 yeeeah... these are pretty much the same thing. 
 
-Meanwhile hashsets are similar, but different. 
-
-## It's very common in interviews for interviewer to ask - when you start to use a hashmap to solve a problem - if it is always constant time. This is when you spit back, well, no, expected yes, but in the very worst case everything will hash to the very same thing, and in that case the time complexity reduces to O(n). 
+Meanwhile hashsets are similar, but different.  
 
 ## Time Complexity
 Hash tables are super fast!
@@ -13,6 +11,8 @@ Hash tables are super fast!
 If everything ends up in the same bucket, though it'll take O(n) time, which is bad.
 
 It's worth building a complicated data structure so everything can be very very fast!
+
+It's very common in interviews for interviewer to ask - when you start to use a hashmap to solve a problem - if it is always constant time. This is when you spit back, well, no, expected yes, but in the very worst case everything will hash to the very same thing, and in that case the time complexity reduces to O(n).
 
 ## Hashtable
 Data is stored in an array. Inside the array are linked lists. Each head of the linked list starts at null. See [lecture drawing](https://github.com/codefellows/seattle-java-401d6/tree/master/class-30) for a visual.
