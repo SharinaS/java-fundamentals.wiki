@@ -1,0 +1,46 @@
+## Hash 
+string converted to a value to determine the index of the array
+## Bucket 
+Each index of the hashtable array contains a “bucket”
+## Collision 
+When more than one key gets hashed to the same hashtable location. Solve collisions by initialize a ## LinkedList in each bucket, so if more than one key is resolved to the same index in the array, their key/value pair is stored as a node.
+
+Hashtable - uses key value pairs. Every node, or bucket, has key value pairs. Allows a key to be stored and have the value quickly accessible through a “hash.” Time complexity for lookup is O(1). 
+
+load factor - tells us how full the hash table is. A hash table can start with a few buckets, calculate it’s own load factor and therefore know when to add more buckets to itself to accommodate more data.
+
+A hash function takes a key and returns an integer. The integer determines where the key/value pair should be placed in the array. This makes the time complexity for writing to an array at one index O(1). 
+
+Create a hash, where the key is turned into a numeric value:
+Add or multiply all the ASCII values together
+Multiply the sum or product by a prime number, ie 599
+Get the product % array size 
+Insert into the array at that index
+
+Store value in Hash Map:
+accept a key
+calculate the hash of the key
+use modulus to convert the hash into an array index
+store the key with the value by appending both to the end of a linked list.
+
+Read value in Hash Map:
+accept a key
+calculate the hash of the key
+use modulus to convert the hash into an array index
+use the array index to access the short LinkedList representing the bucket.
+
+Methods:
+Add()
+Find()
+Contains()
+GetHash()
+
+
+# Resources
+Hashtables from Code Fellows: https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-30/resources/Hashtables.html
+
+Introduction to Hash Tables: https://www.youtube.com/watch?v=MfhjkfocRR0
+
+Basics of Hash Tables: https://www.hackerearth.com/practice/data-structures/hash-tables/basics-of-hash-tables/tutorial/
+
+Hash Table from Wikipedia: https://en.wikipedia.org/wiki/Hash_table
