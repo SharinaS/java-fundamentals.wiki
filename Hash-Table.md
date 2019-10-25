@@ -55,16 +55,16 @@ Load factor is in percentage, or decimal.
 * use the array index to access the short LinkedList representing the bucket.
 
 ## Methods:
-Add()
-Find()
-Contains()
-GetHash()
+* Add()
+* Find() / get()
+* Contains() 
+* GetHash() <--- this should be a private method
 
 
 # Resources
-Hashtables from Code Fellows: https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-30/resources/Hashtables.html
+[Hashtables from Code Fellows](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-30/resources/Hashtables.html)
 
-Introduction to Hash Tables: https://www.youtube.com/watch?v=MfhjkfocRR0
+[Introduction to Hash Tables] (https://www.youtube.com/watch?v=MfhjkfocRR0)
 
 Basics of Hash Tables: https://www.hackerearth.com/practice/data-structures/hash-tables/basics-of-hash-tables/tutorial/
 
