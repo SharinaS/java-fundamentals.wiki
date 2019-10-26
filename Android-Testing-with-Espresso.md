@@ -1,5 +1,5 @@
-# [Espresso](https://developer.android.com/training/testing/espresso)
-Allows you to write concise and reliable tests. 
+# Espresso
+Allows you to write concise and reliable tests. See the [Espresso](https://developer.android.com/training/testing/espresso) docs.
 
 ## Has Good documentation
 Check out the [setup instructions](https://developer.android.com/training/testing/espresso/setup), but much of the Android Studio setup dependencies may already be setup.
