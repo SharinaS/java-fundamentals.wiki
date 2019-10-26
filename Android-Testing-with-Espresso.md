@@ -4,7 +4,7 @@ Allows you to write concise and reliable tests.
 ## Has Good documentation
 Check out the [setup instructions](https://developer.android.com/training/testing/espresso/setup), but much of the Android Studio setup dependencies may already be setup.
 
-### Steps
+## Steps
 * See Oct 22 class from Code401Javad6, specifically file: MainActivityEspressoTest.java
 * Add rules dependency from [setup](https://developer.android.com/training/testing/espresso/setup)
 * Create a new MainActivityEspressoTest
