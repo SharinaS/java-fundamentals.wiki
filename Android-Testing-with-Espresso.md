@@ -8,7 +8,7 @@ Check out the [setup instructions](https://developer.android.com/training/testin
 * See [Class-27, Oct 22 2019 from Code401Javad6](https://github.com/codefellows/seattle-java-401d6/tree/master/class-27/BuyCheapStuff/app/src/androidTest/java/com/ferreirae/buycheapstuff), specifically file: MainActivityEspressoTest.java
 * Add rules dependency from [setup](https://developer.android.com/training/testing/espresso/setup)
 * Create a new MainActivityEspressoTest
-* Copy a few tests from the [setup page](https://developer.android.com/training/testing/espresso/setup)
+* Copy a few tests from the [Espresso Docs Setup page](https://developer.android.com/training/testing/espresso/setup)
 
 ## Record Your Espresso Test
 Go to Run up on top, and cick Record Your Espresso Test
