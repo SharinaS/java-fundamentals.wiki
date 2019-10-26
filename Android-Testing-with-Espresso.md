@@ -1,8 +1,10 @@
-# Espresso
 Allows you to write concise and reliable tests. See the [Espresso](https://developer.android.com/training/testing/espresso) docs.
 
+## Android Studio and Testing
+There are two testing files - AndroidTest runs on a phone or emulated phone. The file test is a standard Java test. 
+
 ## Has Good documentation
-Check out the [setup instructions](https://developer.android.com/training/testing/espresso/setup), but much of the Android Studio setup dependencies may already be setup.
+Check out the [setup instructions](https://developer.android.com/training/testing/espresso/setup), but much of the Android Studio setup dependencies may already be setup to make life easier, so you often can just skip the setup. This setup does touch upon JUnit4 test using Rules too. 
 
 ## Steps
 * See [Class-27, Oct 22 2019 from Code401Javad6](https://github.com/codefellows/seattle-java-401d6/tree/master/class-27/BuyCheapStuff/app/src/androidTest/java/com/ferreirae/buycheapstuff), specifically file: MainActivityEspressoTest.java
