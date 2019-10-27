@@ -17,5 +17,10 @@ The stack takes up space in the computer. Recursion increases the stack space, i
 # Resources
 ### Code Example from Code401 Java Michelle Fereirrae
 https://github.com/codefellows/seattle-java-401d6/tree/master/class-09
+
+### FrontRow video of Stepping through Recursion 
+Demo code based on counting the number of leaves in a tree from class 19 of [Java-401d6](https://github.com/codefellows/seattle-java-401d6/blob/master/class-19/Tree.java).
+[Java-401d6 video](https://frontrowviews.com/Home/Event/Play/5d76a968bdb9b10d0cb5cdb7) 
+
 ### My trees wiki
 https://github.com/SharinaS/java-fundamentals/wiki/Trees
