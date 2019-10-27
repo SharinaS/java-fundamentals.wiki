@@ -5,6 +5,12 @@ https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/C
 ### Drawings from Code Fellows 401 Java class:
 https://github.com/codefellows/seattle-java-401d6/tree/master/class-14
 
+### Various Interview Problems for Trees, with recursion
+From Michelle's lecture on [Oct 10, 2019, Class 19](https://github.com/codefellows/seattle-java-401d6/blob/master/class-19/Tree.java).
+
+See also [Front Row video](https://frontrowviews.com/Home/Event/Play/5d76a968bdb9b10d0cb5cdb7), if you can access it, going through the above tree problems, on Oct 19.
+
+
 # Trees
 A treenode has a value, a left and a right. 
 
