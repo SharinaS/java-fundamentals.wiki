@@ -1,1 +1,1 @@
-Welcome to the java-fundamentals wiki!
+Welcome to a Wiki that I both generated and gathered information for while I was a student in the Code Fellows Advanced Software Development in Java with SpringMVC & Android class in 2019. The topics range from Java fundamentals through data structures, Spring app development, Android development, and even to Career coaching and job hunting preparation tips. 
