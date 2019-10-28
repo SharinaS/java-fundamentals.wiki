@@ -26,10 +26,18 @@ Note that android apps need permissions! Such as to use the internet. Go to mani
 <uses-permission android:name="android.permission.INTERNET"/>
 ```
 ## Put Internet Data on Page
+We create a handler for the main thread and then created a message that is sent to the handler that includes the data we are interested in. 
+
 Create a method called putDataOnPage, that takes in a String data.
 
 We'll have the data fill in a textview. So, grab the textview and set the text data. Now we can call this on an instance of Main Activity. 
 
 We need to give our callback knowledge of the main activity now. Create an instance of Main Activity. The main activity creates the callback, and says you can send me data by remembering me. 
 * Note that you can only call .string() once, otherwise you get an error! Just turn it into a string once, and hold onto it. So, create a variable.
+* we need to use a [handler](https://developer.android.com/training/multiple-threads/communicate-ui), which acts as an intermediary between threads... which we can do in onResponse method with handlerForMainThread. 
+
+Can either put google.com html on the android app... or something more useful, such as from an API! Like numbersapi.com... but see below in security, since this is an http site.
+
+Security - http versus https: 
+* To make request to places that don't have https, note that there is another permission to add. Otherwise, there is an error called CLEARTEXT communication that pops up. 
 
