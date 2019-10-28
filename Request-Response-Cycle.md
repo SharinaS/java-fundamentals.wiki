@@ -25,3 +25,11 @@ $.ajax({method: "GET", url: "webiste", success: (data) => console.log(data)})
 3. Superagent
 4. Postman (post requests)
 5. Java
+
+# When you want to make a web request, what do you need to know?
+* URL
+* Method (GET, POST)
+* What to do afterwards - the callback
+* HTTP URL Connection, Superagent, OkHTTP in Java 
+
+See also, my wiki on The Internet, specifically regarding OkHTTP
