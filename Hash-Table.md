@@ -77,5 +77,6 @@ Hash Table from Wikipedia: https://en.wikipedia.org/wiki/Hash_table
 ### Lecture nodes and Code on Implementing a Hash Table from Code401-java-d6
 [My code implementation](https://github.com/SharinaS/data-structures-and-algorithms/tree/master/code401Challenges/src/main/java/code401Challenges/hashtable)
 
-[Code review notes](https://github.com/codefellows/seattle-java-401d6/tree/master/class-31)
-[FrontRow](https://frontrowviews.com/Home/Event/Play/5d76a96ebdb9b10d0cb5ce10)
+[Code review notes from October 28, 2019](https://github.com/codefellows/seattle-java-401d6/tree/master/class-31)
+
+[FrontRow from October 28, 2019](https://frontrowviews.com/Home/Event/Play/5d76a96ebdb9b10d0cb5ce10)
