@@ -66,10 +66,13 @@ Load factor is in percentage, or decimal.
 # Resources
 [Hashtables from Code Fellows](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-30/resources/Hashtables.html)
 
-[Introduction to Hash Tables] (https://www.youtube.com/watch?v=MfhjkfocRR0)
+[Introduction to Hash Tables](https://www.youtube.com/watch?v=MfhjkfocRR0)
 
-Basics of Hash Tables: https://www.hackerearth.com/practice/data-structures/hash-tables/basics-of-hash-tables/tutorial/
+[Basics of Hash Tables](https://www.hackerearth.com/practice/data-structures/hash-tables/basics-of-hash-tables/tutorial/)
 
 Hash Table from Wikipedia: https://en.wikipedia.org/wiki/Hash_table
 
 [Hash table doc](https://docs.oracle.com/javase/8/docs/api/java/util/Hashtable.html)
+
+### Lecture nodes and Code on Implementing a Hash Table from Code401-java-d6
+[My coode implementation](https://github.com/SharinaS/data-structures-and-algorithms/tree/master/code401Challenges/src/main/java/code401Challenges/hashtable)
