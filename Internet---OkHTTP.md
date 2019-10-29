@@ -46,6 +46,9 @@ See [my code from Taskmaster](https://github.com/SharinaS/taskmaster)
 ## Show tasks from internet in RecyclerView
 ### Get JSON Data from API
 * OkHTTP
+  * calls OkHttp to enqueue request
+  * On response, creates Handler to interact with main thread
+  * tells handler to call putDataOnPage on our MainActivity
 
 ### Use GSON 
 * to turn JSON string into Task instances
