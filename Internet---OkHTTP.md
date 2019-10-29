@@ -41,3 +41,17 @@ Can either put google.com html on the android app... or something more useful, s
 Security - http versus https: 
 * To make request to places that don't have https, note that there is another permission to add. Otherwise, there is an error called CLEARTEXT communication that pops up. 
 
+# Show Tasks and Add Tasks from/to internet 
+See [my code from Taskmaster](https://github.com/SharinaS/taskmaster)
+## Show tasks from internet in RecyclerView
+### Get JSON Data from API
+* OkHTTP
+
+### Use GSON 
+* to turn JSON string into Task instances
+
+### Render data into RecyclerView
+* Set Task instances as its data source in the Adapter
+  * Adapter sets up "this is the data that the recycler view shows"
+
+## Add tasks from form to Internet
