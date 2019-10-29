@@ -1,5 +1,5 @@
 Download needed:
-Instructions are in the [docs](https://aws-amplify.github.io/docs/)
+Instructions for download are in the [docs](https://aws-amplify.github.io/docs/)
 ```
 $ npm install -g @aws-amplify/cli
 $ amplify configure
@@ -9,6 +9,7 @@ GraphQL - graph query language
 You send posts requests; inside the body, you tell graphql what you'd like from the backend. It then handles what needs to be pulled from the database. 
 
 # Steps
+[AWS Amplify docs for Android](https://aws-amplify.github.io/docs/android/start)
 ## Go to app Gradle 
 * to add a class path
 * dependencies
