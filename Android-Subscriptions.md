@@ -8,4 +8,5 @@ You are allowed to subscribe to AWS, so AWS will update all computers with stuff
 [BuyCheapStuff](https://github.com/codefellows/seattle-java-401d6/tree/master/class-33)
 
 ### Android Doc
-This doc has a section with step by step instructions on how to add subscriptions to the android app after setting it up with an AWS Amplify DynamoDB: [Subscriptions](https://aws-amplify.github.io/docs/android/api)
+A doc that has a section with step by step instructions on how to add subscriptions to the android app after setting it up with an AWS Amplify DynamoDB: [Subscriptions](https://aws-amplify.github.io/docs/android/api)
+* Search for Subscribe to Data
