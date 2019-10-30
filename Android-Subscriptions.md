@@ -1,6 +1,6 @@
 You are allowed to subscribe to AWS, so AWS will update all computers with stuff that the database got updated with. This allows various computers to be updated when one computer adds something to the database.
 
-Resources
+# Resources
 ### Class Demo App of BuyCheapStuff
 [FrontRow video](https://frontrowviews.com/Home/Event/Play/5d76a96ebdb9b10d0cb5ce1c)
 
