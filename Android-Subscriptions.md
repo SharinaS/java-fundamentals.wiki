@@ -2,7 +2,7 @@ You are allowed to subscribe to AWS, so AWS will update all computers with stuff
 
 # Resources
 ### Class Demo App of BuyCheapStuff
-[FrontRow video](https://frontrowviews.com/Home/Event/Play/5d76a96ebdb9b10d0cb5ce1c)
+[FrontRow video](https://frontrowviews.com/Home/Event/Play/5d76a96ebdb9b10d0cb5ce1c) from October 30th, from about 4:10pm to 5pm
 
 ### Code401-Java-d6 Class Demo App
 [BuyCheapStuff](https://github.com/codefellows/seattle-java-401d6/tree/master/class-33)
