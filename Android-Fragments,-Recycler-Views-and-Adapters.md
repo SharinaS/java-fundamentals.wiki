@@ -1,7 +1,15 @@
+# Resources
 Demo Code can be found [here](https://github.com/codefellows/seattle-java-401d6/tree/master/class-28), which notes are based on.
 
 [Documentation](https://developer.android.com/guide/topics/ui/layout/recyclerview) is gold for creating the recyclerView, so reference it!
 
+[Michelle's RecyclerView and Adapter Reference](https://github.com/codefellows/seattle-java-401d6/blob/master/RecyclerViewReview.md)
+
+### Demo  of an Android App of JacketFeatures
+Creates a recyclerView with an Adapter - [Fantastic class demo](https://github.com/codefellows/seattle-java-401d6/tree/master/class-33)
+
+
+# Steps
 ### Create a class. 
 In this case, it's called BuyableItem. Someday soon, this item would be something that ends up in a database.
 
