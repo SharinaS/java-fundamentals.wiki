@@ -1,12 +1,17 @@
 # Resources
+### Demo App Buildout for class Android App BuyCheapThings
 Demo Code can be found [here](https://github.com/codefellows/seattle-java-401d6/tree/master/class-28), which notes are based on.
 
+### Android Docs for RecyclerView
 [Documentation](https://developer.android.com/guide/topics/ui/layout/recyclerview) is gold for creating the recyclerView, so reference it!
 
+### Reading reference Making RecyclerView and Adapter 
 [Michelle's RecyclerView and Adapter Reference](https://github.com/codefellows/seattle-java-401d6/blob/master/RecyclerViewReview.md)
 
 ### Demo  of an Android App of JacketFeatures
 Creates a recyclerView with an Adapter - [Fantastic class demo](https://github.com/codefellows/seattle-java-401d6/tree/master/class-33)
+
+FrontRow video of demo on October 30th, 2019 from about 3pm-4pm - [Front Row](https://frontrowviews.com/Home/Event/Play/5d76a96ebdb9b10d0cb5ce1c)
 
 
 # Steps
