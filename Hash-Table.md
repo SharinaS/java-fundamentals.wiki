@@ -80,3 +80,8 @@ Hash Table from Wikipedia: https://en.wikipedia.org/wiki/Hash_table
 [Code review notes from October 28, 2019](https://github.com/codefellows/seattle-java-401d6/tree/master/class-31)
 
 [FrontRow from October 28, 2019](https://frontrowviews.com/Home/Event/Play/5d76a96ebdb9b10d0cb5ce10)
+
+### Code Challenge Tree Intersection
+[FrontRow from October 30, 2019, Code Review of TreeIntersection Code Challenge](https://frontrowviews.com/Home/Event/Play/5d76a96ebdb9b10d0cb5ce1c)
+
+[TreeIntersection Code Challenge](https://github.com/SharinaS/data-structures-and-algorithms/blob/master/code401Challenges/src/main/java/code401Challenges/hashtable/TreeIntersection.java)
