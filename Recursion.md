@@ -24,3 +24,8 @@ Demo code based on counting the number of leaves in a tree from class 19 of [Jav
 
 ### My trees wiki
 https://github.com/SharinaS/java-fundamentals/wiki/Trees
+
+### Code Challenge Tree Intersection
+[FrontRow from October 30, 2019, Code Review of TreeIntersection Code Challenge](https://frontrowviews.com/Home/Event/Play/5d76a96ebdb9b10d0cb5ce1c)
+
+[TreeIntersection Code Challenge](https://github.com/SharinaS/data-structures-and-algorithms/blob/master/code401Challenges/src/main/java/code401Challenges/hashtable/TreeIntersection.java)
