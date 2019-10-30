@@ -12,3 +12,6 @@ Creating a one-to-many relationship using AWS Amplify and DynamoDB means we need
 Tells you what may need to happen after updating the schema in the code.
 ### amplify push
 This terminal command updates the schema
+
+## Hint
+Anytime you change the schema (and use the above commands in terminal) you must rebuild your app!
