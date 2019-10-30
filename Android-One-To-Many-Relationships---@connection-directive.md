@@ -5,6 +5,8 @@ Creating a one-to-many relationship using AWS Amplify and DynamoDB means we need
 
 [Android GraphQL doc](https://aws-amplify.github.io/docs/cli-toolchain/graphql#connection) for instructions on how to set up a connection
 
+[FrontRow lecture video](https://frontrowviews.com/Home/Event/Play/5d76a96ebdb9b10d0cb5ce1c) from October 30th, 2019 at Code Fellows
+
 ## Commands in Terminal
 ### amplify status
 Tells you what may need to happen after updating the schema in the code.
