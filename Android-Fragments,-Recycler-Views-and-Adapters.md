@@ -14,7 +14,8 @@ Creates a recyclerView with an Adapter - [Fantastic class demo](https://github.c
 FrontRow video of demo on October 30th, 2019 from about 3pm-4pm - [Front Row](https://frontrowviews.com/Home/Event/Play/5d76a96ebdb9b10d0cb5ce1c)
 
 
-# Steps
+# Notes that Follow Along with Android App Demo Buildout - BuyCheapThings
+Code for this app can be found on [Code401-Java-d6 Repo](https://github.com/codefellows/seattle-java-401d6/tree/master/class-28)
 ### Create a class. 
 In this case, it's called BuyableItem. Someday soon, this item would be something that ends up in a database.
 
