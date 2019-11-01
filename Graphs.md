@@ -1,5 +1,3 @@
-## Example of graphs in real life
-* Social networks
 
 ## Definitions
 * Nodes - aka vertices
@@ -51,3 +49,6 @@ public List<Node> BreadthFirst(Node root)
 # Resources
 ### Code Fellows Guide on Graphs
 https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/graphs.html
+
+### Code Fellows lecture from Code401-Java-d6
+https://github.com/codefellows/seattle-java-401d6/tree/master/class-35
