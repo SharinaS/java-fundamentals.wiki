@@ -1,10 +1,14 @@
+## Example of graphs in real life
+* Social networks
+
 ## Definitions
+* Nodes - aka vertices
 * Vertex - A vertex, also called a “node”, is a data object that can have zero or more adjacent vertices.
-* Edge - An edge is a connection between two nodes.
+* Edge - An edge is a connection between two nodes (like the edge of a cube)
 * Neighbor - The neighbors of a node are its adjacent nodes, i.e., are connected via an edge.
 * Degree - The degree of a vertex is the number of edges connected to that vertex.
-* Undirected Graph - each edge is undirected or bi-directional
-* Directed Graph - every edge is directed
+* Undirected Graph - each edge is undirected or bi-directional (Facebook or LinkedIn)
+* Directed Graph - every edge is directed (Twitter or Instagram)
 
 ## Types of graphs
 * completed, connected, and disconnected
