@@ -6,7 +6,7 @@
 * Neighbor - The neighbors of a node are its adjacent nodes, i.e., are connected via an edge.
 * Degree - The degree of a vertex is the number of edges connected to that vertex.
 * Undirected Graph - each edge is undirected or bi-directional (Facebook or LinkedIn)
-* Directed Graph - every edge is directed (Twitter or Instagram)
+* Directed Graph - every edge is directed (Twitter or Instagram) and is usually represented with arrows for edges.
 
 ## Types of graphs
 * completed, connected, and disconnected
