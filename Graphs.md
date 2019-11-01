@@ -1,3 +1,25 @@
+## Examples of graphs in real life
+* social networks - nodes are people, edges are friendship
+
+## Weights
+Create an Edge class to handle weights
+
+Edge<T>
+* int weight; 
+*  Node<T> node 
+
+Node<T> 
+* T value 
+* List<Edge<T>> neighbors
+
+Graph<T>
+* Set<Node<T>;
+* nodes;
+
+If you have a Person, Alice, who is connected to Bob:
+* Alice --> Edge of 0.8 --> Bob --> Edge of 0.8 --> Alice
+
+
 
 ## Definitions
 * Nodes - aka vertices
@@ -45,6 +67,32 @@ public List<Node> BreadthFirst(Node root)
 }
 ```
 * Depth first
+
+# Adjacency List
+Note that an adjacency matrix is the theory behind it.
+
+Containing data structure, then a node that goes inside it, just like for linkedlist, quueue and trees.
+
+Graph will have a set of nodes `Set<Nodes>`. Each of our Nodes has a T value, and a List<Node> as neighbors. 
+```
+Graph
+  Set<Nodes>
+
+Node <T value>
+List<Node> neighbors
+```
+
+For graph of dragons shown in class example (fire, lightening, etc):
+* There are six nodes - fire, lightening, water, earth, love, spirit
+  * Fire node's neighbors is water
+  * Lightening neighbors everything excpet for spriit
+  * water's neighbor is fire
+  * spirit and love have no neighbors
+  * earth has lightening and love as neighbors
+
+Note that in graphs, the fact that there are nodes and edges means we care very much about which nodes each node is connected to. The person using the graph interacts with the nodes. This is very different from linkedLists, where the user doesn't interact with the node. 
+
+
 
 # Resources
 ### Code Fellows Guide on Graphs
