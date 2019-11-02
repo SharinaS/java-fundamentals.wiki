@@ -40,7 +40,8 @@ If you have a Person, Alice, who is connected to Bob:
 * Adjacency List
 
 ## Traverse through a graph
-* Breadth First
+### Breadth First Traverse
+Has a Queue!
 ```
 public List<Node> BreadthFirst(Node root)
 {
@@ -66,7 +67,34 @@ public List<Node> BreadthFirst(Node root)
     return order;
 }
 ```
-* Depth first
+### Depth first
+Has a Stack!
+```
+depth-first traverse (Node start)
+  // Create a hashset of nodes thus far seen
+  HashSet<Node> seen = new Hashset<>();
+  // stack to add nodes to
+  Stack <Node> toVisit = newSTack<>();
+  
+  toVisit.add(start);
+
+  // as long as we have stuff to visit, we do work
+  * while(! toVisit.empty()) {
+    // grab the top of the node off the stack
+    Node current = toVisit.peek();
+   seen.add(current
+   // check if it has neighbors to visit
+   for( Node neighbor : current.neighbor() {
+      if( !seen.contains(neighbor)) {
+         toVisit.push(neighbor);
+         continue(*)
+       }
+   }
+   toVisit.pop();
+    
+  
+
+```
 
 # Adjacency List
 Note that an adjacency matrix is the theory behind it.
@@ -100,3 +128,6 @@ https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/C
 
 ### Code Fellows lecture from Code401-Java-d6
 https://github.com/codefellows/seattle-java-401d6/tree/master/class-35
+
+### Step through of Depth-First Traverse on FrontRow
+Nov 1 at and around 4pm
