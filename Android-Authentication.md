@@ -16,7 +16,7 @@ Make sure manifest contains internet and network only stuff
 Go to MainActivity
 
 ### Checks if user is logged in, and initializes aws mobile client:
-Use this starting code, but see class example on Nov 4 to adapt it:
+Use this starting code, but see [class example on Nov 4](https://github.com/codefellows/seattle-java-401d6/tree/master/class-36) to adapt it:
 ```
 AWSMobileClient.getInstance().initialize(getApplicationContext(), new Callback<UserStateDetails>() {
 
@@ -41,7 +41,7 @@ Button signinButton = findViewById(R.id.signin);
 ```
 
 Create an onClickListener and check docs for signIn starting code:
-* See Nov 4 class code for adaptations that may work for taskmaster
+* See [Nov 4 class code](https://github.com/codefellows/seattle-java-401d6/tree/master/class-36) for adaptations that may work for taskmaster
 * Note that when you type in new Call in the first line, it will predict which one you need, and will autofill a bunch of stuff (the Overrides)
 * Cognito user group deals with the usernames etc. 
   * Go to aws console and look for user pools 
