@@ -42,6 +42,9 @@ Button signinButton = findViewById(R.id.signin);
 
 Create an onClickListener and check docs for signIn starting code:
 * See Nov 4 class code for adaptations that may work for taskmaster
+* Note that when you type in new Call in the first line, it will predict which one you need, and will autofill a bunch of stuff (the Overrides)
+* Cognito user group deals with the usernames etc. 
+  * Go to aws console and look for user pools 
 ```
 // 'this' refers the the current active activity
 AWSMobileClient.getInstance().showSignIn(this, new Callback<UserStateDetails>() {
@@ -64,3 +67,21 @@ Grab the button id and set an onClickListener in the MainActivity in create. Use
 ```
 AWSMobileClient.getInstance().signOut();
 ``` 
+
+## Customize the signin UI
+Starting code from docs. Check example in BuyCheapThings in class demo for how to integrate it into code. 
+```
+ SignInUIOptions.builder()
+                .nextActivity(NextActivity.class)
+                .build(),
+```
+To get an image, put a jpg or something into res > drawables, then reference wit with R.drawable.jpg-here
+
+## To trigger a login immediately, without going to the main page:
+Put the signin code into the onCreate initialization
+```
+AWSMObileClient.getInstance().initialize(getApplicationContext()..
+  @Override
+  public void onResult(UserSTateDetails result) {
+   if(result.getUserState().toString().equals("SIGNED_OUT)) {
+```
