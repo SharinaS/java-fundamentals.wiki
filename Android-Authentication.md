@@ -68,6 +68,18 @@ Grab the button id and set an onClickListener in the MainActivity in create. Use
 AWSMobileClient.getInstance().signOut();
 ``` 
 
+Can say goodbye to the user upon signout by adding the following code before the .signOut:
+```
+public void onClick(View event) {
+  TextView helloView = findViewById(R.id.helloTextView);
+  String username = AWSMobileClient.getIstnace().getUsername();
+  helloView.setText("bye " + username!);
+
+  AWSMobileClient.getInstance().signout();
+```
+
+To take the user out of the app, redirect back to home (MainActivity.finish will quit the whole app!)
+
 ## Customize the signin UI
 Starting code from docs. Check example in BuyCheapThings in class demo for how to integrate it into code. 
 ```
@@ -84,4 +96,17 @@ AWSMObileClient.getInstance().initialize(getApplicationContext()..
   @Override
   public void onResult(UserSTateDetails result) {
    if(result.getUserState().toString().equals("SIGNED_OUT)) {
+```
+
+## To get information about the user...
+In the onResult code, within the onClickListener, can check different things about the user
+```
+public void onResult(UserStateDetails result) {
+  Log.i(AWSMobileClient.getInstance().getUsername());
+```
+Can now use the .getUsername to update the Hello that is in the MainActivity view.
+
+Within MainActicity, onResume, we can now say our...
+```
+String username = AWSMobileClient.getInstance().getUsername();
 ```
