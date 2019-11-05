@@ -42,6 +42,13 @@ If you have a Person, Alice, who is connected to Bob:
 ## Traverse through a graph
 ### Breadth First Traverse
 Has a Queue!
+
+Must keep track of the nodes visited. Use a Set and a Queue. As we visit nodes in the queue, we simultaneiously add those nodes to the Set. 
+
+Before taking anything out of the tree, you must add it to the queue and the set. If thing is in the set, leave it alone. Otherwise, repeat by adding the thing to the queue and to the set.
+
+This is a tool, that allows you to write a search for the max, insertion, or anything that requires traversing. Consider writing the travrsal as a toString method so it's easier to test. 
+
 ```
 public List<Node> BreadthFirst(Node root)
 {
