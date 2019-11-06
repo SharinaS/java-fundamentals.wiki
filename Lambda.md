@@ -22,6 +22,7 @@ With Lambdas, we can have them trigger them not just through something coming in
 
 We trigger lambdas within the creation of the lambda, such as the dynamoDB.
 
+## Pop Quiz: 
 Server
 * A thing that listens for requests and sends responses
 * To determine what code runs, the server listens for a method of request (GET, POST) and a path
