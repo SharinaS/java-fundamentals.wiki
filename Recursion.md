@@ -30,5 +30,8 @@ https://github.com/SharinaS/java-fundamentals/wiki/Trees
 
 [TreeIntersection Code Challenge](https://github.com/SharinaS/data-structures-and-algorithms/blob/master/code401Challenges/src/main/java/code401Challenges/hashtable/TreeIntersection.java)
 
+### Practice Whiteboarding of checking imbalanced tree
+[FrontRow from Nov 6th from 4-5](https://frontrowviews.com/Home/Event/Play/5d76a971bdb9b10d0cb5ce49#)
+
 ### makeStars() lecture cookie
 [FrontRow from Nov 6th at 5 onward](https://frontrowviews.com/Home/Event/Play/5d76a971bdb9b10d0cb5ce49#)
