@@ -99,9 +99,9 @@ depth-first traverse (Node start)
    }
    toVisit.pop();
     
-  
-
 ```
+
+For code solution to find depth-first pre-order traversal order of a graph, see this [interesting page with code](http://myitlearnings.com/depth-first-search-dfs-for-traversing-a-graph/). 
 
 # Adjacency List
 Note that an adjacency matrix is the theory behind it.
