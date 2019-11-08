@@ -90,3 +90,23 @@ For the first job the average for Code Fellows grads is:
 "Thank you so much for the offer. I'm so excited to work here. Is there anyway you can meet me at this number? Based on the research I've done on Seattle and your company, the average is closer to $88k."
 * Once they give you the offer, they are committed to you.
   * remember how much time/money they have spent to find you at this point. If they have to pay you 10% more to keep you, they will do it... especially if they found out about you from a referral.
+
+## Total Remuneration Package
+* Cash
+ * Bonuses (note that bonuses are heavily taxed)
+* Benefits
+  * Supplemental Medical Insurance
+  * Food Allowance
+  * Annual Physical Exam
+  * Etc
+  * Match 401K
+  * Mobile Phone Bill Stipend if you use your phone for work
+  * Stock Options - RSU's (restricted means stocks won't activate for a few years)
+  * Equity versus Shares - make sure the value for each is to your benefit
+* Additional Rewards
+  * Training opportunities
+  * Career development
+  * Pleasant Working Env
+  * Job safety
+  * Team Building
+  * Trust Mechanism
