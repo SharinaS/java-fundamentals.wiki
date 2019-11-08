@@ -80,6 +80,13 @@ Some people love connecting people to other people / companies! They will truly 
 * Do things you love with people who love those things
 
 # Offer Process & Negotiations
-For the first job the average for Code FEllows grads is:
-* $75k - 80k. 
-* The highest was $145k.
+For the first job the average for Code Fellows grads is:
+* $75k - 80k... but this may be outdated data.
+  * The highest was $145k.
+
+11/2019 Market Rate for a new Software Developer
+* $88.5k per Glassdoor
+
+"Thank you so much for the offer. I'm so excited to work here. Is there anyway you can meet me at this number? Based on the research I've done on Seattle and your company, the average is closer to $88k."
+* Once they give you the offer, they are committed to you.
+  * remember how much time/money they have spent to find you at this point. If they have to pay you 10% more to keep you, they will do it... especially if they found out about you from a referral.
