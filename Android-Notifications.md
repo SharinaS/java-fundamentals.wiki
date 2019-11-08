@@ -5,7 +5,7 @@ The Framework is called Pinpoint.
 
 You are able to send notifications on the AWS dashboard and appear on phone. Pinpoint > All projects > project... Go to Campaigns. No code is involved to send a notification.
 * A deep link is a specific activity in the app
-* media urls set allows you to set the image set in the notification. Must choose a nice png. Best to choose one with a see-through background
+* media urls set allows you to set the image set in the notification. Must choose a nice png - square with a background that is transparent. 
   * Can put url into Android icon or Android small icon, for example
 
 Worry about:
