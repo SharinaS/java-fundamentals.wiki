@@ -61,7 +61,8 @@ Go to [Push Notifications](https://aws-amplify.github.io/docs/android/push-notif
 
 
 
-HINT: If I want to build another android app for fun, can totally use Firebase instead of AWS, because it's soooo easy to use. 
+## HINT: If I want to build another android app for fun:
+Can totally use Firebase instead of AWS, because it's soooo easy to use. 
 * Cloud FireStore
 * CLoud functions
 * Analytics
