@@ -85,3 +85,6 @@ Setup Credentials?
 Update the code with code, which has this in it "PutPostWithPhotoMutation addPostMutation = PutPostWithPhotoMutation.builder()
                 .title(title)"
 
+# Resources
+* [Front Row of my own Code Review](https://frontrowviews.com/Home/Event/Play/5d76a971bdb9b10d0cb5ce4e) from Code401-Java-d6 on Nov 7, 2019; which shows how to use Picasso to show the image of an image on a detail page that was uploaded to the cloud from the app.
+* [Docs on using Android Storage](https://aws-amplify.github.io/docs/android/storage)
