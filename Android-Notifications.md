@@ -59,7 +59,11 @@ Go back to firebase. Hit the android icon in create an app, or something. Follow
 ### Go to aws android doc for push notifications
 Go to [Push Notifications](https://aws-amplify.github.io/docs/android/push-notifications)
 
+### Test messages
+Don't worry about them on AWS. They aren't working yet. 
 
+Also, go to console.firebase.google.com/project/--- project name ---: 
+* Can write a test message here.
 
 ## HINT: If I want to build another android app for fun:
 Can totally use Firebase instead of AWS, because it's soooo easy to use. 
@@ -67,3 +71,7 @@ Can totally use Firebase instead of AWS, because it's soooo easy to use.
 * CLoud functions
 * Analytics
 * Everything amplify can do
+
+# Resources
+* [Code401-Java-d6 Class Demo in Buy Cheap Things Android App](https://frontrowviews.com/Home/Event/Play/5d76a971bdb9b10d0cb5ce4e)
+* [Android docs - Push Notifications](https://aws-amplify.github.io/docs/android/push-notifications)
