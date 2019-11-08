@@ -66,7 +66,7 @@ Also, go to console.firebase.google.com/project/--- project name ---:
 * Can write a test message here.
 
 ## HINT: If I want to build another android app for fun:
-Can totally use Firebase instead of AWS, because it's soooo easy to use. 
+Can totally use Firebase instead of AWS, because it's soooo easy to use. They are great for little apps - their free tier is always free. However, when you upgrade, they are somewhat more expensive than AWS.
 * Cloud FireStore
 * CLoud functions
 * Analytics
