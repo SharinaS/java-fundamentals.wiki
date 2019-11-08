@@ -93,7 +93,9 @@ For the first job the average for Code Fellows grads is:
 
 ## Total Remuneration Package
 * Cash
- * Bonuses (note that bonuses are heavily taxed)
+ * Bonuses (note that bonuses are heavily taxed... 33%?)
+  * Remember, base salary is what you negotiate from at your next job, or at your next raise. 
+    * Negotiate from $75 versus from $80k, for example.
 * Benefits
   * Supplemental Medical Insurance
   * Food Allowance
@@ -110,3 +112,6 @@ For the first job the average for Code Fellows grads is:
   * Job safety
   * Team Building
   * Trust Mechanism
+
+# Contracting Work
+* Taxation is very high on contracters!
