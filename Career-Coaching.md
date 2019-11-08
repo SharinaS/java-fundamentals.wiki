@@ -78,3 +78,8 @@ Some people love connecting people to other people / companies! They will truly 
 * Join a group
 * Informational coffees
 * Do things you love with people who love those things
+
+# Offer Process & Negotiations
+For the first job the average for Code FEllows grads is:
+* $75k - 80k. 
+* The highest was $145k.
