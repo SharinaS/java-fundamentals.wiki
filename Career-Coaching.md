@@ -20,6 +20,8 @@ After the initial algorithm scan, recruiters skim the resume.
 3-6 people are selected for a phone screen
 * You must remember what companies you applied to
 
+The hiring process is dysfunctional. They are probably not going to get the applicant they want (10 years experience, blah blah)
+
 ## A few Job Boards
 Some of these produce a lot of spam!
 * LinkedIn
@@ -42,4 +44,16 @@ Most positions are filled internally, through connections. So, keep track of the
 * Connect with people on LinkedIn
 
 Don't wait for job listing - make them realize you should be hired
+* Make it really easy for your contact to interact with you
+  * it is overwhelming for them to schedule in something else
+  * Bring coffee, bring lunch to their work
+  * Chat with the front desk person / get familiar to them
+  * Interview availability - "what? That's uncanny, I'm available that time too!"
+
+# LinkedIn Job Search
+* Create 2-3 Saved Searches
+* Only 1 search should filter experience level
+* Entry-level, Associate, Intern
+* Junior, associate
+* Apply to jobs in the 2-7 and 8-15 day range 
 
