@@ -20,7 +20,10 @@ After the initial algorithm scan, recruiters skim the resume.
 3-6 people are selected for a phone screen
 * You must remember what companies you applied to
 
-The hiring process is dysfunctional. They are probably not going to get the applicant they want (10 years experience, blah blah)
+The hiring process is dysfunctional. 
+* They are probably not going to get the applicant they want (10 years experience, blah blah)
+* Most jobs are filled before they are posted! 
+  * Legally they have to post a job if they need an employee, even if the job is filled internally!
 
 ## A few Job Boards
 Some of these produce a lot of spam!
@@ -57,3 +60,21 @@ Don't wait for job listing - make them realize you should be hired
 * Junior, associate
 * Apply to jobs in the 2-7 and 8-15 day range 
 
+# Networking
+Some people love connecting people to other people / companies! They will truly enjoy helping you find a job. 
+
+85% of jobs come from networking. Probably about 95% of Code Fellows grads get their jobs from networking. 
+
+## How to Network
+* Always approach with "how can I help?"
+* Follow-up!
+* Art of small talk - ask questions, find common ground, reveal something, look for passion or problem.
+* Post on FB or other social media "I'm graduating this day, I'd be super happy to grab someone a coffee to talk"
+* Be vocal on LinkedIn
+  * You'll get some traction / people will like your post. 
+
+# What To Do After Graduating
+* Join associations
+* Join a group
+* Informational coffees
+* Do things you love with people who love those things
