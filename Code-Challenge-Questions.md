@@ -23,3 +23,6 @@
 [Generate the nth Fibonacci number, 2 different ways](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-04/interview-02.html)
 
 [Given a matrix, find the sum of each row.](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-04/interview-01.html)
+
+## Code Challenges - Sharina's Code
+[Code401-Java-d6](https://github.com/SharinaS/data-structures-and-algorithms)
