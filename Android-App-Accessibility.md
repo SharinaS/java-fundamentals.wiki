@@ -1,8 +1,10 @@
 Use the android accessiblity docs to check off accessiblity to make sure they are hit properly.
 
-### Can write espresso tests for accessibility
-public static void enableAccessibilityCehcks(){
-  AccessibilityChecks
+### Can write an espresso test for accessibility
+@BeforeClass
+public static void enableAccessibilityChecks(){
+  AccessibilityChecks.enable();
+}
 
 In the Attributes panel to the right, you can describe what a button does, with contentDescription. 
 
