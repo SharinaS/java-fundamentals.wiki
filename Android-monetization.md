@@ -26,3 +26,6 @@ Much more complex than the other two options
 * Handles web, iOS, Android very well
 * hardest part is that it requires a server or cloud function for making the final payment request.
 * Has good docs.
+
+## Stripe
+Front end takes credit card info and sends it to Stripe. Stripe takes the CC info, stores it in its servers, and sends back a token that represents that credit card info to the frontend. The frontend takes that token and sends it along to your server. Your server talks to Stripe servers, to tell Stripe servers to charge money. Stripe responds with success/failure. Your server then tells your frontend if there was success or failure. 
