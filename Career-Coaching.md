@@ -38,7 +38,6 @@ The hiring process is dysfunctional.
   * Legally they have to post a job if they need an employee, even if the job is filled internally!
 
 ## A few Job Boards
-Some of these produce a lot of spam!
 * LinkedIn
 * Glassdoor
 * Indeed
@@ -47,6 +46,8 @@ Some of these produce a lot of spam!
 * Craigslist
 * Startups - AngelList, StarupHere
 * Remote - We Work Remotely
+### More on this list:
+[PostGrad Road Map](https://docs.google.com/document/d/1NEcWfx4QqHHrbhWl-CBrKfmJZ0Xzin6gKrWFqYi2k-U/edit#)
 
 # Target Job Search
 Most positions are filled internally, through connections. So, keep track of the following on a spreadsheet.
