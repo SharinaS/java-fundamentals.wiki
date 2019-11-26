@@ -9,8 +9,12 @@
 * [NPR Article on the importance of networking](https://www.npr.org/2011/02/08/133474431/a-successful-job-search-its-all-about-networking)
 * [Hacker Rank article on sought after qualities in tech candidates](https://research.hackerrank.com/tech-recruiting/2018/#assessment)
 * [Questions to ask the Interviewer](https://www.forbes.com/sites/lizryan/2017/06/03/25-great-questions-to-ask-at-the-job-interview/)
+[Set Up Google Docs for Tech Interview](https://www.codefellows.org/blog/setting-up-google-docs-for-technical-interview-happiness/)
+[Tips on Nailing the Tech Interview](https://www.codefellows.org/blog/the-four-principles-of-nailing-a-tech-interview/)
 ### Read This Again and Again:
+Has information about the different types of interviews and screening to prepare for.
 * [Code Fellows Post Grad Road Map](https://docs.google.com/document/d/1NEcWfx4QqHHrbhWl-CBrKfmJZ0Xzin6gKrWFqYi2k-U/edit#)
+[Karat Practice Interview App - 1 free](https://docs.google.com/forms/d/e/1FAIpQLSeOs_Se2BrdlAeabY7Hnddz4DAfbsMeUq6TPt1icxdaVRj_0g/viewform?c=0&w=1)
 
 # High Volume Searches
 About 10% get jobs from job boards, and it's a lot of work. 200+ apply, 2-4 might be selected. Software reads resume from left to right, and it's looking for key words. The software tosses out at least 50%.
