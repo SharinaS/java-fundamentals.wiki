@@ -6,10 +6,11 @@
 * [30 Prep Tips for Job Interview Success](https://www.themuse.com/advice/the-ultimate-interview-guide-30-prep-tips-for-job-interview-success)
 * [Code Fellows Career Accelerator Program](https://assets.ctfassets.net/qjy3jg1udcmq/4X87EJdfwkOwwkKKcIY8cA/05b816534fdd60a5b1ec72c680683aa3/career-accelerator-program.pdf)
 * [Similar but more links re the Code Fellows Career Accelerator Program](https://docs.google.com/document/d/1yeOLlYGyiOKRczpegTlYVNAohhrhiqM7w5nZpP89ctQ/edit)
+* [NPR Article on the importance of networking](https://www.npr.org/2011/02/08/133474431/a-successful-job-search-its-all-about-networking)
+* [Hacker Rank article on sought after qualities in tech candidates](https://research.hackerrank.com/tech-recruiting/2018/#assessment)
+* [Questions to ask the Interviewer](https://www.forbes.com/sites/lizryan/2017/06/03/25-great-questions-to-ask-at-the-job-interview/)
+### Read This Again and Again:
 * [Code Fellows Post Grad Road Map](https://docs.google.com/document/d/1NEcWfx4QqHHrbhWl-CBrKfmJZ0Xzin6gKrWFqYi2k-U/edit#)
-[NPR Article on the importance of networking](https://www.npr.org/2011/02/08/133474431/a-successful-job-search-its-all-about-networking)
-[Hacker Rank article on sought after qualities in tech candidates](https://research.hackerrank.com/tech-recruiting/2018/#assessment)
-[Questions to ask the Interviewer](https://www.forbes.com/sites/lizryan/2017/06/03/25-great-questions-to-ask-at-the-job-interview/)
 
 # High Volume Searches
 About 10% get jobs from job boards, and it's a lot of work. 200+ apply, 2-4 might be selected. Software reads resume from left to right, and it's looking for key words. The software tosses out at least 50%.
