@@ -11,6 +11,7 @@
 * [Questions to ask the Interviewer](https://www.forbes.com/sites/lizryan/2017/06/03/25-great-questions-to-ask-at-the-job-interview/)
 [Set Up Google Docs for Tech Interview](https://www.codefellows.org/blog/setting-up-google-docs-for-technical-interview-happiness/)
 [Tips on Nailing the Tech Interview](https://www.codefellows.org/blog/the-four-principles-of-nailing-a-tech-interview/)
+[Agency Recruiters vs In-House Recruiters](https://www.codefellows.org/blog/recruiting-revealed-understanding-the-role-of-recruiters/)
 ### Read This Again and Again:
 Has information about the different types of interviews and screening to prepare for.
 * [Code Fellows Post Grad Road Map](https://docs.google.com/document/d/1NEcWfx4QqHHrbhWl-CBrKfmJZ0Xzin6gKrWFqYi2k-U/edit#)
@@ -97,6 +98,10 @@ Some people love connecting people to other people / companies! They will truly 
 * 3 hours: project work
 * Other Unclaimed Time: more project work
 * Evening Hours: attend meetups
+
+### Personal Projects
+Aim to produce at least one small serious project every 2-3 weeks. If you decide to make a larger, more involved project, aim for producing every 4-6 weeks. Whatever your other obligations may be, you should set a restriction on yourself to publish no fewer than one project per month, unless you absolutely need that extra time.
+* See the [Post Code Fellows Road Map](https://docs.google.com/document/d/1NEcWfx4QqHHrbhWl-CBrKfmJZ0Xzin6gKrWFqYi2k-U/edit#) for more guidance.
 
 # Offer Process & Negotiations
 For the first job the average for Code Fellows grads is:
