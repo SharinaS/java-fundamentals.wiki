@@ -4,6 +4,7 @@
 * [Purpose Practice Sheet](https://codefellows.github.io/common_curriculum/career_coaching/Code_401/purpose_practice.pdf)
 * [9 Secrets Recruiters Don’t Want You to Know](https://www.thejobnetwork.com/9-secrets-recruiters-dont-want-you-to-know/)
 * [30 Prep Tips for Job Interview Success](https://www.themuse.com/advice/the-ultimate-interview-guide-30-prep-tips-for-job-interview-success)
+* [Code Fellows Career Accelerator Program](https://assets.ctfassets.net/qjy3jg1udcmq/4X87EJdfwkOwwkKKcIY8cA/05b816534fdd60a5b1ec72c680683aa3/career-accelerator-program.pdf)
 
 # High Volume Searches
 About 10% get jobs from job boards, and it's a lot of work. 200+ apply, 2-4 might be selected. Software reads resume from left to right, and it's looking for key words. The software tosses out at least 50%.
@@ -114,3 +115,41 @@ For the first job the average for Code Fellows grads is:
 
 # Contracting Work
 * Taxation is very high on contracters!
+
+# Behavioral Questions
+## Self-Perception (self-regard, self-actualization, emotional self-awareness)
+* How would you describe yourself in one word?
+* Tell me one strength, and one weakness of yours?
+* What can you offer us that someone else can not?
+* What’s the one thing your former manager would like you to improve on?
+* Tell me about an accomplishment you are most proud of.
+## Self-Expression (emotional expression, assertiveness, independence)
+* Give a time when you went above and beyond the requirements for a project.
+* Tell me about a time that you disagreed with a rule or approach.
+* Tell me about a time you stepped up and lead with an idea you had?
+## Interpersonal (interpersonal relationships, empathy, social responsibility)
+* What kind of boss and coworkers have you had the most and least success with, and why?
+* Can you give us a reason someone may not like working with you?
+* Tell me about a team project when you had to work with someone difficult.
+## Decision Making (problem solving, reality testing, impulse control)
+* Why do you want to leave your current job?
+* Why was there a gap in your employment between [insert date] and [insert date]?
+* What do you like most about working in this industry?
+## Stress Management (flexibility, stress tolerance, optimism)
+* Tell me how you handled a difficult situation.
+* Tell me about a time you made a mistake.
+* What would you look to accomplish in the first 30 days/60 days/90 days on the job?
+* What do you like the most and least about working in this industry?
+## Motivators (autonomy, mastery, purpose, progress, social interaction)
+* Where do you see yourself in five years? Ten years?
+* What is your dream job?
+* Why are you looking for a new job?
+* Why do you want to work here?
+* What motivates/gets you up in the morning?
+## General Q’s
+* Tell me about your educational background.
+* How did you hear about this position?
+* What are your salary requirements?
+* Questions to ask interviewer! (VERY important)
+
+
