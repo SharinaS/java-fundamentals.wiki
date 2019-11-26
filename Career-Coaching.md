@@ -169,5 +169,9 @@ For the first job the average for Code Fellows grads is:
 * How did you hear about this position?
 * What are your salary requirements?
 * Questions to ask interviewer! (VERY important)
+## Other Resources:
+* [List of Behavioral Questions](https://www.livecareer.com/resources/interviews/questions/sample-behavioral)
+* [More Behavioral Questions](https://www.themuse.com/advice/30-behavioral-interview-questions-you-should-be-ready-to-answer)
+* [Another List of Behavioral Questions](https://biginterview.com/blog/behavioral-interview-questions)
 
 
