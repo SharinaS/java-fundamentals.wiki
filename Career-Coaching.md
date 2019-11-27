@@ -9,7 +9,7 @@
 * [NPR Article on the importance of networking](https://www.npr.org/2011/02/08/133474431/a-successful-job-search-its-all-about-networking)
 * [Hacker Rank article on sought after qualities in tech candidates](https://research.hackerrank.com/tech-recruiting/2018/#assessment)
 * [Questions to ask the Interviewer](https://www.forbes.com/sites/lizryan/2017/06/03/25-great-questions-to-ask-at-the-job-interview/)
-[Set Up Google Docs for Tech Interview](https://www.codefellows.org/blog/setting-up-google-docs-for-technical-interview-happiness/)
+* [Set Up Google Docs for Tech Interview](https://www.codefellows.org/blog/setting-up-google-docs-for-technical-interview-happiness/)
 * [Tips on Nailing the Tech Interview](https://www.codefellows.org/blog/the-four-principles-of-nailing-a-tech-interview/)
 * [Agency Recruiters vs In-House Recruiters](https://www.codefellows.org/blog/recruiting-revealed-understanding-the-role-of-recruiters/)
 * [Karat Practice Interview App - 1 free](https://docs.google.com/forms/d/e/1FAIpQLSeOs_Se2BrdlAeabY7Hnddz4DAfbsMeUq6TPt1icxdaVRj_0g/viewform?c=0&w=1)
