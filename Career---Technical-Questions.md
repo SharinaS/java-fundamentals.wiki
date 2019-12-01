@@ -24,7 +24,7 @@ const allTheCats = () => {}
 
 Function expressions are not hoisted, as in, they are only available after they are created. This is helpful so as to not pollute the global scope. They are used and immediately forgotten. 
 
-Immediately Invoked Function Expressions - IIFE
+**Immediately Invoked Function Expressions - IIFE**
 This is a function that is created at the same time it's called. You can write the IIFE like this:
 ```
 (function() => {})()
