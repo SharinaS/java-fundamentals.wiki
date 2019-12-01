@@ -1,8 +1,8 @@
 These are some questions that are from a list provided by Code Fellows during my training in summer-fall 2019.
 
 # 201 (JavaScript)
-## Describe the difference between a function declaration and a function expression.
-### A Function Declaration 
+## Question: Describe the difference between a function declaration and a function expression.
+### Function Declaration 
 A function with a name, such as this one written in JavaScript:
 ```
 function allTheCats() {};
@@ -10,6 +10,7 @@ function allTheCats() {};
 Function declarations have hoisting.
 * Hoisting is when objects are initialized when the code is compiled, so they are available anywhere in the file. 
 
+Function declarations are useful when the function needs to be available to the global scope.
 
 ### Function Expression
 A function expression can have its name omitted, which makes that function anonymous:
@@ -22,6 +23,16 @@ const allTheCats = () => {}
 ```
 
 Function expressions are not hoisted, as in, they are only available after they are created. This is helpful so as to not pollute the global scope. They are used and immediately forgotten. 
+
+Immediately Invoked Function Expressions - IIFE
+This is a function that is created at the same time it's called. You can write the IIFE like this:
+```
+(function() => {})()
+```
+Or really simply, like this:
+```
+(() => {})()
+```
 
 ## Explain the concept of separation of concerns as pertains to web development, and the roles of HTML, CSS, and JavaScript.
 Define the term semantic HTML, give a few examples of semantic tags in HTML, and why we use them whenever possible.
