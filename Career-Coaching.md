@@ -142,6 +142,7 @@ For the first job the average for Code Fellows grads is:
 * Taxation is very high on contracters!
 
 # Behavioral Questions
+Here is a link to Code Fellows [Peer-to-Peer Mock Interview Guide](https://codefellows.github.io/common_curriculum/career_coaching/Code_401/Mock_Interview_Guide), which also has technical questions related to each course.
 ## Self-Perception (self-regard, self-actualization, emotional self-awareness)
 * How would you describe yourself in one word?
 * Tell me one strength, and one weakness of yours?
