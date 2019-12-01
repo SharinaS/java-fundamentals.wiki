@@ -2,10 +2,16 @@ These are some questions that are from a list provided by Code Fellows during my
 
 # 201 (JavaScript)
 ## Describe the difference between a function declaration and a function expression.
-A function declaration is a function with a name, such as this one written in JavaScript:
+### A Function Declaration 
+A function with a name, such as this one written in JavaScript:
 ```
 function allTheCats() {};
 ```
+Function declarations have hoisting.
+* Hoisting is when objects are initialized when the code is compiled, so they are available anywhere in the file. 
+
+
+### Function Expression
 A function expression can have its name omitted, which makes that function anonymous:
 ```
 const allTheCats = function() {}
@@ -14,6 +20,8 @@ In ES6 syntax, the anonymous function can be written like:
 ```
 const allTheCats = () => {}
 ```
+
+Function expressions are not hoisted, as in, they are only available after they are created. This is helpful so as to not pollute the global scope. They are used and immediately forgotten. 
 
 ## Explain the concept of separation of concerns as pertains to web development, and the roles of HTML, CSS, and JavaScript.
 Define the term semantic HTML, give a few examples of semantic tags in HTML, and why we use them whenever possible.
