@@ -1,8 +1,21 @@
 These are some questions that are from a list provided by Code Fellows during my training in summer-fall 2019.
 
-# 201
-### Describe the difference between a function declaration and a function expression.
-Explain the concept of separation of concerns as pertains to web development, and the roles of HTML, CSS, and JavaScript.
+# 201 (JavaScript)
+## Describe the difference between a function declaration and a function expression.
+A function declaration is a function with a name, such as this one written in JavaScript:
+```
+function allTheCats() {};
+```
+A function expression can have its name omitted, which makes that function anonymous:
+```
+const allTheCats = function() {}
+```
+In ES6 syntax, the anonymous function can be written like: 
+```
+const allTheCats = () => {}
+```
+
+## Explain the concept of separation of concerns as pertains to web development, and the roles of HTML, CSS, and JavaScript.
 Define the term semantic HTML, give a few examples of semantic tags in HTML, and why we use them whenever possible.
 Describe OOP (Object Oriented Programming) including how prototype chains work.
 How could you create new instances of an object?
