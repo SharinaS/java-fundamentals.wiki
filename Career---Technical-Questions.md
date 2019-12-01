@@ -97,3 +97,7 @@ When a user types in google.com in their bar, what is happening under the hood?
 If your homepage is taking 10 seconds to load, how would you debug that?
 If you have a SQL database where you only want to fetch records that start with T, but you have 20 million records, how do you avoid iterating over all 20 million records?
 How are a GET and POST structured differently?
+
+# Resources Used and Read
+Listed in order of question.
+* [When to use a function declaration vs. a function expression](https://www.freecodecamp.org/news/when-to-use-a-function-declarations-vs-a-function-expression-70f15152a0a0/)
