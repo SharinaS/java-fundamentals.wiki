@@ -35,7 +35,9 @@ Or really simply, like this:
 (() => {})()
 ```
 
-## Explain the concept of separation of concerns as pertains to web development, and the roles of HTML, CSS, and JavaScript.
+## Question: Explain the concept of separation of concerns as pertains to web development, and the roles of HTML, CSS, and JavaScript.
+Separation of concerns refers to the idea that every language or technology has its own job to do. 
+
 Define the term semantic HTML, give a few examples of semantic tags in HTML, and why we use them whenever possible.
 Describe OOP (Object Oriented Programming) including how prototype chains work.
 How could you create new instances of an object?
