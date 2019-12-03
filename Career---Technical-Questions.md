@@ -77,7 +77,7 @@ Inheritance
   * Java uses overloading and overriding to do polymorphism.
 * An interface can also be written, so it acts like a parent with common methods. Each (child) class can then implement it's own version of those methods. 
   * Can then treat each child class as the same type of object, because they all inherit the parent Interface, which creates commonality between them all. See more on this specifically on [freecodecamp](https://www.freecodecamp.org/news/object-oriented-programming-concepts-21bb035f7260/).
-  * Example:
+  * Example, where the interface has the common methods that the other classes can then use in their own way:
 ```
 Interface Figure
   calculateSurface()
