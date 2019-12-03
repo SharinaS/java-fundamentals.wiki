@@ -44,6 +44,7 @@ HTML defines the structure and organization of the webpage, CSS takes care of de
 Semantic HTML is the use of elements that clearly define what they are and what they are used for. 
 
 ### Semantic HTML
+Used in HTML5
 ```
 <form>
 <table>
