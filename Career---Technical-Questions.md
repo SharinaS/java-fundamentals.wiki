@@ -41,7 +41,24 @@ Separation of concerns refers to the design principle that every language or tec
 HTML defines the structure and organization of the webpage, CSS takes care of design, and JavaScript deals with how the content interacts and behaves with the user. 
 
 ## Define the term semantic HTML, give a few examples of semantic tags in HTML, and why we use them whenever possible.
+Semantic HTML is the use of elements that clearly define what they are and what they are used for. 
 
+### Semantic HTML
+```
+<form>
+<table>
+<article>
+<aside>
+<footer>
+<header>
+<nav>
+```
+### Non-semantic HTML
+Often uses the id or class to indicate what it's being used for.
+```
+<div>
+<span>
+```
 
 ## Describe OOP (Object Oriented Programming) including how prototype chains work.
 How could you create new instances of an object?
