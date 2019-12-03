@@ -36,10 +36,14 @@ Or really simply, like this:
 ```
 
 ## Question: Explain the concept of separation of concerns as pertains to web development, and the roles of HTML, CSS, and JavaScript.
-Separation of concerns refers to the idea that every language or technology has its own job to do. 
+Separation of concerns refers to the design principle that every language or technology has its own job to do. Concern specifically refers to a set of information impacting the code of a computer program. 
 
-Define the term semantic HTML, give a few examples of semantic tags in HTML, and why we use them whenever possible.
-Describe OOP (Object Oriented Programming) including how prototype chains work.
+HTML defines the structure and organization of the webpage, CSS takes care of design, and JavaScript deals with how the content interacts and behaves with the user. 
+
+## Define the term semantic HTML, give a few examples of semantic tags in HTML, and why we use them whenever possible.
+
+
+## Describe OOP (Object Oriented Programming) including how prototype chains work.
 How could you create new instances of an object?
 What does the keyword ‘this’ belong to in OOP?
 Talk about Built-In Objects including a. Browser Object Model, b. Document Object Model c. Global Javascript Objects
