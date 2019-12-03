@@ -62,7 +62,32 @@ Often uses the id or class to indicate what it's being used for.
 ```
 
 ## Describe OOP (Object Oriented Programming) including how prototype chains work.
-How could you create new instances of an object?
+In OOP, the data and the functions are written so no other part of the code can access the data except for the function. 
+
+### There are four principles of OOP, besides the class and the object:
+Encapsulation
+
+Abstraction
+
+Inheritance
+
+**Polymorphism ("many shapes" in Greek)**
+* The ability in the language to differentiate between things with the same name. 
+* In Java, the signature and declaration of an entity allows for polymorphism - as in, a function can take in two parameters, another function with the same name can take in three parameters, another function with the same name can take in three parameters with a different type (ie, double instead of int). 
+  * Java uses overloading and overriding to do polymorphism.
+* An interface can also be written, so it acts like a parent with common methods. Each (child) class can then implement it's own version of those methods. 
+  * Can then treat each child class as the same type of object, because they all inherit the parent Interface, which creates commonality between them all. See more on this specifically on [freecodecamp](https://www.freecodecamp.org/news/object-oriented-programming-concepts-21bb035f7260/).
+  * Example:
+```
+Interface Figure
+  calculateSurface()
+  calculatePerimeter()
+Class Triangle
+Class Circle
+Class Rectangle
+```
+
+## How could you create new instances of an object?
 What does the keyword ‘this’ belong to in OOP?
 Talk about Built-In Objects including a. Browser Object Model, b. Document Object Model c. Global Javascript Objects
 When a user interacts with the HTML on a web page, there are three steps involved in getting it to trigger the JavaScript code. Together these steps are event handling. Describe these three steps.
