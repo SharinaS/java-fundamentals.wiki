@@ -33,6 +33,7 @@ A tree in which every level, except possibly the last, is completely filled, and
        / \   / 
       14  1 6   
 ```
+A complete binary tree is a balanced binary tree... but not the other way around.
 
 ## Binary Search Trees
 All values smaller than the root are placed to the left, and all values greater than the root are placed to the right. Note that this is different than a binary tree.
