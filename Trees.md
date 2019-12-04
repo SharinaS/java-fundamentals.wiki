@@ -35,10 +35,10 @@ A tree in which every level, except possibly the last, is completely filled, and
 ```
 A complete binary tree is a balanced binary tree... but not the other way around.
 
-## Binary Search Trees
+### Binary Search Trees
 All values smaller than the root are placed to the left, and all values greater than the root are placed to the right. Note that this is different than a binary tree.
 
-## Balanced Tree
+### Balanced Tree
 All leaves are within one 1 h of each other, where h is the height of the tree. if the person uses d, that is referring to depth of the tree.
 
 If no two values of depth are no more than 1 away from each other, it's a balanced tree. If the depth of one branch is greater or lesser than the depth of another branch by > 1, it's not a balanced tree.
