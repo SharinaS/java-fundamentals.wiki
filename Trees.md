@@ -10,16 +10,60 @@ From Michelle's lecture on [Oct 10, 2019, Class 19](https://github.com/codefello
 
 See also [Front Row video](https://frontrowviews.com/Home/Event/Play/5d76a968bdb9b10d0cb5cdb7), if you can access it. This recording going through the above tree problems, including how to step through a recursive tree problem, on Oct 10, 2019.
 
+# Types of Trees
+## Binary Trees
+Only contain at most 2 children. No particular sorting order exists for binary trees. Add nodes where ever there's space.
 
-# Trees
+### Full Binary Tree
+A tree in which every node other than the leaves has two children.
+
+```
+           3
+          / \
+         2   10
+       / \   / \
+      14  1 6   7
+```
+### Complete Binary Tree
+A tree in which every level, except possibly the last, is completely filled, and all nodes are as far left as possible.
+```
+           3
+          / \
+         2   10
+       / \   / 
+      14  1 6   
+```
+
+## Binary Search Trees
+All values smaller than the root are placed to the left, and all values greater than the root are placed to the right. Note that this is different than a binary tree.
+
+## Balanced Tree
+All leaves are within one 1 h of each other, where h is the height of the tree. if the person uses d, that is referring to depth of the tree.
+
+If no two values of depth are no more than 1 away from each other, it's a balanced tree. If the depth of one branch is greater or lesser than the depth of another branch by > 1, it's not a balanced tree.
+
+# Time and Space
+## For a Balanced Tree: 
+* Sorting is O(log n) time
+  * log2(1000000000) is only 29.9
+
+## For a mostly balanced tree 
+Big O is O(n) where n is the height of the tree. Usually written like O(h). 
+
+## Regarding Space, O(1). 
+
+# Tree Traversal
 A treenode has a value, a left and a right. 
 
-Two Search Types:
+## Two Main Ways to Traverse:
 * Depth First
+  * PreOrder
+  * InOrder
+  * PostOrder
 * Breadth First
 
 ## Depth First
-Depth First has three ways to travels the HEIGHT of a tree.
+Depth First has **three ways** to travels the HEIGHT of a tree.
 ### (1) Preorder - root, left, right
 ```
 ALGORITHM PreOrder(node)
@@ -34,7 +78,7 @@ ALGORITHM PreOrder(node)
     if node.RightChild is not NULL
         PreOrder(node.RightChild)
 ```
-Recursion Option:
+Also roughly written like:
 ```
 preOrder Print(Node root) {
   print(root.value);
@@ -56,7 +100,7 @@ ALGORITHM InOrder(node)
     if node.RightChild is not null
         InOrder(node.RightChild)
 ```
-Recursion Option:
+Also roughly written like:
 ```
 InOrder Print(Node root) {
   if(left not null) InOrderPrint(root.left)
@@ -78,7 +122,7 @@ ALGORITHM PostOrder(node)
 
     OUTPUT <-- node.Value
 ```
-Recursion Option:
+Written roughly, this is:
 ```
 PostOrder Print(Node root) {
   if(left not null) PostOrderPrint(root.left)
@@ -89,7 +133,7 @@ PostOrder Print(Node root) {
 
 ## Breadth First 
 Iterates through a tree by traveling through each level of the tree, node by node. 
-* Uses a queue 
+* Uses a **queue **
 ```
 ALGORITHM BreadthFirst(root)
 //INPUT <-- root node
@@ -108,22 +152,3 @@ ALGORITHM BreadthFirst(root)
 		if front.RightChild is not NULL
 			breadth.Enqueue(front.RightChild)
 ```
-
-# Binary Trees
-Only contain at most 2 children. No particular sorting order exists for binary trees. Add nodes where ever there's space.
-
-# Binary Search Trees
-All values smaller than the root are placed to the left, and all values greater than the root are placed to the right. Note that this is different than a binary tree.
-
-### Balanced Tree
-All leaves are within one 1 h of each other, where h is the height of the tree. if the person uses d, that is referring to depth of the tree.
-
-If no two values of depth are no more than 1 away from each other, it's a balanced tree. If the depth of one branch is greater or lesser than the depth of another branch by > 1, it's not a balanced tree.
-
-### Big O
-For a Balanced Tree: Big O - Sorting is O(log n) time
-* log2(1000000000) is only 29.9
-
-For a mostly balanced tree, Big O is O(n) where n is the height of the tree. Usually written like O(h). 
-
-Regarding Space, O(1). 
