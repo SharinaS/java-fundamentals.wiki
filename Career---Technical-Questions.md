@@ -65,21 +65,33 @@ Often uses the id or class to indicate what it's being used for.
 In OOP, the data and the functions are written so no other part of the code can access the data except for the function. 
 
 ### There are four principles of OOP, besides the class and the object:
-Encapsulation
+**Encapsulation**
 
-Abstraction
+**Abstraction**
+* Occurs with interfaces and abstract classes
+  * Interfaces produce 100% abstraction
 
-Inheritance
+
+**Inheritance**
+* The means by which one class passes on its features to another class, allowing for reusability of a class (when it has code we need). 
+* Inheritance uses the keyword `extends`.
+  * Only the object of the subclass is created, not the superclass, by the way.
+* There is single level, multi-level inheritance, hierarchical, multiple, hybrid inheritance. See more at [Geeks for Geeks](https://www.geeksforgeeks.org/inheritance-in-java/).
+  * Multi-level: C inherits from B, which inherits from A.
+  * Hierarchical: B, C and D all inherit from A (a tree, where A is the root, and the rest are branches from the root)
+  * Multiple inheritance is when one class can have > 1 superclass, and inherits features from all parent classes. In Java, multiple inheritance only occurs through interface(s), since in Java, you can only have one superclass.
+  * Hybrid also only occurs through interfaces in Java, and is a mix of any of the above inheritance types. 
 
 **Polymorphism ("many shapes" in Greek)**
-* The ability in the language to differentiate between things with the same name. 
+* The ability in the language to differentiate between things with the same name, or the ability for an objects behavior to vary based on its type. 
 * In Java, the signature and declaration of an entity allows for polymorphism - as in, a function can take in two parameters, another function with the same name can take in three parameters, another function with the same name can take in three parameters with a different type (ie, double instead of int). [Geeks for Geeks writeup on Polymorphism](https://www.geeksforgeeks.org/object-oriented-programming-oops-concept-in-java/)
   * This is overloading in Java, where different methods can have the same name + different signatures where the input or type or both are different. See [Geeks for Geeks writeup on overloading](https://www.geeksforgeeks.org/overloading-in-java/).
 
 * An interface can also be written, so it acts like a parent with common methods. Each (child) class can then implement it's own version of those methods. 
+  * `implements` in Java is used to implement an interface. If you use the word `extends` with an interface, you are extending another interface. (Note that `extends` usually refers to creating a subclass in Java from another class.)
   * Can then treat each child class as the same type of object, because they all inherit the parent Interface, which creates commonality between them all. See more on this specifically on [freecodecamp](https://www.freecodecamp.org/news/object-oriented-programming-concepts-21bb035f7260/).
   * Example, where the interface has the common methods that the other classes can then use in their own way:
-  * This is overriding in Java - where a child class implements a method -in its own needed way - that is already implemented in a parent class. The method should have the same name, same parameters and same return type. More info on interfaces, implementing and extending at [Tutorialspoint](https://www.tutorialspoint.com/java/java_interfaces.htm).
+  * This is [overriding](https://www.geeksforgeeks.org/overriding-in-java/) in Java - where a child class implements a method -in its own needed way - that is already implemented in a parent class. The method should have the same name, same parameters and same return type. More info on interfaces, implementing and extending at [Tutorialspoint](https://www.tutorialspoint.com/java/java_interfaces.htm). Overriding is a means toward polymorphism.
 ```
 Interface Figure
   calculateSurface()
@@ -88,6 +100,8 @@ Class Triangle
 Class Circle
 Class Rectangle
 ```
+
+### Prototype Chains
 
 ## How could you create new instances of an object?
 What does the keyword ‘this’ belong to in OOP?
