@@ -73,8 +73,9 @@ Inheritance
 
 **Polymorphism ("many shapes" in Greek)**
 * The ability in the language to differentiate between things with the same name. 
-* In Java, the signature and declaration of an entity allows for polymorphism - as in, a function can take in two parameters, another function with the same name can take in three parameters, another function with the same name can take in three parameters with a different type (ie, double instead of int). 
-  * Java uses overloading and overriding to do polymorphism.
+* In Java, the signature and declaration of an entity allows for polymorphism - as in, a function can take in two parameters, another function with the same name can take in three parameters, another function with the same name can take in three parameters with a different type (ie, double instead of int). [Geeks for Geeks writeup on Polymorphism](https://www.geeksforgeeks.org/object-oriented-programming-oops-concept-in-java/)
+  * This is overloading in Java, where different methods can have the same name + different signatures where the input or type or both are different. See [Geeks for Geeks writeup on overloading](https://www.geeksforgeeks.org/overloading-in-java/).
+
 * An interface can also be written, so it acts like a parent with common methods. Each (child) class can then implement it's own version of those methods. 
   * Can then treat each child class as the same type of object, because they all inherit the parent Interface, which creates commonality between them all. See more on this specifically on [freecodecamp](https://www.freecodecamp.org/news/object-oriented-programming-concepts-21bb035f7260/).
   * Example, where the interface has the common methods that the other classes can then use in their own way:
@@ -86,6 +87,8 @@ Class Triangle
 Class Circle
 Class Rectangle
 ```
+  * This is overriding in Java - where a child class implements a method -in its own needed way - that is already implemented in a parent class. The method should have the same name, same parameters and same return type. More info on interfaces, implementing and extending at [Tutorialspoint](https://www.tutorialspoint.com/java/java_interfaces.htm).
+
 
 ## How could you create new instances of an object?
 What does the keyword ‘this’ belong to in OOP?
