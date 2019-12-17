@@ -41,10 +41,14 @@ Will automatically find dependencies and link them up in the right ways, so the 
 
 # Differences between applications and libraries:
 ## Applications
-Application exists to be run, and it then does something. Can tell if an application does something because it has a main method. 
+Application exists to be run, and it then does something. 
+
+Can tell if an application does something because it has a main method. 
 
 ## Libraries
-A library is a bunch of code that can be used by other things, such as other libraries or applications. A library has no main method, because it's job is to be used by other code. 
+A library is a bunch of code that can be used by other things, such as other libraries or applications. 
+
+A library has no main method, because it's job is to be used by other code. We test the code by writing Junit4 tests.
 
 # Another build system: Maven
 * Gradle is preferred b/c it is better with cross-platform development
@@ -53,7 +57,7 @@ A library is a bunch of code that can be used by other things, such as other lib
 * Does inherit ways of working from Maven.
 
 # New Gradle project Steps
-## Make an Application (not a library)
+## To Make an Application:
 ### Quick intructions:
 1. Make a directory you want to put the app into
 2. gradle init --type java-application
@@ -63,27 +67,51 @@ A library is a bunch of code that can be used by other things, such as other lib
 Run `gradle init` in main directory to start a new project
 
 ## Initializing comes next:
-When initializing, it asks what kind of project: The correct answer is never basic nor gradle plugin. It will always be an app or a library. 
+When initializing, it asks what kind of project: The correct answer is never Basic nor Gradle plugin. It will always be an application or a library. 
 
-## Choose Implementation language
+## Choose implementation Language
+Java
+
+## Choose Build Script
 Groovy is a good answer; it's the default.
 
-## Look at the code in JS
+## Choose test framework
+Choose JUnit4
+
+## Project name and source package
+The default is the name of the directory you are currently in.
+
+## Check out the code in VS Code (in the terminal: `code .`)
 ### Gradle automatically creates some files:
 * .gitignore
+* Gradlew (proncounced gradle-w) - an executable file on non-windows platforms
+* Gradlew.bat - this is an executable file on windows.
 * build.gradle (like package.json file in JavaScript) - automatically creates a plugin section, repositories (looks for dependencies in here), dependencies (lists out the things the code depends on, and by default there are three: api gives math abilities, guava for data structures, testImplementation for testing). 
 * When we **add dependencies**, we write them in manually to the build.gradle file and it will be automatically added in this way. 
+
 ### Directories that are created
 * Library.java file is about 4 levels deep src>main>java>gradlePractice. 
 * test directory is also created, and within it is a LibraryTest.java, which is where our tests will live. Gradle automatically generates a single method, with a test called testSomeLibraryMethod(). 
+
 ### Tests 
 * Tests assert things about how our code should work
 * first argument is a helpful human readable message about what we are asserting, such as a string that says, "someLibraryMethod should return 'true'"
 * ... the second argument is what we are trying to test, such as classUnderTest.someLibraryMethod());
 * IntelliJ, an IDE, is used for testing. 
 
-# Gradle Init
-Never write Gradle init more than once. After that, gradlew is used for any future downloads into project, to keep the correct version up to date. For example, gradle init has been run already for the code challenges directory at https://github.com/SharinaS/data-structures-and-algorithms
+```
+./gradlew test
+```
+
+There is one test that is written in for you upon setting up Gradle. 
+
+### More things that Gradle can Do
+Find out the things gradlew can do for you by typing in:
+```
+./gradlew tasks
+```
+# More about Gradle Init
+Never write Gradle init more than once. After that, gradlew is used for any future downloads into project, to keep the correct version up to date. For example, gradle init has been run already for the code challenges directory at https://github.com/SharinaS/data-structures-and-algorithms. Once gradle init is run, it creates the correct wrapper. 
 
 Never write package names in camelcase. When creating Java repos and projects with Gradle, do not use capitals.
 
