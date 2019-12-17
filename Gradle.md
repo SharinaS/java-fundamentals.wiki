@@ -25,9 +25,9 @@ If you wish to not include a particular argument, as long as you wrote an if sta
 * A tool
 * Runs behind the scenes
 * Used to run code
-Gradle is a build system. 
+* Gradle is a build system. 
 
-## Gradle's jobs
+# Gradle's jobs
 * Deals with dependencies in code
 * It does some of the work of compiling our code
 * Runs our code
@@ -36,14 +36,14 @@ Gradle is a build system.
 ### Gradle is like npm working with Node
 
 
-### Difference between javac and gradle
+# Difference between javac and gradle
 Will automatically find dependencies and link them up in the right ways, so the code runs. Without gradle, you have to do all this manually.
 
-## Differences between applications and libraries:
-### Applications
+# Differences between applications and libraries:
+## Applications
 Application exists to be run, and it then does something. Can tell if an application does something because it has a main method. 
 
-### Libraries
+## Libraries
 A library is a bunch of code that can be used by other things, such as other libraries or applications. A library has no main method, because it's job is to be used by other code. 
 
 # Another build system: Maven
