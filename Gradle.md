@@ -63,6 +63,8 @@ A library has no main method, because it's job is to be used by other code. We t
 2. gradle init --type java-application
 3. Choose default values 
 
+For example, the instructions to create a new Gradle project could be something like: Within the java-fundamentals repo, create a directory named inheritance. cd into that directory, and run gradle init --type java-library.
+
 ## First step:
 Run `gradle init` in main directory to start a new project
 
