@@ -43,4 +43,5 @@ You can always assign an instance of a subclass to a variable whose type is the 
 
 
 # Resources:
-See also my Wiki on OOP: https://github.com/SharinaS/java-fundamentals/wiki/OOP---About
+* My Wiki on OOP: https://github.com/SharinaS/java-fundamentals/wiki/OOP---About
+* FrontRow, if you have access, lecture 6: https://frontrowviews.com/Home/Event/Play/5d76a964bdb9b10d0cb5cd60#
