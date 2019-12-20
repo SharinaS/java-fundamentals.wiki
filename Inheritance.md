@@ -29,12 +29,16 @@ make method from test code
 alt + enter while highlighting red method word
 
 # Object class
-This is the parent class of every single Java class
+This is the parent class of every single Java class. Check out more about the Object class on the [oracle Java docs](https://docs.oracle.com/javase/7/docs/api/java/lang/Object.html).
 
-toString() comes from our parent class. 
+Because of the object class, every single class in Java will have the methods that come with the object class.
+* toString() comes from the object class.
+* Every class secretly extends from Object.
 
 # @Override
 The annotation lets you know if you THINK you're overriding something, but you're not. This helps you because if you're trying to override something and you accidentally type the wrong thing in a method name, it will show an error. It will break your code if you're not actually overriding. 
+
+Because the toString() method comes from the object class, you write the annotation @Override above it. This is optional, but it improves readability... and the annotation lets you know whether you are actually overriding when you think you are overriding. 
 
 # Instances of a subclass
 `Cat kathy = new Bobcat();`  <---- Cat is the super. Bobcat is a child class.
