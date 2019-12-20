@@ -43,5 +43,6 @@ You can always assign an instance of a subclass to a variable whose type is the 
 
 
 # Resources:
+* Demo code from lecture on inheritance, which includes classes and tests: https://github.com/SharinaS/seattle-java-401d6/tree/master/class-06/demo/src
 * My Wiki on OOP: https://github.com/SharinaS/java-fundamentals/wiki/OOP---About
 * FrontRow, if you have access, lecture 6: https://frontrowviews.com/Home/Event/Play/5d76a964bdb9b10d0cb5cd60#
