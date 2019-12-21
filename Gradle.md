@@ -107,6 +107,18 @@ The default is the name of the directory you are currently in.
 
 There is one test that is written in for you upon setting up Gradle. 
 
+**Hint:**
+If the project was generated on Windows, and you're trying to test the code with `./gradlew test`, there's a chance that the gradlew file won't be executable on Linux/Unix. So, if someone used a PC, wrote the code, and then you, on a Mac, are trying to evaluate the code and the unit testing, you'll get a message in your terminal with something like, "permission denied."
+
+To solve this we should chmod +x the gradlew file (if it exists) before calling it.
+```
+chmod +x gradlew
+```
+Then, 
+```
+./gradlew test
+```
+
 ### More things that Gradle can Do
 Find out the things gradlew can do for you by typing in:
 ```
