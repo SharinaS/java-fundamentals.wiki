@@ -3,7 +3,7 @@
 
 # Definitions
 ## Load Balancer
-A device that serves as a reverse proxy. It distributes network or application traffic across servers. It increases capacity and reliability of applications. 
+A device that serves as a reverse proxy. It distributes network or application traffic across servers. It increases capacity and reliability of applications. Essentially, it evenly distributes requests from users onto the group of application servers. 
 
 ### There are two categories of load balancers:
 * Layer 4 - load balancers that work with data in network and transport layer protocols, such as IP, TCP, FTP, UDP.
