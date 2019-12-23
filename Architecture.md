@@ -1,8 +1,8 @@
 # Resources
-* [System Design Cheatsheat](https://gist.github.com/vasanthk/485d1c25737e8e72759f)
 * [System Design Primer](https://github.com/donnemartin/system-design-primer)
+* [System Design Cheatsheat](https://gist.github.com/vasanthk/485d1c25737e8e72759f)
 
-# Definitions
+# Some Definitions
 ## Load Balancer
 A device that serves as a [reverse proxy](https://www.f5.com/services/resources/glossary/reverse-proxy). It distributes network or application traffic across servers. It increases capacity and reliability of applications. Essentially, it evenly distributes requests from users onto the group of application servers. 
 
