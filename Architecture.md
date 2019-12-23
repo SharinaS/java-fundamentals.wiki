@@ -1,5 +1,6 @@
 # Resources
 * [System Design Cheatsheat](https://gist.github.com/vasanthk/485d1c25737e8e72759f)
+* [System Design Primer](https://github.com/donnemartin/system-design-primer)
 
 # Definitions
 ## Load Balancer
