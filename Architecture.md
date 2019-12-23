@@ -2,5 +2,19 @@
 * [System Design Cheatsheat](https://gist.github.com/vasanthk/485d1c25737e8e72759f)
 
 # Definitions
-### Load Balancer
-A device that serves as a reverse proxy. It distributes network or application traffic across servers. It increases capacity and reliability of applications ([F5 Glossery](https://www.f5.com/services/resources/glossary/load-balancer)).
+## Load Balancer
+A device that serves as a reverse proxy. It distributes network or application traffic across servers. It increases capacity and reliability of applications. 
+
+### There are two categories of load balancers:
+* Layer 4 - load balancers that work with data in network and transport layer protocols, such as IP, TCP, FTP, UDP.
+* Layer 7 - load balancers that distribute HTTP requests and other requests in application layer protocols.
+  * Can also distribute requests from HTTP headers, cookies, value of a parameter, and other app specific data.
+
+### Algorithms that distribute requests from the two types of load balancers to a particular server include:
+* Round robin
+* Weighted round robin
+* Least connections
+* Least response time 
+
+### Resources:
+[F5 Glossery](https://www.f5.com/services/resources/glossary/load-balancer)
