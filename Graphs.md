@@ -141,3 +141,6 @@ Nov 1 at and around 4pm
 
 ### Code Challenges written by Sharina
 [Code challenges](https://github.com/SharinaS/data-structures-and-algorithms/tree/master/code401Challenges/src/main/java/code401Challenges/graph), including implementation of Graph data structure.
+
+### Back to Back SWE Youtube Tutorial
+[Depth First & Breadth First Graph Search - DFS & BFS Graph Searching Algorithms](https://www.youtube.com/watch?v=TIbUeeksXcI)
