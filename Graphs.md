@@ -137,7 +137,7 @@ https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/C
 https://github.com/codefellows/seattle-java-401d6/tree/master/class-35
 
 ### Step through of Depth-First Traverse on FrontRow
-Nov 1 at and around 4pm
+[Nov 1 at and around 4pm](https://frontrowviews.com/Home/Event/Play/5d76a96fbdb9b10d0cb5ce2c)
 
 ### Code Challenges written by Sharina
 [Code challenges](https://github.com/SharinaS/data-structures-and-algorithms/tree/master/code401Challenges/src/main/java/code401Challenges/graph), including implementation of Graph data structure.
