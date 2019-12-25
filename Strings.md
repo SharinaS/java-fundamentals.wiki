@@ -34,11 +34,15 @@ if(str.charAt(i) == 'x') {}
 Returns a new string from the original string.
 ## Inclusive
 Begins with the character at the specified index and extends to the end of the string.
+
+The new string will start at index 10 of the string, and include everything from it onward. 
 ```
-str.substring(10) <---- starts at index 10 of the string, and returns everything from it onward. 
+str.substring(10) 
 ```
 ## Between indexes
 Begins with the character at the specified index, and extends to the end of the string, or up to the second index value.
+
+The new string will start at index 10 (inclusive), and produce a string that ends just before index 16.
 ```
-str.substring(10, 16) <--- starts at index 10 (inclusive), and returns a string that ends just before index 16.
+str.substring(10, 16) 
 ```
