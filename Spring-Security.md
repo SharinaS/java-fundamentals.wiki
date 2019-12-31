@@ -109,9 +109,7 @@ Takes in a username and a password.
 * save it to a database
 * send user back to homepage
 
-Use Postman to see if it works - http://localhost:8080/signup
-* key is username, value Sharina
-* key is password, value password
+Use Postman to see if it works 
 
 ## We now get to make the login page at "/login"
 ### Go to ApplicationUsersController.java again
