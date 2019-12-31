@@ -41,8 +41,9 @@ Lives in the URL:
 * Query parameter
 
 # Projects of Note
-Songr
-Codefellowship
+* Songr
+* Codefellowship
+* Spring apps
 
 # Resources
 * [Java RESTful Web Services Oracle Docs](https://docs.oracle.com/javaee/6/tutorial/doc/gijqy.html)
