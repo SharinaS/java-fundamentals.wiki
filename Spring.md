@@ -79,6 +79,9 @@ $ kill 20220
 ```
 
 # Resources:
+### Spring Initializer
+https://start.spring.io/
+
 ### Spring User Guide with Demo Tutorial:
 https://spring.io/guides/gs/serving-web-content/
 
@@ -96,5 +99,8 @@ https://www.thymeleaf.org/index.html
 https://www.baeldung.com/spring-requestmapping
 
 ### Spring Guide on Databases and Repositories
-https://spring.io/guides/gs/accessing-data-jpa/
-https://www.baeldung.com/spring-data-repositories
+* https://spring.io/guides/gs/accessing-data-jpa/
+* https://www.baeldung.com/spring-data-repositories
+
+### Deploying to Heroku
+https://devcenter.heroku.com/articles/deploying-spring-boot-apps-to-heroku
