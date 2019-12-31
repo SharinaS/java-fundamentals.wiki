@@ -40,4 +40,5 @@ Lives in the URL:
 * path variable
 * Query parameter
 
-
+# Resources
+[Java RESTful Web Services Oracle Docs](https://docs.oracle.com/javaee/6/tutorial/doc/gijqy.html)
