@@ -45,7 +45,7 @@ Lives in the URL:
 * Codefellowship
 * Spring apps
 
-From Michelle Ferraire:
+From Michelle Ferreirae:
 "REST is a cool vocab word that different people use to mean different things. Officially, it means a bunch of buzzwords about not saving state between requests. Realistically? REST means your URLs are structured like /restaurants/{id}/reviews , and you're using GET/POST/PUT/DELETE methods appropriately.
 
 During Android, we mostly used GraphQL, which is decidedly NOT REST.
