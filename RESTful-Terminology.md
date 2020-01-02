@@ -45,6 +45,13 @@ Lives in the URL:
 * Codefellowship
 * Spring apps
 
+From Michelle Ferraire:
+"REST is a cool vocab word that different people use to mean different things. Officially, it means a bunch of buzzwords about not saving state between requests. Realistically? REST means your URLs are structured like /restaurants/{id}/reviews , and you're using GET/POST/PUT/DELETE methods appropriately.
+
+During Android, we mostly used GraphQL, which is decidedly NOT REST.
+
+Your website can be RESTful, or your API can be RESTful, if it has URLs with that basic sort of structure. We never explicitly covered how to create a JSON API, but we saw an example with the provided TaskMaster backend Spring app; it's honestly really boring compared to Thymeleaf."
+
 # Resources
 * [Java RESTful Web Services Oracle Docs](https://docs.oracle.com/javaee/6/tutorial/doc/gijqy.html)
 * [Sept 30th Java401 Class on Path Methods Diagram](https://github.com/SharinaS/seattle-java-401d6/blob/master/class-11/path%20method%20route%20servers.jpg)
