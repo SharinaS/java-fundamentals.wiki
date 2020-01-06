@@ -27,3 +27,9 @@ git rebase -i HEAD~3
 
 # Git Reset
 Danger danger - it resets the time line by wiping it. 
+
+# Resetting the code in your local repo to the last commit. 
+```
+$ git checkout . 
+```
+This resets all the code that is updated in the local repo - shown in `git status` as red - and resets it to the last state of code seen at the last commit. 
