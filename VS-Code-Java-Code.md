@@ -1,3 +1,5 @@
+### To write code using just a simple text editor, such as VS Code, with the intention of printing out to the terminal:
+
 In terminal, create a file
 ```
 $ touch Demo.java
