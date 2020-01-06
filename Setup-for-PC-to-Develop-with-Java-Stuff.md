@@ -10,3 +10,8 @@
 * [Install VS Code]()
 * [Install Android Studio](https://developer.android.com/studio/)
 * [Install Gradle](https://gradle.org/install/#manually)
+
+To Setup current timezone in Ubuntu:
+```
+sudo dpkg-reconfigure tzdata 
+```
