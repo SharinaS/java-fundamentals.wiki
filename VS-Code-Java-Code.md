@@ -7,7 +7,11 @@ $ touch Demo.java
 
 Open VS code
 ```
-$ code . <---- or $ code Demo.java
+$ code .  
+```
+or...
+```
+$ code Demo.java
 ```
 
 Within the file, make sure that the name of the class matches the name of the file, and write a main method.
