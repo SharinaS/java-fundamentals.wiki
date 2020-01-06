@@ -24,3 +24,6 @@ git rebase -i HEAD~3
 * Squash uses commit, but melds into previous commit. Very commonly used. Takes a bunch of git commits and squashes them into a single commit. 
 
 [FrontRow on Nov 11 at 3pmish](https://frontrowviews.com/Home/Event/Play/5dc9e39b4a727c4c10e7074f)
+
+# Git Reset
+Danger danger - it resets the time line by wiping it. 
