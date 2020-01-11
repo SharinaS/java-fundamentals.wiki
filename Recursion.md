@@ -14,6 +14,55 @@ When dealing with lots of pointers in the code, especially when there are temps 
 ## Performance
 The stack takes up space in the computer. Recursion increases the stack space, in terms of stack frames, so this can be a downside. If you have a horribly long linked list, you can get a stack overflow in recursion. 
 
+# Recursion and LinkedLists
+A -> B -> C -> D
+
+### Find the length of a list recursively
+1 + (length of the rest of the list)
+
+Find the length of the rest of the list first - think of this as the .next part. Then, add in the base case.
+
+```
+int recursiveLength (Node n) {
+  if (n == null) {
+    return 0;
+  }
+  recursiveLength(n.next) + 1;
+}
+```
+
+or, write it more broken up:
+```
+int recursiveLength (Node n) {
+  if (n == null) {
+    return 0;
+  }
+  int lengthOfThisNode = 1;
+  int lengthOfTheRestOfTheNodes = recursiveLength(n.next);
+  return lengthOfThisNode + lengthOfTheRestOfTheNodes;
+}
+```
+
+### Find the total sum of the nodes of a linkedlist:
+```
+int recursiveSum (Node n) {
+  if (n == null) {
+    return 0;
+  }
+  int sumOfThisNode = n.value;
+  int sumOfRestOfNodes = recursiveSum (n.next)
+  return sumOfThisNode + sumOfRestOfNodes'
+}
+```
+or, just...
+```
+int recursiveSum (Node n) {
+  if (n == null) {
+    return 0;
+  }
+  return n.value + sum(n.next);
+```
+
 # Resources
 ### Code Example from Code401 Java Michelle Fereirrae
 https://github.com/codefellows/seattle-java-401d6/tree/master/class-09
