@@ -22,3 +22,6 @@ If you have the Heroku CLI installed:
 
 Go to the heroku dashboard to set up auto update:
 * Click Deploy --> Connect to GiHub button, pick your repo and check box to automatically deploy from master. 
+
+# Resources:
+Frontrow Java401d9 Jan23, 3:30ishpm
