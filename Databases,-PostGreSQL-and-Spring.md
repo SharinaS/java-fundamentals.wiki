@@ -1,5 +1,8 @@
 # Class Demo
-* https://github.com/codefellows/seattle-java-401d6/tree/master/class-12
+* [PostGreSQL database - one-to-one](https://github.com/codefellows/seattle-java-401d6/tree/master/class-12)
+* [PostGreSQL database - one to one example with food diary](https://github.com/codefellows/seattle-java-401d9/tree/master/class-12)
+* [PostGreSQL database - one-to-many with food diary](https://github.com/codefellows/seattle-java-401d9/tree/master/class-12)
+* [PostGreSQL database with one-to-many with emotions](https://github.com/codefellows/seattle-java-401d6/blob/master/class-13/songr/src/main/java/com/ferreirae/songr/controllers/HomeController.java)
 
 ## Get DB dependencies 
 (Tell Spring to connect with Postgres)
