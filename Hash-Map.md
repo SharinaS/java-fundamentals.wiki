@@ -9,6 +9,14 @@
 ## Object 
 Does not refer to key value pairs of data, like in JavaScript. 
 
+## Note on static
+If static is before a block of code, such as before a hashmap, it will fill in the values, before any code is written.
+```
+Hashmap <String> mapper = new Hashmap<>();
+static {
+  mapper.put('{');
+```
+
 ## Example
 ```
 package demo;
