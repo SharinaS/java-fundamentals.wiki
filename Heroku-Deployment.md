@@ -25,3 +25,4 @@ Go to the heroku dashboard to set up auto update:
 
 # Resources:
 Frontrow Java401d9 Jan23, 3:30ishpm
+* Michelle speaks about environmental variables so postgresql credentials not shipped live
