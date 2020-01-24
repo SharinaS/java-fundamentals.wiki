@@ -30,3 +30,5 @@ These tests run fast.
 
 # Resources:
 https://accessibilityinsights.io/
+
+[class demo code from Jan 23, 2020, Java 401d9 Java](https://github.com/codefellows/seattle-java-401d9/tree/master/class-14)
