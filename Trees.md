@@ -5,6 +5,8 @@ https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/C
 ### Drawings from Code Fellows 401 Java class:
 https://github.com/codefellows/seattle-java-401d6/tree/master/class-14
 
+[Great simple drawing of inorder, postorder, preorder](https://github.com/codefellows/seattle-java-401d9/blob/master/class-14/pre%20in%20post.jpg)
+
 ### Various Interview Problems for Trees, with recursion
 From Michelle's lecture on [Oct 10, 2019, Class 19](https://github.com/codefellows/seattle-java-401d6/blob/master/class-19/Tree.java).
 
