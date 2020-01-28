@@ -2,7 +2,7 @@
 * A tool
 * Runs behind the scenes
 * Used to run code
-* Gradle is a build system; it's an [open source build automation tool](https://docs.gradle.org/current/userguide/what_is_gradle.html) that runs on the JVM. The Java Development Kit (JDK) must be installed in order to use it. 
+* Gradle is a build system; it's an [open source build automation tool](https://docs.gradle.org/current/userguide/what_is_gradle.html) that runs on the [JVM](https://www.geeksforgeeks.org/jvm-works-jvm-architecture/). The Java Development Kit (JDK) must be installed in order to use it. 
 
 # Gradle's jobs
 * Deals with dependencies in code
