@@ -10,8 +10,9 @@
 ### Two key dependencies
 (1) JPA - the data storage integration package
 * java can integrate with any database
-* It's the java persistance API
+* It's the [java persistance API](https://www.tutorialspoint.com/jpa/index.htm)
 * Makes modular apps nicely
+* stands for Java Persistence API... though it was renamed in 2019 to Jakarta Persistence
 
 (2) PostgreSQL
 
