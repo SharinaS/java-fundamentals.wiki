@@ -2,7 +2,7 @@
 * A tool
 * Runs behind the scenes
 * Used to run code
-* Gradle is a build system. 
+* Gradle is a build system; it's an [open source build automation tool](https://docs.gradle.org/current/userguide/what_is_gradle.html). 
 
 # Gradle's jobs
 * Deals with dependencies in code
