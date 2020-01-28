@@ -1,12 +1,16 @@
-# Setup Instructions (created during a classroom demo at Code Fellows)
+# Setup Instructions for Making a Spring App 
+... with cool dependencies.
+
 (Spring works like Gradle to set up a project) 
 
 ### Go to website: start.spring.io
-* gives all the options to create a spring app.
 * Choose Gradle
 * Choose Java
 * Choose Default spring boot
-* Project metadata - the group is a reversed domain name. It is unique to every Java package ever created. It should be a domain name you own. Make one up that you think you could own. Like, "com.sharinastubbs". The artifact is the specific project (name and package), so call it spring demo or whatever the project is called. 
+* Project metadata - name it with your domain name
+  * The group is a reversed domain name; It is unique to every Java package ever created. 
+  * It should be a domain name you own. Make one up that you think you could own. Like, `com.sharinastubbs`. 
+  * The artifact is the specific project (name and package), so call it spring demo or whatever the project is called. 
 * Skip the options
 * Dependencies - JPA (databases), Actuator (creates monitoring routes for the site), Web (for creating servers), Devtools (lets you not have to start and restart your server, etc). Choose web, and devtools at least. Plus, choose thymeleaf! It's a template engine (like EJS). 
 * Hit the big green button
