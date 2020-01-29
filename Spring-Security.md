@@ -7,9 +7,9 @@
 
 [My own webapp using Spring Security](https://github.com/SharinaS/codefellowship)
 
-[Class demo on dragons app on how to set up basics of authentication, with signup and login](https://github.com/codefellows/seattle-java-401d9/tree/master/class-16)
+[Class demo on dragons app](https://github.com/codefellows/seattle-java-401d9/tree/master/class-16) on how to set up basics of authentication, with signup and login and all the wiring.
 
-[Class demo on dragons app](https://github.com/codefellows/seattle-java-401d9/tree/master/class-17) with how to display username back to user, how to account for a username being taken by a user already, how to autologin after login.
+[Class demo on dragons app](https://github.com/codefellows/seattle-java-401d9/tree/master/class-17) with how to display username back to user, how to account for a username being taken by a user already, how to autologin after login, how to add dragons for each user and doing cool things only if the person is logged in (websecurity configs)
 
 # Spring Web Security
 In the web tier, "Servlet" `Filters` deal with Spring Security. There are multiple handlers for a single HTTP request, with a thick layering of filters between the Client and the "Servlet, plus filters that exist inside other filters as layers of "indirection."
