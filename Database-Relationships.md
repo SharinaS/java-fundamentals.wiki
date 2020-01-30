@@ -19,8 +19,16 @@ https://github.com/codefellows/seattle-java-401d6/tree/master/class-17/dragons
 ## Many to Many
 Most common in the world
 
-### Lecture example from Code Fellows 401d6 for many to many relationship with many dragons to many quests: 
-https://github.com/codefellows/seattle-java-401d6/tree/master/class-18
+[Lecture example from Code Fellows 401d6](https://github.com/codefellows/seattle-java-401d6/tree/master/class-18) for many to many relationship with many dragons to many quests.
+
+[Many to many relationship with dragons app in Javad9](https://github.com/codefellows/seattle-java-401d9/tree/master/class-18/dragons) on January 29, 2020
+
+[Many to many relationship with Restaurants](https://github.com/codefellows/seattle-java-401d9/tree/master/class-19) on January 30, 2020 as a review of concepts
+
+
+
+
+
 
 ### Annotations needed: 
 * @ManyToMany
