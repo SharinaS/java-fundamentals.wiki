@@ -25,7 +25,7 @@ Most common in the world
 
 [Many to many relationship with Restaurants](https://github.com/codefellows/seattle-java-401d9/tree/master/class-19) on January 30, 2020 as a review of concepts
 
-
+[My codefellowship app](https://github.com/sharinas/codefellowship) that has a many to many relationship between users (posters of posts, and readers of posts)
 
 
 
