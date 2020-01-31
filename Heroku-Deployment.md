@@ -2,7 +2,9 @@ Pre-Deployment:
 Make sure your application.properties is reading the database from the system, not the file.
 
 ```
-spring.datasource.url=jdbc:${DATABASE_URL}
+spring.datasource.url=jdbc:${DATABASE_URL}  <--- DATABASE_URL=postgresql://localhost:5432/codefellowship
+#spring.datasource.username=${USERNAME} <--- postgresql username non-Mac users
+#spring.datasource.password=${PASSWORD} <--- postgresql password for non-Mac users
 ```
 
 Check gitignore for application properites - it should not be in there. 
