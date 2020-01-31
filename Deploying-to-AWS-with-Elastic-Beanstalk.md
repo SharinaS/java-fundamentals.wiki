@@ -1,3 +1,6 @@
+Instructions provided by Michelle F. during a lecture for Code Fellows Java-d9 on January 31, 2020
+
+# How To:
 In terminal, go to project folder. Open project in IntelliJ.
 
 AWS has command line tools, like Heroku command line tools... but they're not that good. They require you to make more expilicit configuration than deploying manually. The following is a manual deployment to AWS using Elastic Beanstalk.
@@ -74,3 +77,5 @@ Note that just because you're using elastic beanstalk, it's not necessarily scal
   * Can also have a domain name from somewhere else, point it to Route 53, which interacts then with your AWS site. 
 
 # Resources
+[Amazon Route 53](https://aws.amazon.com/route53/)
+[Front row for Jan 31, 2020, Java-d9](https://frontrowviews.com/Home/Event/Play/5e19299beee6d91a18542a94)
