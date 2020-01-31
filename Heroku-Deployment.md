@@ -1,7 +1,9 @@
 Pre-Deployment:
 Make sure your application.properties is reading the database from the system, not the file.
 
+```
 spring.datasource.url=jdbc:${DATABASE_URL}
+```
 
 Check gitignore for application properites - it should not be in there. 
 
