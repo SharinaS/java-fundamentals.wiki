@@ -69,4 +69,8 @@ Back in the AWS request to upload a file:
 
 Note that just because you're using elastic beanstalk, it's not necessarily scalable, but it's more likely able to scale... once you tell it to.
 
+## Domains
+* Amazon Route 53
+  * Can also have a domain name from somewhere else, point it to Route 53, which interacts then with your AWS site. 
+
 # Resources
