@@ -3,9 +3,11 @@
 
 [Securing a Web App](https://spring.io/guides/gs/securing-web/)
 
-[Spring Auth Cheat Sheet](https://github.com/codefellows/seattle-java-401d2/blob/master/SpringAuthCheatSheet.md)
+[Michelle's Spring Auth Cheat Sheet](https://github.com/codefellows/seattle-java-401d2/blob/master/SpringAuthCheatSheet.md)
 
-[My own webapp using Spring Security](https://github.com/SharinaS/codefellowship)
+[My edited and more fleshed out Cheat Sheet (orig from Michelle)]((https://github.com/SharinaS/codefellowship))
+
+My own webapp, [Codefellowship](https://github.com/SharinaS/codefellowship), using Spring Security
 
 [Class demo on dragons app](https://github.com/codefellows/seattle-java-401d9/tree/master/class-16) from Java-d9 in January 2020 on how to set up basics of authentication, with signup and login and all the wiring.
 
