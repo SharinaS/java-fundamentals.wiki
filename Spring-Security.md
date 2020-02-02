@@ -7,7 +7,9 @@
 
 [My own webapp using Spring Security](https://github.com/SharinaS/codefellowship)
 
-[Class demo on dragons app](https://github.com/codefellows/seattle-java-401d9/tree/master/class-16) on how to set up basics of authentication, with signup and login and all the wiring.
+[Class demo on dragons app](https://github.com/codefellows/seattle-java-401d9/tree/master/class-16) from Java-d9 in January 2020 on how to set up basics of authentication, with signup and login and all the wiring.
+
+[Class demo from Java-d6](https://github.com/codefellows/seattle-java-401d6/tree/master/class-16) on Oct 7, 2019.
 
 [Class demo on dragons app](https://github.com/codefellows/seattle-java-401d9/tree/master/class-17) with how to display username back to user, how to account for a username being taken by a user already, how to autologin after login, how to add dragons for each user and doing cool things only if the person is logged in (websecurity configs)
 
