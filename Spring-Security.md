@@ -54,7 +54,7 @@ Build this after creating authentication.
 Use `AccessDecisionManager`.
 
 # Demo
-From lecture Oct 7, 2019 - https://github.com/codefellows/seattle-java-401d6/tree/master/class-16
+Created while in [Java-d6 lecture on Oct 7, 2019](https://github.com/codefellows/seattle-java-401d6/tree/master/class-16).
 
 ## WebSecurityConfig.java (within config file)
 (Pulled directly from: https://spring.io/guides/gs/securing-web/)
@@ -150,10 +150,8 @@ Put it within models package (next to config package)
 
 This is step1 of the cheatsheet
 
-## Make a repository called ApplicationUserRepository
+... And make a repository called ApplicationUserRepository
 Put it within models package
-
-This is step1 of the cheatsheet
 
 ## Make a package for controllers
 Put home controller in this package
