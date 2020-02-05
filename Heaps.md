@@ -79,5 +79,5 @@ Heapify:
 This is when we look at the value and its children, and bubble the value down until we find it's proper place in the tree. 
 
 # Resources
-* [Front Row for Java d9 on Feb 4 at ]()
-* [Demo code from Michelle F from Java Code-d9](https://github.com/codefellows/seattle-java-401d9/tree/master/class-20)
+* [Front Row for Java d9 on Feb 4, 2020 from 4pm-5ish pm](https://frontrowviews.com/Home/Event/Play/5e387fdc5d3b3c13581aff93)
+* [Demo code from Michelle F from Java Code-d9 on Feb 4, 2020](https://github.com/codefellows/seattle-java-401d9/tree/master/class-20)
