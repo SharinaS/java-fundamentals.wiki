@@ -71,4 +71,4 @@ This is when we look at the value and its children, and bubble the value down un
 
 # Resources
 * [Front Row for Java d9 on Feb 4 at ]()
-* 
+* [Demo code from Michelle F from Java Code-d9](https://github.com/codefellows/seattle-java-401d9/tree/master/class-20)
