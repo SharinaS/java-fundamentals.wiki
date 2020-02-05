@@ -65,6 +65,15 @@ Array will be: [X,8,2,6,1,5] --> [X,8,5,6,1,2]
     / \
    1   5
 ```
+... which turns into (after bubbling):
+```
+       8
+      / \
+     5   6
+    / \
+   1   2
+```
+
 
 Heapify:
 This is when we look at the value and its children, and bubble the value down until we find it's proper place in the tree. 
