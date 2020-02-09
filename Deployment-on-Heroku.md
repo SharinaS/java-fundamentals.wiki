@@ -12,20 +12,11 @@ Check gitignore for application properites - it should not be in there.
 ## Deployment from Spring
 If you have the Heroku CLI installed: 
 
-`heroku create`
-
-`heroku addons:create heroku-postgresql`
-
-(makes the free version of heroku postgres
-
-`heroku config` - shows the postgress env 
-
-`git push heroku master`
-
-(because it's a Spring boot, it looks at everything and does a ton for you)
-
-Go to the heroku dashboard to set up auto update:
-* Click Deploy --> Connect to GiHub button, pick your repo and check box to automatically deploy from master. 
+1. `heroku create`
+2. `heroku addons:create heroku-postgresql` (makes the free version of heroku postgres)
+3. `heroku config` - shows the postgress env 
+4. `git push heroku master` (because it's a Spring boot, it looks at everything and does a ton for you)
+5. Go to the heroku dashboard to set up auto update and click `Deploy` --> Connect to GitHub button, pick your repo and check box to automatically deploy from master. 
 
 # Resources:
 Frontrow Java401d9 Jan23, 3:30ishpm
