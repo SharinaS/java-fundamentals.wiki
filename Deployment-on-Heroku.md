@@ -9,7 +9,7 @@ spring.datasource.url=jdbc:${DATABASE_URL}  <--- DATABASE_URL=postgresql://local
 
 Check gitignore for application properites - it should not be in there. 
 
-## Deployment
+## Deployment from Spring
 If you have the Heroku CLI installed: 
 
 `heroku create`
