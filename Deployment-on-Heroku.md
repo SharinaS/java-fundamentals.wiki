@@ -16,7 +16,14 @@ If you have the Heroku CLI installed:
 2. `heroku addons:create heroku-postgresql` (makes the free version of heroku postgres)
 3. `heroku config` - shows the postgress env 
 4. `git push heroku master` (because it's a Spring boot, it looks at everything and does a ton for you)
-5. Go to the heroku dashboard to set up auto update and click `Deploy` --> Connect to GitHub button, pick your repo and check box to automatically deploy from master. 
+5. Go to the heroku dashboard (to set up auto update) 
+6. Click on `Deploy` tab
+7. Choose `Connect to GitHub` button`
+8. Within the `Connect to GitHub` form, pick your repo, hit `Search`, and then `Connect`. 
+9. The section Automatic deploys is just below: click on button `Enable Automatic Deploys` (from master branch). 
+10. Now you can open your app (upper right hand tab)
+
+You may find that the deployed app is from an older commit. It's okay! Just do another quick ACP to Github, and the automatic deployment will update the site fairly quickly.
 
 # Resources:
 Frontrow Java401d9 Jan23, 3:30ishpm
