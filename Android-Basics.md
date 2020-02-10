@@ -19,9 +19,11 @@ https://developer.android.com/guide/topics/ui/controls/button.html
 https://developer.android.com/guide/topics/ui/ui-events.html
 
 # Building a basic App
-Choose a basic API that runs on at least 85% of the phones. Currently, that is Lollipop.
+## Use the `Create a New Project` to configure your build.
+* Choose a basic API that runs on at least 85% of the phones. Currently, that is Lollipop.
+  * Look up Android Platform Version to see distribution. 
 
-Android by default uses Gradle
+## Android by default uses Gradle
 There are two Gradle folders 
 * one is for the project as a whole, which is generally not touched. 
 * The second is the for the individual project, which is where dependencies are added as needed.
