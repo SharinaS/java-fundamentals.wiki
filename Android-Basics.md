@@ -1,25 +1,7 @@
-# Reading Resources and Docs:
-### Create a basic Hello World app:
-https://developer.android.com/training/basics/firstapp/creating-project
-
-### Run the basic app:
-https://developer.android.com/training/basics/firstapp/running-app
-
-### Build a Simple User Interface
-https://developer.android.com/training/basics/firstapp/building-ui
-
-### Android Developer Fundamentals
-* Fundamentals - https://developer.android.com/guide/components/fundamentals
-* Overview - https://developer.android.com/studio/intro
-
-### Buttons
-https://developer.android.com/guide/topics/ui/controls/button.html
-
-### Event Listeners
-https://developer.android.com/guide/topics/ui/ui-events.html
-
 # Building a basic App
-## Use the `Create a New Project` to configure your build.
+Go into Android Studio and choose, `Start a New Android Studio Project`.
+
+### Use the `Create a New Project` to configure your build.
 * Choose a basic API that runs on at least 85% of the phones. Currently, that is Lollipop.
   * Look up Android Platform Version to see distribution. 
 
@@ -142,3 +124,13 @@ String itemName = getIntent().getStringExtra("item");
 * Head back to MainActivity, and check that it is grabbing text that was typed in. We can create a String variable to hold that text, so we can output it on the Buy page.
 * Note that there are two lines of code added into class demo that allows the keyboard for the user to disappear once you hit submit - see within MainActivity.java.
 * This all may be how we set up Task Titles for lab. 
+
+# Resources:
+### Android Developer Docs
+* [Create a basic Hello World app](https://developer.android.com/training/basics/firstapp/creating-project)
+* [How to run the basic app](https://developer.android.com/training/basics/firstapp/running-app)
+* [Build a Simple User Interface](https://developer.android.com/training/basics/firstapp/building-ui)
+* [Fundamentals](https://developer.android.com/guide/components/fundamentals)
+* [Overview](https://developer.android.com/studio/intro)
+* [Buttons](https://developer.android.com/guide/topics/ui/controls/button.html)
+* [Event Listeners](https://developer.android.com/guide/topics/ui/ui-events.html)
