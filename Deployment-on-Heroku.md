@@ -31,3 +31,5 @@ You can easily rename the app via the command line. This not only renames the ap
 # Resources:
 Frontrow Java401d9 Jan23, 3:30ishpm
 * Michelle speaks about environmental variables so postgresql credentials not shipped live
+
+[Rename the Heroku-deployed app](https://devcenter.heroku.com/articles/renaming-apps#updating-git-remotes)
