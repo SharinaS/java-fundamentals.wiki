@@ -28,6 +28,13 @@ You may find that the deployed app is from an older commit. It's okay! Just do a
 # To Rename the Heroku-deployed app
 You can easily rename the app via the command line. This not only renames the app over on Heroku, but it also communicates with Git. This is especially necessary when it's not a static website. See the Heroku docs [Renaming Apps from the Command Line](https://devcenter.heroku.com/articles/renaming-apps#updating-git-remotes).
 
+# When Dumpster Fires Happen, and you Need to Delete...
+If bad things happen, and you need to remove all trace of Heroku in your Git (for example, you delete your Heroku app, then later realize you need it, so you re-create it, but Git just remembers the old name of the app...), check out [this stackoverflow discussion](https://stackoverflow.com/questions/23160131/renamed-herokus-hostname-now-it-cant-find-the-application) that says to do the following:
+```
+git remote rm heroku
+git remote add heroku git@heroku.com:yourappname.git
+```
+
 # Resources:
 Frontrow Java401d9 Jan23, 3:30ishpm
 * Michelle speaks about environmental variables so postgresql credentials not shipped live
