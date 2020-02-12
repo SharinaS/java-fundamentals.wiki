@@ -25,6 +25,9 @@ If you have the Heroku CLI installed:
 
 You may find that the deployed app is from an older commit. It's okay! Just do another quick ACP to Github, and the automatic deployment will update the site fairly quickly.
 
+# To Rename the Heroku-deployed app
+You can easily rename the app via the command line. This not only renames the app over on Heroku, but it also communicates with Git. This is especially necessary when it's not a static website. See the Heroku docs [Renaming Apps from the Command Line](https://devcenter.heroku.com/articles/renaming-apps#updating-git-remotes).
+
 # Resources:
 Frontrow Java401d9 Jan23, 3:30ishpm
 * Michelle speaks about environmental variables so postgresql credentials not shipped live
