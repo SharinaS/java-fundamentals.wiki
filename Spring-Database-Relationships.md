@@ -54,6 +54,7 @@ Code snippit from https://www.baeldung.com/hibernate-many-to-many:
 * The things that let us interact with the data in the database
 * PostGres acts as a server to our app, by the way. 
 * a repository acts as a client to postgres.
+* "JpaRepository is JPA specific extension of Repository. It contains the full API of CrudRepository and PagingAndSortingRepository. So it contains API for basic CRUD operations and also API for pagination and sorting." - from [a Spring Boot JpaRepository tutorial](http://zetcode.com/springboot/jparepository/).
 
 # Resources:
 ## Making relationships and testing relationships: 
