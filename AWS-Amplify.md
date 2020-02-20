@@ -1,3 +1,5 @@
+**MAKE SURE: Amplify docs used are for version 2.0**
+
 Download needed:
 Instructions for download are in the [docs](https://aws-amplify.github.io/docs/)
 ```
