@@ -18,25 +18,26 @@ Class MainActivity
 ** Fetch you need in order to render the app
 ** Etc
 
-### For Testing
-* Set up testing versions for the version you want, and one for a slightly older version
+# Random How Tos
+## Add value to string file
+Can add string values for things like buttons, labels, etc, in the string.xml file, found in `app > res > values`.
 
-### Toggle keys:
+## Toggle keys:
 * "B" on the programmer's keyboard will toggle between blueprint mode and actual view
 
-### Scroll Views
+## Scroll Views
 * Go to Palette, click container, and scroll views and other fancy options are available.
 
-### Layout
+## Make Fancy Layouts
 * Go to Palette, click layout, and there are ways to layout div-like sections within another element.
 * Linear layout provides a flex-box-like organization to the app. Very commonly used.
 
-### To make an area not show up until a person hits a button:
+## To make an area not show up until a person hits a button:
 * Change visibility to invisible. Just below layouts on the right hand side.
 * Set up an event listener for a button that makes the section visible upon a button click
 * See sample code from Code 401-Javad6: https://github.com/codefellows/seattle-java-401d6/blob/master/class-26/BuyCheapStuff/app/src/main/java/com/ferreirae/buycheapstuff/MainActivity.java
 
-### Event Listener Example - To make a button show a section that was put invisible 
+## Event Listener Example - To make a button show a section that was put invisible 
 * Check that button has an id value (in this example, id = button), and that the section we want to make visible has an id (id=results in this example).
 * Go to MainActivity.java
 * Grab that button using its id and the generated R (resource). This makes sure there actually is an id. Then, set an onClickListener, which uses lambdas in place of callback functions. Click on the red bulb next to the red squiggles and click on "replace lambda with anonymous class." We need to define a class in line, where we need that class. 
@@ -53,9 +54,10 @@ The main activity is the one that is started when the app is launched. This one 
 
 Other activities can occur as well.
 
-To make a new activity, got to folder that holds MainActivity class, and make a new empty activity (same was as making a Java class, but scroll all the way down to the android options).
+### To make a new activity, 
+go to folder that holds MainActivity class, and make a new empty activity (same was as making a Java class, but scroll all the way down to the android options).
 
-### [Intent](https://developer.android.com/reference/android/content/Intent)
+## [Intent](https://developer.android.com/reference/android/content/Intent)
 How you, as the developer, state what you intend to happen next.
 
 There are:
