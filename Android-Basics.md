@@ -1,7 +1,8 @@
 # Building a basic App
 Go into Android Studio and choose, `Start a New Android Studio Project`.
 
-### Use the `Create a New Project` to configure your build.
+### To configure your build.
+* Use the `Create a New Project` 
 * Choose a basic API that runs on at least 85% of the phones. Currently, that is Lollipop.
   * Look up Android Platform Version to see distribution. 
 
