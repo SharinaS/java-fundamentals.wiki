@@ -46,7 +46,7 @@ Commands to make use of:
 * `amplify publish` - to build all local backend and frontend resources (if you have hosting category added)
 
 ### Check AWS Console
-Head over to your AWS and check your Amazon S3 buckets - you should see your project has a bucket now. 
+Head over to your AWS and check your Amazon S3 buckets - you should see your project has a bucket now - and IAM.
 
 # Resources
 * [FrontRow for 401d9 cohort and Amplify and DynamoDB](https://frontrowviews.com/Home/Event/Play/5e1929feeee6d91a1854408c) on Feb 19, 2020. 
