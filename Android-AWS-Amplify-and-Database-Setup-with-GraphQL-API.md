@@ -1,1 +1,1 @@
-For setting up amplify, see my notes [here]()
+For setting up amplify, see my notes [here](https://github.com/SharinaS/java-fundamentals/wiki/Android-AWS-Amplify-and-Android)
