@@ -3,12 +3,14 @@ A framework for mobile devs to do stuff with AWS. It's a client framework, so it
 
 Note that version 2.0 of the Android Amplify docs is what you want to use, as of Feb 2020. 
 
+Currently Amplify is in preview mode and not intended for production use... as of Feb 2020. So, don't use it in production apps for big business (real life). Can still use in projects. Will have to do all the manual work to pull all the services together if not using amplify. 
+
+
 ## Make it Happen
 ### Step 0: Signup
 * Sign up for AWS account
 * [Install](https://aws-amplify.github.io/docs/) the CLI... which means you need Node.js b/c it uses Node.
   * Check if you have amplify with this command: `which amplify`
-* Currently Amplify is in preview mode and not intended for production use... as of Feb 2020. So, don't use it in production apps for big business (real life). Can still use in projects. 
 
 Head over to the "Getting Started Page" for Android Apps - [Getting Started](https://aws-amplify.github.io/docs/sdk/android/start)
 
@@ -47,6 +49,9 @@ Commands to make use of:
 
 ### Check AWS Console
 Head over to your AWS and check your Amazon S3 buckets - you should see your project has a bucket now - and IAM.
+
+### For Step 3 and Adding a Database, see my notes on that
+... in my wiki [here]()
 
 # Resources
 * [FrontRow for 401d9 cohort and Amplify and DynamoDB](https://frontrowviews.com/Home/Event/Play/5e1929feeee6d91a1854408c) on Feb 19, 2020. 
