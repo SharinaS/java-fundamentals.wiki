@@ -1,0 +1,1 @@
+For setting up amplify, see my notes [here]()
