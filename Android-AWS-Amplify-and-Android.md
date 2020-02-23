@@ -51,7 +51,7 @@ Commands to make use of:
 Head over to your AWS and check your Amazon S3 buckets - you should see your project has a bucket now - and IAM.
 
 ### For Step 3 and Adding a Database, see my notes on that
-... in my wiki [here]()
+... in my wiki [here](https://github.com/SharinaS/java-fundamentals/wiki/Android-AWS-Amplify-and-Database-Setup-with-GraphQL-API)
 
 # Resources
 * [FrontRow for 401d9 cohort and Amplify and DynamoDB](https://frontrowviews.com/Home/Event/Play/5e1929feeee6d91a1854408c) on Feb 19, 2020. 
