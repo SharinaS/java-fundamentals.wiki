@@ -57,3 +57,4 @@ It will then update resources in the cloud. It will create AppSync resources for
 # Resources
 * [Java-401d9 lecture on Feb 19](https://frontrowviews.com/Home/Event/Play/5e1929feeee6d91a1854408c) from about 4:20pm onward (see lower right hand side of recorded screen).  
 * [Android SDK docs](https://aws-amplify.github.io/docs/sdk/android/start) on Adding API and Database - scroll down to Step 3 and onward
+* [Running a Query](https://aws-amplify.github.io/docs/sdk/android/api), or getting the data from the database - go to API > GraphQL: Realtime and Offline > Run a Query
