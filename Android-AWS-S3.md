@@ -1,2 +1,2 @@
 # Resources
-* [FrontRow video of lecture](https://frontrowviews.com/Home/Event/Play/5e1929feeee6d91a185440bc) of using Amplify with S3 for Android.
+* [FrontRow video of lecture](https://frontrowviews.com/Home/Event/Play/5e1929feeee6d91a185440bc) of using Amplify with S3 for Android on Feb 25, 2020 with the Java-d9 401 level cohort at Code Fellows.
