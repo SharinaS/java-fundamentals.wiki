@@ -4,12 +4,8 @@ Used for:
 * json files
 * image files
 
-Allows you to neatly upload files from application to save them in S3. 
+File Uploading to S3 allows you to get an image from the smart phone and upload it into the cloud to be saved in an S3 bucket. 
 
-Attach an image to a Task, and upload that to S3. If an image file, should be able to see it on the task detail page. 
-
-Two main tools to do this:
-* Android Storage Access Framework
 
 ## Open files using storage access framework:
 ACTION_OPEN_DOCUMENT
@@ -94,3 +90,4 @@ Update the code with code, which has this in it "PutPostWithPhotoMutation addPos
   * Used for displaying a URL stored in S3 in taskmaster app
 * [FrontRow video of lecture](https://frontrowviews.com/Home/Event/Play/5e1929feeee6d91a185440bc) of using Amplify with S3 for Android on Feb 25, 2020 with the Java-d9 401 level cohort at Code Fellows.
 * [Lecture demo with 401-Javad9](https://frontrowviews.com/Home/Event/Play/5e1929feeee6d91a185440d6) on Feb 27, 2020 at Code Fellows, where Michelle demos how to use filepicker and S3 for Android demo app -- see from 2:20pm to 3pm.
+  * [Demo Android app](https://github.com/mnfmnfm/Growth) called Growth, built by Michelle F to review building an Android app with Amplify.
