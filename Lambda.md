@@ -37,3 +37,6 @@ Access modifiers in Java
 * public  - anything can access the stuff 
 * private - only within that class can access things 
 * package-protected - like protected, just changes how subclasses interact with that class
+
+# More Resources
+[Lecture for Java d9 Cohort](https://frontrowviews.com/Home/Event/Play/5e1929feeee6d91a185440ee) on March 2, 2020 at Code Fellows from 3:05pm onward. 
