@@ -4,7 +4,7 @@ How to find a Project
 * Best tags next to an Issue's descriptions are `Good First-Issue`
   * These are great for junior developers. After a few months, move away from these so you can save these for the less experienced open source developers. 
 
-# Resources
+## Resources
 * [F-Droid](https://f-droid.org/en/) 
   * A long list of android and java open source projects to contribute to.
 * [Beginner Friendly Projects](https://github.com/search?q=label%3Agood-first-issue+archived%3Afalse)
