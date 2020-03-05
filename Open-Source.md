@@ -7,7 +7,7 @@ How to find a Project
 ## Standard Basic Steps
 * Make a fork of the parent repo
 * Clone into local
-* Make your ACP to parent repo.
+* Create a pull request to the upstream repo, according to contributor guidelines (if none, master).
 
 ## Resources
 * [F-Droid](https://f-droid.org/en/) 
