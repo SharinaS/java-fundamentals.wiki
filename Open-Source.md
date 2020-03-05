@@ -1,0 +1,14 @@
+Look for issues within the 3-6 months. Otherwise, people are probably not maintaining the repo. 
+
+How to find Project
+* Best tags next to an Issue's descriptions are `Good First-Issue`
+  * These are great for junior developers. After a few months, move away from these so you can save these for the less experienced open source developers. 
+
+# Resources
+* [F-Droid](https://f-droid.org/en/) 
+  * A long list of android and java open source projects to contribute to.
+* [Beginner Friendly Projects](https://github.com/search?q=label%3Agood-first-issue+archived%3Afalse)
+* [First Timers Only](https://www.firsttimersonly.com/)
+* [GitHub Open Source](https://github.com/open-source)
+* [Why to Contribute](https://www.intopalo.com/blog/2017-11-28-why-i-contribute-to-oss/)
+
