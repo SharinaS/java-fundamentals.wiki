@@ -1,6 +1,6 @@
-Look for issues within the 3-6 months. Otherwise, people are probably not maintaining the repo. 
+Look for issues within the 3-6 months. Otherwise, people are probably not maintaining the repo (says Amanda Iverson from Code Fellows)
 
-How to find Project
+How to find a Project
 * Best tags next to an Issue's descriptions are `Good First-Issue`
   * These are great for junior developers. After a few months, move away from these so you can save these for the less experienced open source developers. 
 
