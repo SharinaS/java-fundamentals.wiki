@@ -49,10 +49,40 @@ Make instance variables and a constructor, and generate getters and setters.
 ## Open up, in layout, your fragment_gfnomplaces.xml
 In the component tree, there are two things - item_number and content. 
 
-Highlight item_number and in Attributes, change the id of item_number to 
+Highlight item_number, and in Attributes, change the id of item_number to nomPlaceName.
 
+## In RecyclerViewAdapter...
+### ... Go to public class ViewHolder extends RecyclerView.VIewHolder (approx lines 65 and 66):
+* Change instance variables for TextViews from mIDView and mContentView to something more applicable... like mNomPlaceNameView and mAddressView. This is for mental sanity.
+* Change R.id.___ to appropriate id values for what's in the xml file. 
+
+### Scroll up to public void onBindViewHolder(...) (approx lines 41-56):
+* Change the angry .id to .getNomplacename, which comes from the getter in GFTastyNomPlace class. 
+* Change the angry .content to .getAddress(), also from the GFTastyNomPlace class.
+* Delete the content within the onClick(View v) and just add a Log.i to check if it was clicked. 
+
+## In activity_all_tasty_noms.xml... or wherever you are putting the recycler view:
+Delete the recycler view from the view, and drag in a <fragment>. Click on the fragment name that appears in the box, and hit `OK`. 
+* Remember to, in Declared Attribures, to put "layout_height" and "layout_width" as `match_constraint`. 
  
+On the upper right, there will be a bright red exclamation mark warning symbol. It'll say something like "unknown fragments." It'll provide an option to choose what xml fragment to use with the recycler view. 
 
+## Go to GFNomPlacesFragment.java
+At about line 74, within the public View onCreateView(...), there will be a squiggly red line under "DummyContent.ITEMS...)
+* It's actually trying to create the view adapter (to display things within the recycler view). It's currently passing in stuff from Dummy Content, to populate the recycler view. 
+* Replace DummyContent.ITEMS with `listOfGFTastyNomPlaces`, and one line above, make a new list. 
+```
+List<GFTastyNomPlace> listOfGFTastyNomPlaces = new LinkedList<>();
+```
+Add a GFTastyNomPlace to the list. 
+```
+listOfGFTastyNomPlaces.add(newGFTastyNomPlace(...));
+```
+
+Plus, change listener at the end of the recyclerView.setAdapter(new MyGFNomPlacesREcyclerViewAdapter(listOfGFTastyNomPlaces, ____ )); to `null`.
+
+### in public void onAttach(Context context), down below:
+comment out the two lines that start with "throw new RuntimeException(...)..."
 
  
 
