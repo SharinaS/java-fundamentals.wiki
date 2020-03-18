@@ -1,17 +1,34 @@
 [See also my Wiki notes from Java-d6 Lecture, from October and Nov 2019](https://github.com/SharinaS/java-fundamentals/wiki/Android-Fragments,-Recycler-Views-and-Adapters).
 
+**The following are notes created while working on GFTastyNoms in March, 2020**
+
 # Things to Know
+## Recycler View
+Extremely common thing to put in an Android App
+
 ## View Adapter
 The View Adapter has the job of telling the Recycler View what to display at each row. 
 
-The View Adapter needs to know:
+The View Adapter needs to know these things, at each index i, to determine what that row's view should look like:
 * The contents/data at each index
 * The total length
+* How to create a single row.
+
+# Make a Recycler View
+## Add Recycler View to xml file
+Drag a RecyclerView from the Palette over to the screen of the xml file you want it on.
 
 
 
 # Resources
+## Docs and Lecture Notes
 * [Android Docs on Recycler View](https://developer.android.com/guide/topics/ui/layout/recyclerview#java)
 * [Android Studio Guide](https://developer.android.com/studio/intro)
 * [Wiki notes from Java-d6 Lecture, from October and Nov 2019](https://github.com/SharinaS/java-fundamentals/wiki/Android-Fragments,-Recycler-Views-and-Adapters).
-* [Javad9, class 28, lecture on Recycler Views](https://github.com/codefellows/seattle-java-401d9/tree/master/class-28)
+* [Javad9 Github repo, class 28 on Feb 12, 2020, lecture on Recycler Views](https://github.com/codefellows/seattle-java-401d9/tree/master/class-28)
+* [FrontRow recording of Javad9 cohort's lecture on Feb 12, 2020 on Recycler Views](https://frontrowviews.com/Home/Event/Play/5e1929fdeee6d91a18544045#)
+
+## Projects
+* [Taskmaster, built in Oct-Nov 2019](https://github.com/SharinaS/taskmaster)
+* [GFTastyNoms, built in Feb-March, 2020](https://github.com/SharinaS/GFTastyNoms)
+* [Buy Cheap Stuff demo, built by Michelle in Oct 2019](https://github.com/codefellows/seattle-java-401d6/tree/master/class-33/BuyCheapStuff)
