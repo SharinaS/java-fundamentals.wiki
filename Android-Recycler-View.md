@@ -29,7 +29,7 @@ This recycler view does nothing at this point. Next, must set up view adapter an
 Open up [the Recycler View docs](https://developer.android.com/guide/topics/ui/layout/recyclerview#java)
 
 In the project directory, next to your other classes (like Main Activity), make a new `Fragment (List)`.
-* When prompted - fill in "Object Kind", then click `finish`.
+* When prompted - fill in "Object Kind," (ie, GFNomsPlaces) then click `finish`.
 * It will generate many files, including two classes.
 
 https://frontrowviews.com/Home/Event/Play/5e1929fdeee6d91a18544045# <-------- 1:12:33 into the video.  
