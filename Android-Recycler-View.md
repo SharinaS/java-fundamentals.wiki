@@ -25,7 +25,7 @@ Drag a RecyclerView from the Palette over to the screen of the xml file you want
 * [Android Docs on Recycler View](https://developer.android.com/guide/topics/ui/layout/recyclerview#java)
 * [Android Studio Guide](https://developer.android.com/studio/intro)
 * [Wiki notes from Java-d6 Lecture, from October and Nov 2019](https://github.com/SharinaS/java-fundamentals/wiki/Android-Fragments,-Recycler-Views-and-Adapters).
-* [Javad9 Github repo, class 28 on Feb 12, 2020, lecture on Recycler Views](https://github.com/codefellows/seattle-java-401d9/tree/master/class-28)
+* [Javad9 Github repo, class 28 on Feb 12, 2020, lecture on Recycler Views](https://github.com/codefellows/seattle-java-401d9/tree/master/class-28), with [demo app repo called Pokeman here](https://github.com/codefellows/seattle-java-401d9/tree/master/class-26/pokemon)
 * [FrontRow recording of Javad9 cohort's lecture on Feb 12, 2020 on Recycler Views](https://frontrowviews.com/Home/Event/Play/5e1929fdeee6d91a18544045#)
 
 ## Projects
