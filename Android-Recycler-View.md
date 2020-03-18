@@ -85,7 +85,8 @@ Plus, change listener at the end of the recyclerView.setAdapter(new MyGFNomPlace
 comment out the two lines that start with "throw new RuntimeException(...)..."
 
  
-
+## Run your App!
+Cross your fingers... it should show content inside the recycler view...
 
 
 # Resources
