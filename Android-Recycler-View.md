@@ -1,6 +1,6 @@
 [See also my Wiki notes from Java-d6 Lecture, from October and Nov 2019](https://github.com/SharinaS/java-fundamentals/wiki/Android-Fragments,-Recycler-Views-and-Adapters).
 
-*The following are notes created while working on GFTastyNoms in March, 2020*
+*The following are notes created while working on [GFTastyNoms](https://github.com/SharinaS/GFTastyNoms) in March, 2020*
 
 # Things to Know
 ## Recycler View
