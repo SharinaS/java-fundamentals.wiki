@@ -18,6 +18,8 @@ The View Adapter needs to know these things, at each index i, to determine what 
 Like in Spring and Thymeleaf, they are for small pieces of UI that you want to reuse in various activities. In android, you can have Java files backing those bits of logic. 
 
 # Make a Recycler View
+This example uses my work from the Android App I'm working on called GFTastyNoms. The Recycler View displays each location. Each location is whimsically named a GFTastyNomPlace, and so there is a class called GFTastyNomPlace.java, which has all the expected instance variables, such as name, address, etc.  
+
 ## Add Recycler View to xml file
 Drag a RecyclerView from the Palette over to the screen of the xml file you want it on. Let it add dependencies and sync, if you haven't done that manually already. 
 
@@ -32,8 +34,27 @@ In the project directory, next to your other classes (like Main Activity), make 
 * When prompted - fill in "Object Kind," (ie, GFNomsPlaces) then click `finish`.
 * It will generate many files, including two classes.
 
-## Open Up the New RecyclerViewAdapter file (that was just created)
-https://frontrowviews.com/Home/Event/Play/5e1929fdeee6d91a18544045# <-------- 1:12:33 into the video.  
+## Open Up the New RecyclerViewAdapter file (that was just auto-generated)
+*Note that this RecyclerViewAdapter is trying to identify what is the list of objects to display. We need to create brand new rows in the RecyclerView, which is what the onCreateViewHolder is doing.*
+
+Change the instance value of a List called mValues to take in an object of your choice (ie, GFTastyNomPlace), instead of DummyItem.
+
+GFTastyNomPlace will be red; do an option-return (on a mac) and `Create class`. 
+
+Continue going through RecyclerViewAdapter and replacing DummyItem with GFTastyNomPlace. 
+
+## Open Up the Class GFTastyNomPlace
+Make instance variables and a constructor, and generate getters and setters. 
+
+## Open up, in layout, your fragment_gfnomplaces.xml
+In the component tree, there are two things - item_number and content. 
+
+Highlight item_number and in Attributes, change the id of item_number to 
+
+ 
+
+
+ 
 
 
 
