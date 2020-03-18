@@ -32,6 +32,7 @@ In the project directory, next to your other classes (like Main Activity), make 
 * When prompted - fill in "Object Kind," (ie, GFNomsPlaces) then click `finish`.
 * It will generate many files, including two classes.
 
+## Open Up the New RecyclerViewAdapter file (that was just created)
 https://frontrowviews.com/Home/Event/Play/5e1929fdeee6d91a18544045# <-------- 1:12:33 into the video.  
 
 
