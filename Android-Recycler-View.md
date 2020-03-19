@@ -6,6 +6,10 @@
 ## Recycler View
 Extremely common thing to put in an Android App
 
+For when you have many individual rows, versus a block of text (which is ScrollView). 
+
+You can set it up to show, say, 12 things, in the recycler view. Then, when the user reaches near the bottom, you make an API call or a DB call to fetch the next 12 things in the data set. 
+
 ## View Adapter
 The View Adapter has the job of telling the Recycler View what to display at each row. 
 
