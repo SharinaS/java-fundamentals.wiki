@@ -163,7 +163,31 @@ In public void onBindVIewHolder(...) {}, update the `.getNomplacename()` and `.g
 ...get(position).address();
 ```
 
+## Prevent Issues with Threading after Error is Thrown
 https://frontrowviews.com/Home/Event/Play/5e1929feeee6d91a1854408c <----------- 02:56:48
+
+By default, AWS can't make network requests on the UI thread, b/c these requests will stop the UI from displaying anything. When we call .enqueue, it is enqueing that request on a separate thread for us; it's handling the work of the threading for us. However, when our callback occurs, that callback isn't running on the UI thread; it's running on a different thread.  We need to post that data to the UI thread in a reasonable way... aka handling asynchronous calls. 
+
+### Go to GFNomPlacesFragment.java
+The part of the code that will break is within `public void onResume() {}`
+```
+recyclerView.setAdapter(new...)
+```
+The error...
+```
+android.view.ViewRootImpl$CalledFromWrongThreadException: Only the original thread that created a view hierarchy can touch its views.
+```
+
+### Add a handler
+This allows us to query data and send it to the main UI thread.
+
+[See Android doc on communicating with the UI thread](https://developer.android.com/training/multiple-threads/communicate-ui)
+
+Add in a handler within the `public void onResponse(@Nonnull Response<...> response {}`, just one line above the `recyclerView.setAdapter(...)`. 
+
+
+
+
 
 # Resources
 ## Docs and Lecture Notes
@@ -172,6 +196,7 @@ https://frontrowviews.com/Home/Event/Play/5e1929feeee6d91a1854408c <----------- 
 * [Wiki notes from Java-d6 Lecture, from October and Nov 2019](https://github.com/SharinaS/java-fundamentals/wiki/Android-Fragments,-Recycler-Views-and-Adapters).
 * [Javad9 Github repo, class 28 on Feb 12, 2020, lecture on Recycler Views](https://github.com/codefellows/seattle-java-401d9/tree/master/class-28), with [demo app repo called Pokeman here](https://github.com/codefellows/seattle-java-401d9/tree/master/class-26/pokemon)
 * [FrontRow recording of Javad9 cohort's lecture on Feb 12, 2020 on Recycler Views](https://frontrowviews.com/Home/Event/Play/5e1929fdeee6d91a18544045#)
+* [Android doc on communicating with the UI thread](https://developer.android.com/training/multiple-threads/communicate-ui)
 
 ## Projects
 * [Taskmaster, built in Oct-Nov 2019](https://github.com/SharinaS/taskmaster)
