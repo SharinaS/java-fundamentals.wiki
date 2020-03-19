@@ -84,10 +84,31 @@ Plus, change listener at the end of the recyclerView.setAdapter(new MyGFNomPlace
 ### in public void onAttach(Context context), down below:
 comment out the two lines that start with "throw new RuntimeException(...)..."
 
- 
 ## Run your App!
 Cross your fingers... it should show content inside the recycler view...
 
+# Add Another Column to the Recycler View
+## Go to the fragment_gfnomplaces.xml
+This is where we define the individual views. 
+
+Drag and drop a TextView from the Palette into the Component Tree under Linear Layout. Give it a reasonable ID, and remove the "TextView" that is in the "text" within Declared Attributes. 
+
+## Go to MyGFNomPlacesRecyclerViewAdapter
+### Add an instance variable within `public class ViewHolder extends RecyclerView.ViewHolder {}`
+```
+public final TextView mGFFriendlyRange;
+```
+### Within `public ViewHolder(View view) {}` grab the id for the data we want to add to the recycler view:
+```
+mGFFriendlyRange = (TextView) view.findViewById(R.id.gfFriendlyRange);
+```
+### Scroll up to `public void onBindViewHolder(final ViewHolder holder, int position) {}`
+When filling in a particular row of the recycler view with data, we have to make sure to set the text of the desired view.
+```
+holder.mGFFriendlyRange.setText(mValues.get(position).getGffriendlyrange());
+```
+
+### Run the app!
 
 # Resources
 ## Docs and Lecture Notes
