@@ -54,6 +54,9 @@ It will ask you questions:
 It will then update resources in the cloud. It will create AppSync resources for you and DynamoDB stuff for you. 
 * Amplify is a blessing and a curse - you don't have to interact with all the services, but it might be scary you don't have control over what it's doing. 
 
+## View the DB Data in RecyclerView
+[Go to my Wiki on Recycler View](https://github.com/SharinaS/java-fundamentals/wiki/Android-Recycler-View) to set up pulling data from the database to display in the recycler view.
+
 # Resources
 * [Java-401d9 lecture on Feb 19](https://frontrowviews.com/Home/Event/Play/5e1929feeee6d91a1854408c) from about 4:20pm onward (see lower right hand side of recorded screen).  
 * [Android SDK docs](https://aws-amplify.github.io/docs/sdk/android/start) on Adding API and Database - scroll down to Step 3 and onward
