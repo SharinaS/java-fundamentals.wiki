@@ -163,6 +163,8 @@ In public void onBindVIewHolder(...) {}, update the `.getNomplacename()` and `.g
 ...get(position).address();
 ```
 
+https://frontrowviews.com/Home/Event/Play/5e1929feeee6d91a1854408c <----------- 02:56:48
+
 # Resources
 ## Docs and Lecture Notes
 * [Android Docs on Recycler View](https://developer.android.com/guide/topics/ui/layout/recyclerview#java)
