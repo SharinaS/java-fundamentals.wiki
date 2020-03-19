@@ -116,7 +116,7 @@ holder.mGFFriendlyRange.setText(mValues.get(position).getGffriendlyrange());
 You may need to go to the fragment_gfnomplaces.xml and adjust the Attributes and Layout and such to match the first two components, if the new textview content is floating and light grey....
 
 # Display Data in Recycler View from DynamoDB
-Go to my Wiki on setting up an API and DynamoDB with AWS.
+[Go to my Wiki on setting up an API and DynamoDB](https://github.com/SharinaS/java-fundamentals/wiki/Android-AWS-Amplify-and-Database-Setup-with-GraphQL-API) with AWS if this hasn't been done yet.
 
 ## Go to GFNomPlacesFragment.java
 This is the file that gets the data for displaying.
