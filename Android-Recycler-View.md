@@ -118,9 +118,50 @@ You may need to go to the fragment_gfnomplaces.xml and adjust the Attributes and
 # Display Data in Recycler View from DynamoDB
 [Go to my Wiki on setting up an API and DynamoDB](https://github.com/SharinaS/java-fundamentals/wiki/Android-AWS-Amplify-and-Database-Setup-with-GraphQL-API) with AWS if this hasn't been done yet.
 
+## Review the docs
+Amplify docs discuss how to query](https://aws-amplify.github.io/docs/sdk/android/start) the data - do a search for "Next, query the data" to get taken to the right spot in the page.
+
 ## Go to GFNomPlacesFragment.java
 This is the file that gets the data for displaying.
 
+### Add an AWSAppSyncClient
+Add the instance variable for the client within the public class.
+```
+private AWSAppSyncClient mAWSAppSyncClient;
+```
+_____
+
+### Within the myAWSAppSyncCLient query within public void onResume():
+Add a .responseFetcher(...) and .enqueue with its callback.
+
+Within the public void onREsponse(...), add:
+```
+recyclerView.setAdapter(new MyGFNomPlacesREcyclerVIewAdapter(resopnse.data().listGFTastyNomss().items(), null));
+```
+It will have squiggly red lines under the response.data().listGFTa... so do option-return (Mac user), and choose:
+```
+Change 1st parameter of method 'MyGFNomPlacesRecyclerViewAdapter' from 'List<GFTastyNomPlace>' to 'List<Item>'
+```
+This will give us a list of items. 
+
+## Go to MyGFNomPlacesRecyclerViewAdapter.java
+Need to fix the red squiggly lines that appear in various places due to the change immediately above. 
+
+Update the instance variable `private final List<GFTastyNomPlace> mValues` with:
+```
+<ListGfTastyNomssQuery.Item>
+```
+
+In `public classViewHolder extends RecyclerView.ViewHolder {}`, update the instance variable for `mItem` to:
+```
+public ListGfTastyNomssQuery.Item mItem;
+```
+
+In public void onBindVIewHolder(...) {}, update the `.getNomplacename()` and `.getAddress()` with:
+```
+...get(position).nomplacename());
+...get(position).address();
+```
 
 # Resources
 ## Docs and Lecture Notes
