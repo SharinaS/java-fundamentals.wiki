@@ -115,6 +115,9 @@ holder.mGFFriendlyRange.setText(mValues.get(position).getGffriendlyrange());
 ### Run the app!
 You may need to go to the fragment_gfnomplaces.xml and adjust the Attributes and Layout and such to match the first two components, if the new textview content is floating and light grey....
 
+## Display Data in Recycler View from DynamoDB
+
+
 # Resources
 ## Docs and Lecture Notes
 * [Android Docs on Recycler View](https://developer.android.com/guide/topics/ui/layout/recyclerview#java)
