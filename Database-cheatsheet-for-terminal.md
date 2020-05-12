@@ -9,6 +9,18 @@ List all available databases
 \l
 ```
 
+Once in the DB, create a table:
+
+```
+CREATE TABLE Persons (
+    PersonID int,
+    LastName varchar(255),
+    FirstName varchar(255),
+    Address varchar(255),
+    City varchar(255)
+);
+```
+
 See the columns within the table
 
 ```
