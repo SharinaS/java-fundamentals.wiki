@@ -1,10 +1,6 @@
 # Amplify
 A framework for mobile devs to do stuff with AWS. It's a client framework, so it works on the client side of your app.
 
-Note that version 2.0 of the Android Amplify docs is what you want to use, as of Feb 2020. 
-
-Currently Amplify is in preview mode and not intended for production use... as of Feb 2020. So, don't use it in production apps for big business (real life). Can still use in projects. Will have to do all the manual work to pull all the services together if not using amplify. 
-
 Amplify makes setting up permissions a much easier process. Otherwise, you have to generate API keys manually and set up permissions much more manually. 
 
 ## Make it Happen
